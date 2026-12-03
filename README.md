@@ -1,0 +1,54 @@
+# matron-design
+
+The design source for Matron's apps: tokens, per-screen specs, reference frames, fixtures and the checks that keep them honest. The apps (web, Mac, iPhone, later Android) read from here; nothing here is built into a release.
+
+## What lives here
+
+| path | what |
+|---|---|
+| `tokens/tokens.json`, `tokens/schema.json` | The one token source: roles for space, type, radius, height, colour and shadow, light and dark, each with a `current` and a `new` value set. `new` comes from the design prototype. `current` is TODO until each app team fills it from its own app. Lengths are points or px; ratios (line-height multiplier, saturation) are named with a `Ratio` suffix (CSS `--matron-line-body-ratio`, Swift `MatronRatios.lineBodyRatio`) and percentages sit in `MatronPercents`, so neither reads as a length. |
+| `generated/` | Committed output of `tools/generate`: `css/matron-tokens.css` and `swift/MatronTokens.swift`. CI fails if it differs from a fresh generate. |
+| `components/components.md` | One row per shared component: states, tokens, native API, fallback. |
+| `screens/<screen>/spec.md` | Rules with stable ids (`FY-1`...), states, visible strings, tokens, fixtures and a rev log. |
+| `frames/` | Reference PNGs per state, platform and theme, `frames.json` (which prototype build each came from, with hashes) and `metrics.json` (measured sizes and colour roles per rule id). |
+| `fixtures/` | The mock data behind each state, with a fixed clock and locale. |
+| `protocol/needs.md` | Fields a screen shows, whether the protocol carries them today, and the fallback. |
+| `tools/` | `generate`, `checks/`, `contact-sheet/`, `fidelity/`. |
+
+## How an app uses it
+
+1. The app pins one exact commit of this repo in a one-line file, `design.lock`. Tags such as `v1.0` are labels for people only; apps pin commits.
+2. The app commits the generated token file for its platform. Release builds read the committed file and fetch nothing.
+3. The app's CI fetches the pinned commit and checks two things: the committed token file still matches a fresh generate, and its screenshots still match the frames (contact sheet and fidelity check below).
+4. Moving to a newer design commit is a normal PR in the app that changes `design.lock` and the token file together.
+
+To fill the `current` set for your target, edit your target's entries in `tokens/tokens.json` by PR, then run `tools/generate --look current --target web --out build/` (or `apple`). `--out` is required for `current`, so the committed `generated/` files always stay the new look. It stops with an error while any value for that target, in either theme, is still TODO.
+
+## Frames, screenshots and checks
+
+- Frames are reference renders of the prototype build named in `frames/frames.json`. They are committed files, not release downloads.
+- An app PR that changes what users see attaches native screenshots for each platform it touches, named like the frames: `<state>--<platform>--<theme>.png`.
+- `tools/contact-sheet/contact_sheet.py --native DIR` puts each native screenshot beside its frame, one block per state; a missing screenshot prints "not shot".
+- `tools/fidelity/compare.py NATIVE.json --platform iphone` compares an app's measurements with `frames/metrics.json`.
+
+## Checks
+
+Run `python3 tools/checks/run_all.py`. Python standard library only.
+
+| check | fails when |
+|---|---|
+| schema | tokens or a fixture breaks its schema, or its counts, ids or time labels do not follow from the items |
+| contrast | a declared text pair is under its minimum (AA) in light or dark |
+| drift | `generated/` differs from a fresh `tools/generate`, or a generated file is not tracked |
+| generator test | the generator mishandles a filled-in `current` set, a per-theme n/a or a per-theme TODO |
+| spec-stamp | a spec, its metrics, frames, fixtures, tokens, components or rev disagree |
+| ownership | a tracked file has no declared owner |
+| leak-check | a secret or private data (emails, IPs, internal hostnames, home paths) is in the tree |
+
+CI runs on GitHub-hosted runners. Actions are pinned by commit SHA.
+
+## Changing things
+
+- Changes are PRs only. The repo owner merges each at an exact head; rebases happen before the ask, since they move the head.
+- Never edit `generated/` or `frames/` by hand. Change the source and regenerate.
+- Nothing private goes in this repo: no names, emails, hosts, internal paths or ticket numbers. The leak-check workflow enforces the machine-checkable part.

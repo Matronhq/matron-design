@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""schema check: tokens.json against tokens/schema.json, every fixture against its schema, then the fixture rules that follow from the data:
+ - tab counts, header count and item ids of a state follow from items.json (Needs you = needs-you and read, All open = those plus
+   with-agent and open, Done = done, Spare = spare; a search keeps the rows whose title or body contains the query);
+ - the time label of each row follows from created_at and the fixture clock (minutes under an hour, hours under a day, then days);
+ - every closed item carries a resolution.
+The `empty` state models an account with no items and is exempt from the membership rules.
+Reports how many `current` values are still TODO (a note, not a failure)."""
+
+import datetime
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _lib import ROOT, Report, load_json, validate
+
+MEMBERS = {
+    "needs-you": {"needs-you", "read"},
+    "all-open": {"needs-you", "read", "with-agent", "open"},
+    "done": {"done"},
+    "spare": {"spare"},
+}
+
+
+def label(created, now):
+    t = datetime.datetime.strptime(created, "%Y-%m-%dT%H:%M:%SZ")
+    n = datetime.datetime.strptime(now, "%Y-%m-%dT%H:%M:%SZ")
+    s = int((n - t).total_seconds())
+    if s < 60:
+        return "now"
+    if s < 3600:
+        return f"{s // 60} min"
+    if s < 86400:
+        return f"{s // 3600} h"
+    return f"{s // 86400} d"
+
+
+def read(path, rep):
+    try:
+        return load_json(path)
+    except ValueError as e:
+        rep.error(f"{path.relative_to(ROOT)}: not valid JSON ({e})")
+        return None
+
+
+def main():
+    rep = Report("schema")
+    tokens = read(ROOT / "tokens" / "tokens.json", rep)
+    if tokens is not None:
+        for e in validate(tokens, load_json(ROOT / "tokens" / "schema.json")):
+            rep.error("tokens/tokens.json " + e)
+        todo = 0
+        for sec in ("dimensions", "colors", "shadows"):
+            for e in (
+                tokens.get(sec, {}).values()
+                if isinstance(tokens.get(sec), dict)
+                else []
+            ):
+                cur = e.get("current", {})
+                todo += sum(
+                    1
+                    for v in cur.values()
+                    if v == "TODO" or (isinstance(v, dict) and "TODO" in v.values())
+                )
+        rep.note(
+            f"{todo} current-value slots are TODO (each app team fills its own target)"
+        )
+    # fixtures: each file is checked against fixtures/schema/<kind>.schema.json named by its "kind"
+    fdir = ROOT / "fixtures"
+    valid = {}  # path -> data, only for files that passed structural validation
+    for p in sorted(fdir.glob("*/*.json")):
+        if p.parent.name == "schema":
+            continue
+        rel = p.relative_to(ROOT)
+        data = read(p, rep)
+        if data is None:
+            continue
+        if not isinstance(data, dict):
+            rep.error(f"{rel}: a fixture must be a JSON object")
+            continue
+        kind = data.get("kind")
+        sp = fdir / "schema" / f"{kind}.schema.json"
+        if not kind or not sp.is_file():
+            rep.error(f"{rel}: unknown or missing kind {kind!r}")
+            continue
+        errs = validate(data, load_json(sp))
+        for e in errs:
+            rep.error(f"{rel} {e}")
+        if not errs:
+            valid[p] = data
+    # reference and membership rules, only for fixtures that are structurally sound
+    for p, data in valid.items():
+        if data["kind"] != "for-you-state":
+            continue
+        rel = p.relative_to(ROOT)
+        ents = valid.get(p.parent / "items.json")
+        if ents is None:
+            rep.error(f"{rel}: items.json next to it is missing or invalid")
+            continue
+        by_id = {i["id"]: i for i in ents["items"]}
+        for r in data["expect"]["rows"]:
+            if r["id"] not in by_id:
+                rep.error(f"{rel}: row id {r['id']} not in items.json")
+        for i in data["item_ids"]:
+            if i not in by_id:
+                rep.error(f"{rel}: item id {i} not in items.json")
+        if data["state"] == "empty":
+            if any(data["tab_counts"].values()) or data["item_ids"]:
+                rep.error(f"{rel}: the empty state must have zero counts and no items")
+            continue
+        for tab, statuses in MEMBERS.items():
+            want = sum(1 for i in ents["items"] if i["status"] in statuses)
+            if data["tab_counts"][tab] != want:
+                rep.error(
+                    f"{rel}: tab_counts.{tab} is {data['tab_counts'][tab]}, items.json gives {want}"
+                )
+        if "header_count" in data and data["header_count"] != sum(
+            1 for i in ents["items"] if i["status"] in MEMBERS["needs-you"]
+        ):
+            rep.error(f"{rel}: header_count does not equal the Needs you count")
+        members = {
+            i["id"] for i in ents["items"] if i["status"] in MEMBERS[data["tab"]]
+        }
+        q = data["query"].lower()
+        if q:
+            members = {
+                i
+                for i in members
+                if q in (by_id[i]["title"] + " " + by_id[i]["body"]).lower()
+            }
+        if set(data["item_ids"]) != members:
+            rep.error(
+                f"{rel}: item_ids differ from the rows items.json gives for tab {data['tab']!r} and query {data['query']!r}"
+            )
+        for r in data["expect"]["rows"]:
+            it = by_id.get(r["id"])
+            if it is None:
+                continue
+            want = (
+                "queued"
+                if it["status"] == "spare"
+                else label(it["created_at"], data["clock"]["now"])
+                if it["created_at"]
+                else None
+            )
+            if want and r["time"] != want:
+                rep.error(
+                    f"{rel}: row {r['id']} time {r['time']!r}, created_at gives {want!r}"
+                )
+    for p, data in valid.items():
+        if data["kind"] == "for-you-items":
+            for i in data["items"]:
+                if i["status"] == "done" and "resolution" not in i:
+                    rep.error(
+                        f"{p.relative_to(ROOT)}: closed item {i['id']} has no resolution"
+                    )
+    return rep.finish()
+
+
+sys.exit(main())

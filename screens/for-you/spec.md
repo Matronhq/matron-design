@@ -1,0 +1,145 @@
+---
+screen: for-you
+rev: 1
+prototype_build: ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb
+platforms: iphone, mac, web
+uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
+---
+
+# For you
+
+The list of items that need the user, with a quick action on each row. On iPhone a row opens the item as a pushed page. On Mac and web the list is a column and the selected row's item shows in the pane beside it. The item detail has its own spec later; here only the list, its header, tabs, search, empty state and row menu are specified.
+
+Lengths are px on web and points on Apple. Colours are role names from `tokens/tokens.json`. Every measurable number below is also in `frames/metrics.json` under the same rule id.
+
+## States
+
+| id | fixture | platforms | themes | shows |
+|---|---|---|---|---|
+| list | state-list.json | iphone, mac, web | light, dark | Needs you tab, first row selected on Mac and web |
+| list-done | state-list-done.json | iphone, mac, web | light, dark | Done tab |
+| list-spare | state-list-spare.json | iphone, mac, web | light, dark | Spare allowance tab |
+| empty | state-empty.json | iphone, mac, web | light, dark | nothing to show |
+| search | state-search.json | iphone, mac, web | light, dark | query "overnight", one match that is in the opening message |
+| detail-question | state-detail-question.json | iphone, mac, web | light, dark | a question item opened |
+| row-menu | state-row-menu.json | mac, web | light, dark | context menu on a row |
+| no-recommendation | state-no-recommendation.json | iphone, mac, web | light, dark | a question with no recommended option |
+
+## Rules
+
+### FY-1 Header
+- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold.
+- states: list, list-done, list-spare
+- tokens: type.root-title, type.page, badge.needs-you, surface.page, text.primary, space.4
+- pairs: text.primary/surface.page, surface.page/badge.needs-you
+- measures: yes
+
+### FY-2 Tabs
+- rule: Tabs read "Needs you", "Done", "Spare allowance", each followed by its count. Web adds "All open" after "Needs you". The selected tab is semibold in the primary text colour; the others are medium in the tertiary colour; counts use the accent colour. Counts follow the items: Needs you counts items awaiting the user, including a notice that was opened but not yet marked Seen; All open (web only) counts those plus items with an agent and other open items; Done counts closed items; Spare allowance counts queued spare items. The header badge equals the Needs you count.
+- states: list, list-done, list-spare
+- tokens: type.body, text.primary, text.tertiary, accent.fill
+- pairs: text.tertiary/surface.page, accent.fill/surface.page
+- measures: yes
+
+### FY-3 Search
+- rule: Mac and web show a search field under the header with the placeholder "Search For you". iPhone shows a glass magnifier among the header buttons; tapping it opens a 44 high field in place with a Cancel link. Typing filters the current tab live to rows whose title or opening message (the item body) contains the text, ignoring case. No match shows the "No matches" empty message. The search state uses the query "overnight", which matches only an opening message.
+- states: search
+- tokens: surface.sunken, height.glass, type.body
+- measures: yes
+
+### FY-4 Row skeleton
+- rule: A row is three lines with 2 between them: title and time, latest message, meta. Padding 6 top and bottom, 12 left and right. The row button sits in the right column across lines 2 and 3.
+- states: list, list-done, list-spare
+- tokens: space.1, space.3, space.6
+- measures: yes
+
+### FY-5 Kind glyph
+- rule: An 18 glyph for the item kind sits 12 from the row's left edge, spanning the three lines; text starts at 40. Glyph colour is the tertiary text colour.
+- states: list
+- tokens: space.6, text.tertiary
+- measures: yes
+
+### FY-6 Title
+- rule: Bold, 15, one line, ellipsis. It runs to 8 before the time. Weight is 700 on Mac and web and 600 on iPhone. Every open row has the same weight, read or not.
+- states: list
+- tokens: type.row-title, space.4, text.primary
+- pairs: text.primary/surface.page, text.primary/surface.card
+- measures: yes
+
+### FY-7 Time
+- rule: The age since the item was filed: "N min", "N h", "N d", "queued" for spare items. 11, tertiary colour, top right, 12 from the row edge, one fixed place.
+- states: list, list-spare
+- tokens: type.label, text.tertiary, space.6
+- measures: yes
+
+### FY-8 Latest message
+- rule: One line, 12, ellipsis, ending where the time and button column starts so it never runs under the button.
+- states: list
+- tokens: type.meta, text.secondary, text.tertiary
+- pairs: text.secondary/surface.page, text.tertiary/surface.page
+- measures: yes
+
+### FY-9 Meta line
+- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the box chip (dot and name), the comment count. Closed rows add "Closed" and the resolution. On lists 560 wide or wider the mission name appears right-aligned on this line, at most 12em.
+- states: list, list-done
+- tokens: type.label, text.tertiary, line.meta
+- measures: yes
+
+### FY-10 Row button
+- rule: One 24 high button with 12 text, medium weight, 10 side padding. Its label is the recommended option for a question, "Approve" for an approval, "Seen" for a notice. Tasks and decisions without listed options show no row button. Closed and spare rows show none. Never two buttons in a row.
+- states: list, list-done, list-spare
+- tokens: height.pill, type.meta, space.5, space.6
+- measures: yes
+
+### FY-11 Button emphasis
+- rule: The recommended action is the one filled button (accent fill, on-accent text). The recommendation is the `recommended_index` of an item that carries a list of options (questions and decisions); the default is the first option. A null `recommended_index` on such an item means no recommendation, so every button on it is an outline, and a row then shows its first option as an outline: surface fill, accent text, 1 accent border. Approvals and notices carry no option list and no recommendation: their single button (Approve, Seen) is always filled. Nothing else in a row is ever filled.
+- states: list, no-recommendation
+- tokens: accent.fill, accent.on, surface.card, border.hair
+- pairs: accent.on/accent.fill, accent.fill/surface.card
+- measures: yes
+
+### FY-12 Selected row
+- rule: On Mac and web the selected row has a square corner and the card fill (surface.card; the surface.selected tint is not used by this row). iPhone has no selection.
+- states: list
+- tokens: surface.card
+- measures: yes
+
+### FY-13 Closed and spare rows
+- rule: Done and Spare allowance rows use the secondary text colour for the title and carry no button.
+- states: list-done, list-spare
+- tokens: text.secondary
+- measures: yes
+
+### FY-14 Empty state
+- rule: Centred, title "Nothing needs you" in primary colour, then "You are caught up." in tertiary colour, both 13. All tab counts read 0.
+- states: empty
+- tokens: type.body, text.primary, text.tertiary
+- measures: yes
+
+### FY-15 Row menu
+- rule: Right-click on a row (Mac and web) opens a glass menu at the pointer. Items in order: the secondary option (Decline on approvals), Mark done, Open in detail, Copy link, then Dismiss in the failed colour. The first item has focus on open; Tab moves through; Escape closes.
+- states: row-menu
+- tokens: radius.sheet, status.failed, glass.blur, shadow.popover
+- pairs: status.failed/surface.card
+- measures: yes
+
+### FY-16 List column and opening
+- rule: The Mac and web list column is 435 wide and its divider is draggable. A row tap opens the item: pushed page on iPhone, detail pane on Mac and web. Right edge of the column keeps the divider line.
+- states: list, detail-question
+- tokens: width.list
+- measures: yes
+
+## Open points
+
+- OP-1 In the empty state the prototype header badge still reads 13 while the tab counts read 0. The rule says the badge equals the Needs you count, so native shows 0 or hides it.
+- OP-2 Values with no token yet: glyph size 18, row button radius 8, search field radius 11, count badge 27 by 22, tab height 40 on iPhone and 37 on Mac and web.
+- OP-3 iPhone latest message uses text.secondary; Mac and web use text.tertiary. Confirm the split is intended.
+- OP-4 The alert edge and the recommended-action field are small open tweaks, signed off when seen (see protocol/needs.md).
+- OP-5 In light, text.secondary and text.tertiary have the same value; they differ in dark. Decide whether light gets two values; until then native may use either in light.
+- OP-6 The row time is the age since the item was filed, as the prototype shows. An item with replies has a more recent last message (item 106 was filed 14 min ago and last answered 6 min ago); confirm whether the app should show the filing age or the latest-activity age.
+
+## Rev log
+
+| rev | date | change |
+|---|---|---|
+| 1 | 2026-12-03 | First cut from the prototype build named above |

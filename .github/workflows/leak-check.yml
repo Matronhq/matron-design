@@ -1,0 +1,46 @@
+name: leak-check
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  leak-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 0
+      - name: Self-test the scanner
+        run: python3 tools/checks/leak_check.py --self-test
+      - name: Scan the whole tree for secrets and private data
+        run: python3 tools/checks/leak_check.py
+      - name: Scan commit messages and the pull request text
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.event.after }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, sys
+          sys.path.insert(0, "tools/checks")
+          import leak_check as lc
+          hits = []
+          lc.scan_text(os.environ.get("PR_TITLE", "") + "\n" + os.environ.get("PR_BODY", ""), "pull request text", hits)
+          base = os.environ.get("GITHUB_BASE_REF")
+          if base:
+              rng = f"origin/{base}..HEAD"
+          else:
+              before = os.environ.get("PUSH_BEFORE", "")
+              after = os.environ.get("PUSH_AFTER") or "HEAD"
+              known = before.strip("0") != "" and subprocess.run(["git", "cat-file", "-e", before + "^{commit}"], capture_output=True).returncode == 0
+              # a new branch has an all-zero before; a force push can leave a before that no longer exists: scan everything reachable from after
+              rng = f"{before}..{after}" if known else after
+          msgs = subprocess.run(["git", "log", "--format=%B", rng], capture_output=True, text=True, check=True).stdout
+          lc.scan_text(msgs, "commit messages", hits)
+          print("\n".join(hits) or "clean")
+          sys.exit(1 if hits else 0)
+          PY

@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "owners": {
+    "design": "Maintainers of this repo. Changes by PR; the repo owner merges each at an exact head.",
+    "generated": "Written by tools/generate only. Never edited by hand; the drift check enforces it.",
+    "frames": "Written from a prototype build named in frames/frames.json. Replaced as a set, never edited by hand."
+  },
+  "paths": [
+    {"glob": "generated/*", "owner": "generated"},
+    {"glob": "frames/for-you/*", "owner": "frames"},
+    {"glob": "frames/*", "owner": "design"},
+    {"glob": "README.md", "owner": "design"},
+    {"glob": "OWNERSHIP.json", "owner": "design"},
+    {"glob": ".gitignore", "owner": "design"},
+    {"glob": ".github/*", "owner": "design"},
+    {"glob": "tokens/*", "owner": "design"},
+    {"glob": "components/*", "owner": "design"},
+    {"glob": "screens/*", "owner": "design"},
+    {"glob": "fixtures/*", "owner": "design"},
+    {"glob": "protocol/*", "owner": "design"},
+    {"glob": "tools/*", "owner": "design"}
+  ]
+}

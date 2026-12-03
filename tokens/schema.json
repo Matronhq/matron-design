@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "matron-design tokens.json",
+  "type": "object",
+  "required": ["format", "source", "looks", "targets", "themes", "dimensions", "colors", "shadows", "contrast_pairs"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {"type": "string"},
+    "format": {"const": 1},
+    "source": {
+      "type": "object",
+      "required": ["prototype", "build_sha256", "note"],
+      "additionalProperties": false,
+      "properties": {
+        "prototype": {"type": "string", "minLength": 1},
+        "build_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "note": {"type": "string"}
+      }
+    },
+    "looks": {"const": ["current", "new"]},
+    "targets": {"const": ["web", "apple"]},
+    "themes": {"const": ["light", "dark"]},
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {"^(space|type|line|radius|height|width|border|pill|badge|glass)\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/dimension"}}
+    },
+    "colors": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {"^(surface|text|line|accent|status|kind|badge|usage|glass)\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/color"}}
+    },
+    "shadows": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {"^shadow\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/shadow"}}
+    },
+    "contrast_pairs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["fg", "bg", "min"],
+        "additionalProperties": false,
+        "properties": {
+          "fg": {"$ref": "#/$defs/colorRole"},
+          "bg": {"$ref": "#/$defs/colorRole"},
+          "min": {"type": "number", "minimum": 3},
+          "note": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "colorRole": {"type": "string", "pattern": "^(surface|text|line|accent|status|kind|badge|usage|glass)\\.[a-z0-9]+(-[a-z0-9]+)*$"},
+    "colorValue": {"type": "string", "pattern": "^(#[0-9a-f]{6}([0-9a-f]{2})?|rgba\\((?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d),(?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d),(?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d),(?:0|1|1\\.0+|0?\\.\\d+)\\))$"},
+    "themedColor": {
+      "type": "object",
+      "required": ["light", "dark"],
+      "additionalProperties": false,
+      "properties": {"light": {"$ref": "#/$defs/colorValue"}, "dark": {"$ref": "#/$defs/colorValue"}}
+    },
+    "themedColorOrTodo": {
+      "type": "object",
+      "required": ["light", "dark"],
+      "additionalProperties": false,
+      "properties": {
+        "light": {"oneOf": [{"$ref": "#/$defs/colorValue"}, {"const": "TODO"}, {"const": "n/a"}]},
+        "dark": {"oneOf": [{"$ref": "#/$defs/colorValue"}, {"const": "TODO"}, {"const": "n/a"}]}
+      }
+    },
+    "dimension": {
+      "type": "object",
+      "required": ["unit", "use", "new", "current"],
+      "additionalProperties": false,
+      "properties": {
+        "unit": {"enum": ["px", "ratio", "percent"]},
+        "use": {"type": "string", "minLength": 3},
+        "new": {"type": "number"},
+        "current": {
+          "type": "object",
+          "required": ["web", "apple"],
+          "additionalProperties": false,
+          "properties": {
+            "web": {"oneOf": [{"type": "number"}, {"const": "TODO"}, {"const": "n/a"}]},
+            "apple": {"oneOf": [{"type": "number"}, {"const": "TODO"}, {"const": "n/a"}]}
+          }
+        }
+      }
+    },
+    "color": {
+      "type": "object",
+      "required": ["use", "new", "current"],
+      "additionalProperties": false,
+      "properties": {
+        "use": {"type": "string", "minLength": 3},
+        "new": {"$ref": "#/$defs/themedColor"},
+        "current": {
+          "type": "object",
+          "required": ["web", "apple"],
+          "additionalProperties": false,
+          "properties": {
+            "web": {"oneOf": [{"$ref": "#/$defs/themedColorOrTodo"}, {"const": "n/a"}]},
+            "apple": {"oneOf": [{"$ref": "#/$defs/themedColorOrTodo"}, {"const": "n/a"}]}
+          }
+        }
+      }
+    },
+    "shadowLayer": {
+      "type": "object",
+      "required": ["x", "y", "blur", "spread", "color"],
+      "additionalProperties": false,
+      "properties": {
+        "x": {"type": "number"}, "y": {"type": "number"},
+        "blur": {"type": "number", "minimum": 0}, "spread": {"type": "number"},
+        "color": {"$ref": "#/$defs/colorValue"}
+      }
+    },
+    "themedShadow": {
+      "type": "object",
+      "required": ["light", "dark"],
+      "additionalProperties": false,
+      "properties": {
+        "light": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shadowLayer"}},
+        "dark": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shadowLayer"}}
+      }
+    },
+    "shadow": {
+      "type": "object",
+      "required": ["use", "new", "current"],
+      "additionalProperties": false,
+      "properties": {
+        "use": {"type": "string", "minLength": 3},
+        "new": {
+          "type": "object",
+          "required": ["light", "dark"],
+          "additionalProperties": false,
+          "properties": {
+            "light": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shadowLayer"}},
+            "dark": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shadowLayer"}}
+          }
+        },
+        "current": {
+          "type": "object",
+          "required": ["web", "apple"],
+          "additionalProperties": false,
+          "properties": {
+            "web": {"oneOf": [{"enum": ["TODO", "n/a"]}, {"$ref": "#/$defs/themedShadow"}]},
+            "apple": {"oneOf": [{"enum": ["TODO", "n/a"]}, {"$ref": "#/$defs/themedShadow"}]}
+          }
+        }
+      }
+    }
+  }
+}
