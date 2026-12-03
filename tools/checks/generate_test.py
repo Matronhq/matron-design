@@ -70,8 +70,13 @@ def main():
         if "usageRing" in swift or "--matron-usage-ring" in css:
             rep.error("a target-wide n/a role must be left out of both outputs")
         light_css = css.split(':root[data-theme="dark"]')[0]
-        if "--matron-kind-notice" in light_css or "--matron-kind-notice" not in css:
-            rep.error("CSS should carry kind-notice for dark only")
+        dark_css = css.split(':root[data-theme="dark"]')[1]
+        if "--matron-kind-notice:initial;" not in light_css or "--matron-kind-notice:#" not in dark_css and "--matron-kind-notice:rgba" not in dark_css:
+            rep.error("CSS: kind-notice is n/a in light, so light must reset it with initial and dark must set it")
+        if dark_css.count("--matron-kind-task:initial;") != 2 or "--matron-kind-task:initial;" in light_css:
+            rep.error("CSS: kind-task is n/a in dark, so both dark rules (theme attribute and media query) must reset it, and light must not")
+        if "--matron-shadow-float:initial;" not in light_css:
+            rep.error("CSS: shadow-float is n/a in light, so light must reset it")
         # a TODO in one theme stops generation and writes nothing
         t2 = copy.deepcopy(t)
         t2["colors"]["text.primary"]["current"]["apple"]["dark"] = "TODO"
