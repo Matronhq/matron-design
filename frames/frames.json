@@ -5,8 +5,8 @@
   "prototype": "matron-ui-proposal-v3",
   "file": "matron-ui-proposal-v3.html",
   "sha256": "ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb",
-  "rendered_from_sha256": "d29107d2bf155361d5f48b6e9b09a0fde8012a88e55ee66f5e9624e1c6a86f47",
-  "text_substitutions": 25,
+  "rendered_from_sha256": "8eaecbce0068309522e6113073cfb6eebef9f44614ac7d6128cb9908632a05cd",
+  "text_substitutions": 29,
   "mock_content": "generic, rewritten for this repo; item numbers 101 to 141"
  },
  "render": {
@@ -24,7 +24,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "7a09e27dfb6b2e71606b1f5efa04812e68e0ae1ac649eb0e047f68fbc476f78f"
+   "sha256": "3c7507774c292454e17642dfa355ad1884875ad72611c97e1981d18189988bc6"
   },
   "for-you/detail-question--iphone--light.png": {
    "screen": "for-you",
@@ -33,7 +33,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "4cf1536e0d5dd509f2fb20c08c3168d7f2641e0974f7eccdef304b5b8f0bfbdb"
+   "sha256": "8cc2f48e08500bab0cfdad69cb722fccba9b0e1934a8bfaa0de7f04c8be7e628"
   },
   "for-you/detail-question--mac--dark.png": {
    "screen": "for-you",
@@ -42,7 +42,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "62fad4b1de1fbe2086a4754043b6860a1c7cc9b1050dd80dfb730d84a8e8a922"
+   "sha256": "4a6d5c4abddf4782331fa37f6da046c3cfbfd7e08444c118cde85f33b47006dc"
   },
   "for-you/detail-question--mac--light.png": {
    "screen": "for-you",
@@ -51,7 +51,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "922bace87af5071f655a5b578710615d367ac695a428767a35ef117cec14b846"
+   "sha256": "587bdbc6e4c17c798a37b32b8c00c4aa7ef8c16558630262aced6d1394175007"
   },
   "for-you/detail-question--web--dark.png": {
    "screen": "for-you",
@@ -60,7 +60,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "332964c3bdbc08ac6aa927373c605da129a4f9b03a46bd8a15b0206c21b4b90b"
+   "sha256": "ec0f29ce7f8470276ff89cf62bcc5631e4361a0fff96c9ea2d9e597fdc86ea02"
   },
   "for-you/detail-question--web--light.png": {
    "screen": "for-you",
@@ -69,7 +69,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "834f215f91b18d56f8717ba20e1e98e19ac8e5b6148ba8f9c2e9c67032b6ee7e"
+   "sha256": "7dbd17bd9272e9fea74d31e92665e421fe2716ef5af042761f97d914c07f56bd"
   },
   "for-you/empty--iphone--dark.png": {
    "screen": "for-you",
@@ -168,7 +168,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "dc92b73ddb63bc3d63ee3392f6ac7185d20d1a7cf9da7e6be0e364e5ce6051aa"
+   "sha256": "73972c54a41ba901ecfacc958fa46f99dff67bdd2349efea75886ed250236a87"
   },
   "for-you/list--web--light.png": {
    "screen": "for-you",
@@ -177,7 +177,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "62ff8f452358733d1168d37631b86bdabd54d3a2a1bf3d4371aca4cda06199b0"
+   "sha256": "bf978fd3a304f1b870b7baa57b47a026223a754388121704c58728c335156c41"
   },
   "for-you/list-done--iphone--dark.png": {
    "screen": "for-you",
@@ -222,7 +222,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "c128df1d1d43e24c5315fd48106b6a5701c635f0fe96492c4f6efa46fe270c44"
+   "sha256": "f34404ecaaab5bb3e505084e82d266edfeecc795a20f40e722ac065ebe411e4f"
   },
   "for-you/list-done--web--light.png": {
    "screen": "for-you",
@@ -231,7 +231,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "8ede7d304a811fe8cb298ff7741949ff92d815d81c72f41651dddcf982fe19fd"
+   "sha256": "0e82c78d1bbc3a9fdfe23b2177e336b81809a77a16ff60ad626ae420e0af58f3"
   },
   "for-you/list-spare--iphone--dark.png": {
    "screen": "for-you",
@@ -276,7 +276,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "2253f29686a00232d53ffdc17590297d585b881ff722667aad3774c651de28b2"
+   "sha256": "4921c1e527049d45f81ab53dd77ad0090ab0d38b65bcb55542090fb2c9948fa4"
   },
   "for-you/list-spare--web--light.png": {
    "screen": "for-you",
@@ -285,7 +285,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "a561e7fed4040c642bb5c35cfa5a57fbf5dd01614f58f60991b2174cc5abd3d1"
+   "sha256": "075cf688d6fcaec6ac80d6a0976dc8b9713dd17fa609a650afc6ca994ad81a7d"
   },
   "for-you/no-recommendation--iphone--dark.png": {
    "screen": "for-you",
@@ -330,7 +330,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "cd2a6ea2a710f2d194f62f2b3797d6cfc2df865ee31ce792faf7da070a3664f8"
+   "sha256": "c17586408b93361bb377a688d13c52f6a22748c35ba4a575d2ea61fd41559d28"
   },
   "for-you/no-recommendation--web--light.png": {
    "screen": "for-you",
@@ -339,7 +339,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "8f9e30343d3fac413a83a6ec8514b4d0e0c6009ff49c937250c48b09c8586cd7"
+   "sha256": "00a093c5d0c96ea1044eaf934d3ddb4b9ff99acc8ff8814531d3796b964462f9"
   },
   "for-you/row-menu--mac--dark.png": {
    "screen": "for-you",
@@ -366,7 +366,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "6b347768d3a1342ca0c50e043bbbc9af51ae0783570b6a796caa15f21cb85f94"
+   "sha256": "9f76d9e6085b2913158ceb656c5b94ed72e771c0a4ce4d2dd7470423357f26c1"
   },
   "for-you/row-menu--web--light.png": {
    "screen": "for-you",
@@ -375,7 +375,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "8fbe1f1d64ac21f93c7b51c6e0873a8ae44132c911ed320d31fdddfcedc7c384"
+   "sha256": "90fdc3ba371883df12fcdb501704d388d011889660f6a4613d88c2a0fca72e03"
   },
   "for-you/search--iphone--dark.png": {
    "screen": "for-you",
@@ -420,7 +420,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "a723e2b7bb8828f1de71e30d9e6561086e8a55b43ec1e83b59529c6a3fc8e318"
+   "sha256": "b2414c734a23398b19ba3388f180e78a076dd0b47283fd16f1c9c0f75a97e46b"
   },
   "for-you/search--web--light.png": {
    "screen": "for-you",
@@ -429,7 +429,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "550cfb6404f05c4b6a143f302d5707646a970251bdb3d2df9d54344211756f7e"
+   "sha256": "8139a67e16bfe991ee3a3e041d8237c93e3e9e38bd03f64a11987638285ce475"
   }
  }
 }

@@ -20,7 +20,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | list-done | state-list-done.json | iphone, mac, web | light, dark | Done tab |
 | list-spare | state-list-spare.json | iphone, mac, web | light, dark | Spare allowance tab |
 | empty | state-empty.json | iphone, mac, web | light, dark | nothing to show |
-| search | state-search.json | iphone, mac, web | light, dark | query "soak", one match |
+| search | state-search.json | iphone, mac, web | light, dark | query "overnight", one match that is in the opening message |
 | detail-question | state-detail-question.json | iphone, mac, web | light, dark | a question item opened |
 | row-menu | state-row-menu.json | mac, web | light, dark | context menu on a row |
 | no-recommendation | state-no-recommendation.json | iphone, mac, web | light, dark | a question with no recommended option |
@@ -35,7 +35,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-2 Tabs
-- rule: Tabs read "Needs you", "Done", "Spare allowance", each followed by its count. Web adds "All open" after "Needs you". The selected tab is semibold in the primary text colour; the others are medium in the tertiary colour; counts use the accent colour.
+- rule: Tabs read "Needs you", "Done", "Spare allowance", each followed by its count. Web adds "All open" after "Needs you". The selected tab is semibold in the primary text colour; the others are medium in the tertiary colour; counts use the accent colour. Counts follow the items: Needs you counts items awaiting the user, including a notice that was opened but not yet marked Seen; All open (web only) counts those plus items with an agent and other open items; Done counts closed items; Spare allowance counts queued spare items. The header badge equals the Needs you count.
 - states: list, list-done, list-spare
 - tokens: type.body, text.primary, text.tertiary, accent.fill
 - pairs: text.tertiary/surface.page, accent.fill/surface.page
@@ -67,7 +67,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-7 Time
-- rule: The age of the latest activity: "N min", "N h", "N d", "queued" for spare items. 11, tertiary colour, top right, 12 from the row edge, one fixed place.
+- rule: The age since the item was filed: "N min", "N h", "N d", "queued" for spare items. 11, tertiary colour, top right, 12 from the row edge, one fixed place.
 - states: list, list-spare
 - tokens: type.label, text.tertiary, space.6
 - measures: yes
@@ -92,7 +92,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-11 Button emphasis
-- rule: The recommended action is the one filled button (accent fill, on-accent text). The recommendation is the option index the item carries; default is the first. An item whose `recommended_index` is null has no recommendation, so every button on it is an outline, and a row then shows its first option as an outline: surface fill, accent text, 1 accent border. Nothing else in a row is ever filled.
+- rule: The recommended action is the one filled button (accent fill, on-accent text). The recommendation is the `recommended_index` of an item that carries a list of options (questions and decisions); the default is the first option. A null `recommended_index` on such an item means no recommendation, so every button on it is an outline, and a row then shows its first option as an outline: surface fill, accent text, 1 accent border. Approvals and notices carry no option list and no recommendation: their single button (Approve, Seen) is always filled. Nothing else in a row is ever filled.
 - states: list, no-recommendation
 - tokens: accent.fill, accent.on, surface.card, border.hair
 - pairs: accent.on/accent.fill, accent.fill/surface.card
@@ -136,6 +136,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - OP-3 iPhone latest message uses text.secondary; Mac and web use text.tertiary. Confirm the split is intended.
 - OP-4 The alert edge and the recommended-action field are small open tweaks, signed off when seen (see protocol/needs.md).
 - OP-5 In light, text.secondary and text.tertiary have the same value; they differ in dark. Decide whether light gets two values; until then native may use either in light.
+- OP-6 The row time is the age since the item was filed, as the prototype shows. An item with replies has a more recent last message (item 106 was filed 14 min ago and last answered 6 min ago); confirm whether the app should show the filing age or the latest-activity age.
 
 ## Rev log
 
