@@ -35,6 +35,8 @@ def main():
                 print(f"{rid} {name}: missing"); bad += 1; continue
             if isinstance(want, bool) or isinstance(want, str):
                 good = got in want.split("|") if isinstance(want, str) and "." in want and name.endswith(("colour", "fill", "text", "border")) else got == want
+            elif name.endswith("weight"):
+                good = got == want  # font weights must be equal, never within a tolerance
             else:
                 good = abs(float(got) - float(want)) <= tol
             if good:

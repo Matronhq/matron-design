@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""generator test: builds a throwaway token file where every `current` set is filled in, one colour is n/a in one theme only,
+and checks that CSS and Swift agree (a role n/a in one theme stays in both outputs as an optional in Swift); that a per-theme TODO fails
+before anything is written; and that target-wide n/a leaves the role out."""
+
+import copy, json, subprocess, sys, tempfile
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from _lib import ROOT, Report, load_json
+
+
+def run(tokens, out, target="apple"):
+    return subprocess.run(
+        [
+            sys.executable,
+            str(ROOT / "tools" / "generate"),
+            "--tokens",
+            str(tokens),
+            "--look",
+            "current",
+            "--target",
+            target,
+            "--out",
+            str(out),
+        ],
+        capture_output=True,
+        text=True,
+    )
+
+
+def main():
+    rep = Report("generator-test")
+    base = load_json(ROOT / "tokens" / "tokens.json")
+    t = copy.deepcopy(base)
+    for sec in ("dimensions", "colors", "shadows"):
+        for e in t[sec].values():
+            for tgt in ("web", "apple"):
+                e["current"][tgt] = copy.deepcopy(e["new"])
+    t["colors"]["kind.notice"]["current"]["apple"]["light"] = (
+        "n/a"  # concrete dark only
+    )
+    t["colors"]["kind.task"]["current"]["apple"]["dark"] = "n/a"  # concrete light only
+    t["colors"]["usage.ring"]["current"]["apple"] = "n/a"  # whole target n/a
+    t["shadows"]["shadow.float"]["current"]["apple"]["light"] = "n/a"
+    with tempfile.TemporaryDirectory() as tmp:
+        tok, out = Path(tmp) / "tokens.json", Path(tmp) / "out"
+        tok.write_text(json.dumps(t))
+        r = run(tok, out)
+        if r.returncode != 0:
+            rep.error("generate failed on a filled-in current set: " + r.stderr.strip())
+            return rep.finish()
+        swift = (out / "swift" / "MatronTokens.swift").read_text()
+        css = (out / "css" / "matron-tokens.css").read_text()
+        if (
+            "kindNotice: MatronColor?" not in swift
+            or "kindTask: MatronColor?" not in swift
+        ):
+            rep.error("a role that is n/a in one theme must be optional in Swift")
+        light = swift.split("public static let light")[1].split(
+            "public static let dark"
+        )[0]
+        dark = swift.split("public static let dark")[1]
+        if "kindNotice: nil" not in light or "kindNotice: MatronColor(" not in dark:
+            rep.error("kindNotice should be nil in light and concrete in dark")
+        if "kindTask: nil" not in dark or "kindTask: MatronColor(" not in light:
+            rep.error("kindTask should be concrete in light and nil in dark")
+        if "shadowFloat: nil" not in light:
+            rep.error("shadowFloat should be nil in light")
+        if "usageRing" in swift or "--matron-usage-ring" in css:
+            rep.error("a target-wide n/a role must be left out of both outputs")
+        light_css = css.split(':root[data-theme="dark"]')[0]
+        if "--matron-kind-notice" in light_css or "--matron-kind-notice" not in css:
+            rep.error("CSS should carry kind-notice for dark only")
+        # a TODO in one theme stops generation and writes nothing
+        t2 = copy.deepcopy(t)
+        t2["colors"]["text.primary"]["current"]["apple"]["dark"] = "TODO"
+        tok2, out2 = Path(tmp) / "tokens2.json", Path(tmp) / "out2"
+        tok2.write_text(json.dumps(t2))
+        r2 = run(tok2, out2)
+        if r2.returncode == 0 or out2.exists():
+            rep.error("a per-theme TODO must fail before anything is written")
+    return rep.finish()
+
+
+sys.exit(main())

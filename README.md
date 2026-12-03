@@ -37,9 +37,10 @@ Run `python3 tools/checks/run_all.py`. Python standard library only.
 
 | check | fails when |
 |---|---|
-| schema | tokens or a fixture breaks its schema |
+| schema | tokens or a fixture breaks its schema, or its counts, ids or time labels do not follow from the items |
 | contrast | a declared text pair is under its minimum (AA) in light or dark |
-| drift | `generated/` differs from a fresh `tools/generate` |
+| drift | `generated/` differs from a fresh `tools/generate`, or a generated file is not tracked |
+| generator test | the generator mishandles a filled-in `current` set, a per-theme n/a or a per-theme TODO |
 | spec-stamp | a spec, its metrics, frames, fixtures, tokens, components or rev disagree |
 | ownership | a tracked file has no declared owner |
 | leak-check | a secret or private data (emails, IPs, internal hostnames, home paths) is in the tree |

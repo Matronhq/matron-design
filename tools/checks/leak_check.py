@@ -15,7 +15,7 @@ RULES = [
     ("slack token", re.compile(r"\bxox[abprs]-[A-Za-z0-9-]{10,}\b")),
     ("api key shape", re.compile(r"\b(?:sk|pk|rk)[-_](?:live|test|ant|proj)?[-_]?[A-Za-z0-9]{24,}\b")),
     ("bearer token", re.compile(r"(?i)\bbearer\s+[A-Za-z0-9._~+/=-]{24,}")),
-    ("password assignment", re.compile(r"(?i)\b(?:password|passwd|secret|api[_-]?key|token)\b\s*[:=]\s*[\"'][^\"'\s]{8,}[\"']")),
+    ("password assignment", re.compile(r"(?i)[\"']?\b(?:password|passwd|secret|api[_-]?key|token)\b[\"']?\s*[:=]\s*[\"'][^\"'\s]{8,}[\"']")),
     ("email address", re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}\b")),
     ("ipv4 address", re.compile(r"(?<![\d.])(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)(?![\d.])")),
     ("internal hostname", re.compile(r"\b[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:internal|local|lan|corp|intranet|ts\.net)\b")),
@@ -29,8 +29,8 @@ SKIP_SUFFIX = ()
 
 def files(base):
     if base:
-        out = subprocess.run(["git", "-C", str(ROOT), "diff", "--name-only", "--diff-filter=d", f"{base}...HEAD"], capture_output=True, text=True, check=True).stdout
-        return [p for p in out.splitlines() if p]
+        out = subprocess.run(["git", "-C", str(ROOT), "diff", "--name-only", "-z", "--diff-filter=d", f"{base}...HEAD"], capture_output=True, text=True, check=True).stdout
+        return [p for p in out.split("\0") if p]  # -z: git does not quote non-ASCII paths
     return tracked_files()
 
 
@@ -50,6 +50,12 @@ def self_test():
     scan_text("mail me at someone@example.org from 10.1.2.3 on host.internal in /home/x/y and ~/work/x; password = 'hunter2hunter2'", "t", hits)  # leak-check: allow
     kinds = {h.split(": ")[1] for h in hits}
     want = {"email address", "ipv4 address", "internal hostname", "home path", "password assignment"}
+    json_style = []
+    scan_text('{"password":"hunter2hunter2"}', "t", json_style)  # leak-check: allow
+    scan_text("{'api_key': 'abcdefgh12345678'}", "t", json_style)  # leak-check: allow
+    if len(json_style) < 2:
+        print("leak-check self-test FAILED, missed a JSON-style secret")
+        return 1
     tilde = []
     scan_text("open ~/projects/notes", "t", tilde)  # leak-check: allow
     if not tilde:

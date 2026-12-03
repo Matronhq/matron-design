@@ -20,8 +20,8 @@ def die(msg):
     sys.exit("generate: " + msg)
 
 
-def load():
-    raw = SRC.read_bytes()
+def load(src=None):
+    raw = Path(src or SRC).read_bytes()
     return json.loads(raw), hashlib.sha256(raw).hexdigest()
 
 
@@ -134,23 +134,28 @@ def gen_swift(t, look, target, digest):
             L.append(f"    /// {e['use']} ({what})")
             L.append(f"    public static let {camel(n)}{suffix}: CGFloat = {num(v)}")
         L += ["}", ""]
-    colors = [(n, e) for n, e in t["colors"].items() if pick(e, look, target, n, "light") is not None]
-    shadows = [(n, e) for n, e in t["shadows"].items() if pick(e, look, target, n, "light") is not None]
+    # a role that is n/a in one theme only stays in both palettes as an optional, nil where it is n/a, so Swift matches the CSS
+    def present(e, n):
+        return [pick(e, look, target, n, th) is not None for th in THEMES]
+    colors = [(n, e) for n, e in t["colors"].items() if any(present(e, n))]
+    shadows = [(n, e) for n, e in t["shadows"].items() if any(present(e, n))]
     L.append("public struct MatronPalette: Equatable, Sendable {")
     for n, e in colors:
-        L.append(f"    /// {e['use']}")
-        L.append(f"    public let {camel(n)}: MatronColor")
+        L.append(f"    /// {e['use']}" + ("" if all(present(e, n)) else " (nil in a theme where the role is n/a)"))
+        L.append(f"    public let {camel(n)}: MatronColor{'' if all(present(e, n)) else '?'}")
     for n, e in shadows:
-        L.append(f"    /// {e['use']}")
-        L.append(f"    public let {camel(n)}: [MatronShadowLayer]")
+        L.append(f"    /// {e['use']}" + ("" if all(present(e, n)) else " (nil in a theme where the role is n/a)"))
+        L.append(f"    public let {camel(n)}: [MatronShadowLayer]{'' if all(present(e, n)) else '?'}")
     for theme in THEMES:
         L.append(f"    public static let {theme} = MatronPalette(")
         rows = []
         for n, e in colors:
-            rows.append(f"        {camel(n)}: {sw_color(pick(e, look, target, n, theme))}")
+            v = pick(e, look, target, n, theme)
+            rows.append(f"        {camel(n)}: {'nil' if v is None else sw_color(v)}")
         for n, e in shadows:
-            ls = ", ".join(f"MatronShadowLayer(x: {num(l['x'])}, y: {num(l['y'])}, blur: {num(l['blur'])}, spread: {num(l['spread'])}, color: {sw_color(l['color'])})" for l in pick(e, look, target, n, theme))
-            rows.append(f"        {camel(n)}: [{ls}]")
+            v = pick(e, look, target, n, theme)
+            ls = "nil" if v is None else "[" + ", ".join(f"MatronShadowLayer(x: {num(l['x'])}, y: {num(l['y'])}, blur: {num(l['blur'])}, spread: {num(l['spread'])}, color: {sw_color(l['color'])})" for l in v) + "]"
+            rows.append(f"        {camel(n)}: {ls}")
         L.append(",\n".join(rows))
         L.append("    )")
     L += ["}", ""]
@@ -161,11 +166,12 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--look", choices=["new", "current"], default="new")
     ap.add_argument("--target", choices=["web", "apple"], default="web", help="which current set to read; ignored for --look new")
+    ap.add_argument("--tokens", help="read this token file instead of tokens/tokens.json (used by the generator test)")
     ap.add_argument("--out", help="output directory; required with --look current so the committed generated/ files stay the new look")
     a = ap.parse_args()
     if a.look == "current" and not a.out:
         ap.error("--look current needs --out (generated/ holds the new look and is checked for drift)")
-    t, digest = load()
+    t, digest = load(a.tokens)
     out = Path(a.out) if a.out else ROOT / "generated"
     css = gen_css(t, a.look, a.target, digest)  # build both outputs before writing either
     swift = gen_swift(t, a.look, a.target, digest)
