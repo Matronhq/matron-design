@@ -1,0 +1,435 @@
+{
+ "format": 1,
+ "spec_rev": 1,
+ "source_build": {
+  "prototype": "matron-ui-proposal-v3",
+  "file": "matron-ui-proposal-v3.html",
+  "sha256": "ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb",
+  "rendered_from_sha256": "d29107d2bf155361d5f48b6e9b09a0fde8012a88e55ee66f5e9624e1c6a86f47",
+  "text_substitutions": 25,
+  "mock_content": "generic, rewritten for this repo; item numbers 101 to 141"
+ },
+ "render": {
+  "tool": "Playwright with Chromium headless shell 146",
+  "scale": 1,
+  "animations": "disabled",
+  "hash_flags": "screen=foryou, dev=phone|mac|web (mac and web at mw=1280), theme=light|dark, chrome=0, nofit=1, capfreeze=1",
+  "note": "Two renders of the same build gave identical pixels on the machine that made them; some PNGs were then re-encoded losslessly so their bytes pass the public-repo scrub. Pixels can differ on other machines (fonts, GPU); the frames are references to look at, and metrics.json is what a check compares."
+ },
+ "frames": {
+  "for-you/detail-question--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "detail-question",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "7a09e27dfb6b2e71606b1f5efa04812e68e0ae1ac649eb0e047f68fbc476f78f"
+  },
+  "for-you/detail-question--iphone--light.png": {
+   "screen": "for-you",
+   "state": "detail-question",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "4cf1536e0d5dd509f2fb20c08c3168d7f2641e0974f7eccdef304b5b8f0bfbdb"
+  },
+  "for-you/detail-question--mac--dark.png": {
+   "screen": "for-you",
+   "state": "detail-question",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "62fad4b1de1fbe2086a4754043b6860a1c7cc9b1050dd80dfb730d84a8e8a922"
+  },
+  "for-you/detail-question--mac--light.png": {
+   "screen": "for-you",
+   "state": "detail-question",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "922bace87af5071f655a5b578710615d367ac695a428767a35ef117cec14b846"
+  },
+  "for-you/detail-question--web--dark.png": {
+   "screen": "for-you",
+   "state": "detail-question",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "332964c3bdbc08ac6aa927373c605da129a4f9b03a46bd8a15b0206c21b4b90b"
+  },
+  "for-you/detail-question--web--light.png": {
+   "screen": "for-you",
+   "state": "detail-question",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "834f215f91b18d56f8717ba20e1e98e19ac8e5b6148ba8f9c2e9c67032b6ee7e"
+  },
+  "for-you/empty--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "empty",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "6c5ab118fd94705fb282db992480e33d7a7a5c2424edb735782e2dcf62424fff"
+  },
+  "for-you/empty--iphone--light.png": {
+   "screen": "for-you",
+   "state": "empty",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "50dfd3f230b7f18626a4c6dcf6dd450e8663466963f3ba0db72d04031f5da2a2"
+  },
+  "for-you/empty--mac--dark.png": {
+   "screen": "for-you",
+   "state": "empty",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "1bbf8433ecb3c7e936a47f0d8101697011ea8f2f22bf3b74d0ac88ae206d661a"
+  },
+  "for-you/empty--mac--light.png": {
+   "screen": "for-you",
+   "state": "empty",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ed37b24c7270af4000eb7b40b8a2e817948ea22496c858d90857b5eec59b2996"
+  },
+  "for-you/empty--web--dark.png": {
+   "screen": "for-you",
+   "state": "empty",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "2aa3c5b98944b2c137bb822e445dc6b9e1cbd6a1a1c4ff9cd3f47a33492a7af8"
+  },
+  "for-you/empty--web--light.png": {
+   "screen": "for-you",
+   "state": "empty",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "5e9c2ece5250036ea053a4a8221681dae871e7dbc67009f6e2b4ff89577822d4"
+  },
+  "for-you/list--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "list",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "04c1b16c8e84b4a125b43075cf971e8aa24b26c2e271e7e168fdb181aabeaffe"
+  },
+  "for-you/list--iphone--light.png": {
+   "screen": "for-you",
+   "state": "list",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "6f1144b76022c54e7706c8992d4eef8357cf78d9c7c97d250ebb02c7c7825097"
+  },
+  "for-you/list--mac--dark.png": {
+   "screen": "for-you",
+   "state": "list",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "325c208bd976cf1dffa0b484104c608356f501f7b25ef8809763bad9fdb34054"
+  },
+  "for-you/list--mac--light.png": {
+   "screen": "for-you",
+   "state": "list",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "7306aa0e573aa5bdadc18f565b65fecda88a91123f42fdfec8c2d326448f2180"
+  },
+  "for-you/list--web--dark.png": {
+   "screen": "for-you",
+   "state": "list",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "dc92b73ddb63bc3d63ee3392f6ac7185d20d1a7cf9da7e6be0e364e5ce6051aa"
+  },
+  "for-you/list--web--light.png": {
+   "screen": "for-you",
+   "state": "list",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "62ff8f452358733d1168d37631b86bdabd54d3a2a1bf3d4371aca4cda06199b0"
+  },
+  "for-you/list-done--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "list-done",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "5086767d185ff8f1d6dd01e87c2e9b6fed097e9be518791df24c3ffaafb2ca60"
+  },
+  "for-you/list-done--iphone--light.png": {
+   "screen": "for-you",
+   "state": "list-done",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "f5d8132cff492c5799d2821204ea7495413b7a2c83f084c20e0e2ffb0c0d23f1"
+  },
+  "for-you/list-done--mac--dark.png": {
+   "screen": "for-you",
+   "state": "list-done",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "e34559e0a5478caf175ed705e7a45f123d985043fff45672b835a0669588a40a"
+  },
+  "for-you/list-done--mac--light.png": {
+   "screen": "for-you",
+   "state": "list-done",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "1ea1d8025609f44a793df4be6ccfb2a1058126d0fe453448c3bb8c1c6feb0c3f"
+  },
+  "for-you/list-done--web--dark.png": {
+   "screen": "for-you",
+   "state": "list-done",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "c128df1d1d43e24c5315fd48106b6a5701c635f0fe96492c4f6efa46fe270c44"
+  },
+  "for-you/list-done--web--light.png": {
+   "screen": "for-you",
+   "state": "list-done",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "8ede7d304a811fe8cb298ff7741949ff92d815d81c72f41651dddcf982fe19fd"
+  },
+  "for-you/list-spare--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "list-spare",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "26cec4b56e3c5086c85ddb7909d7feba2e985bf4a4466c601dbb130d79221469"
+  },
+  "for-you/list-spare--iphone--light.png": {
+   "screen": "for-you",
+   "state": "list-spare",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "a5e71cc1a49e4e5e5777d7f1ebe42f4da9241c5c7b2f9b484e510ad122c1a4ca"
+  },
+  "for-you/list-spare--mac--dark.png": {
+   "screen": "for-you",
+   "state": "list-spare",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "8caf1135fd2420d96e676edb2707c9998979f1a5499ffc4fc8a5a2b5233b3855"
+  },
+  "for-you/list-spare--mac--light.png": {
+   "screen": "for-you",
+   "state": "list-spare",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "c64add9d72cc0c35c50d83dec64d01258073e2aa35cadcb1747072e57fbd8bdd"
+  },
+  "for-you/list-spare--web--dark.png": {
+   "screen": "for-you",
+   "state": "list-spare",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "2253f29686a00232d53ffdc17590297d585b881ff722667aad3774c651de28b2"
+  },
+  "for-you/list-spare--web--light.png": {
+   "screen": "for-you",
+   "state": "list-spare",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "a561e7fed4040c642bb5c35cfa5a57fbf5dd01614f58f60991b2174cc5abd3d1"
+  },
+  "for-you/no-recommendation--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "no-recommendation",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "604ad39fbacadf687b9d7c7c51f3257729f379256a6467500c5d63d3dea177bb"
+  },
+  "for-you/no-recommendation--iphone--light.png": {
+   "screen": "for-you",
+   "state": "no-recommendation",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "cb5e7b91c4cf35218f2ccc9d80b9a188ba336153da12574be495672ed2a8dc28"
+  },
+  "for-you/no-recommendation--mac--dark.png": {
+   "screen": "for-you",
+   "state": "no-recommendation",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "b61eee4d30f15957bddc913151f65283e7808b7fa6d18c15f2ae7c7e52f81cd3"
+  },
+  "for-you/no-recommendation--mac--light.png": {
+   "screen": "for-you",
+   "state": "no-recommendation",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "4ff0e92010ee942062e396ca6f007c61ff2ebde9375167d5de64d3ef66ba2506"
+  },
+  "for-you/no-recommendation--web--dark.png": {
+   "screen": "for-you",
+   "state": "no-recommendation",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "cd2a6ea2a710f2d194f62f2b3797d6cfc2df865ee31ce792faf7da070a3664f8"
+  },
+  "for-you/no-recommendation--web--light.png": {
+   "screen": "for-you",
+   "state": "no-recommendation",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "8f9e30343d3fac413a83a6ec8514b4d0e0c6009ff49c937250c48b09c8586cd7"
+  },
+  "for-you/row-menu--mac--dark.png": {
+   "screen": "for-you",
+   "state": "row-menu",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "78da3fc31d4ea6ff1c1f8336f592ed311304e7838def45473c18ecbaca775272"
+  },
+  "for-you/row-menu--mac--light.png": {
+   "screen": "for-you",
+   "state": "row-menu",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "0c16b37fe1520d6da5056caf235f620f6550e45920c3226d43223a6c4d5ce064"
+  },
+  "for-you/row-menu--web--dark.png": {
+   "screen": "for-you",
+   "state": "row-menu",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "6b347768d3a1342ca0c50e043bbbc9af51ae0783570b6a796caa15f21cb85f94"
+  },
+  "for-you/row-menu--web--light.png": {
+   "screen": "for-you",
+   "state": "row-menu",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "8fbe1f1d64ac21f93c7b51c6e0873a8ae44132c911ed320d31fdddfcedc7c384"
+  },
+  "for-you/search--iphone--dark.png": {
+   "screen": "for-you",
+   "state": "search",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "88a1db9d965da6bb79ad6604fa70fe79043adea6cf5cd3c0fdb200d72b0d135b"
+  },
+  "for-you/search--iphone--light.png": {
+   "screen": "for-you",
+   "state": "search",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "5d1525ce532b241248caf2445a1e9ce41417297502f22ac7bfb86a2578f33a80"
+  },
+  "for-you/search--mac--dark.png": {
+   "screen": "for-you",
+   "state": "search",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "24726ed4112082f31a227260ac9ea7460ee3d16a4f97124a41a7061546a53b5c"
+  },
+  "for-you/search--mac--light.png": {
+   "screen": "for-you",
+   "state": "search",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "0fc0561d87b643d04e2d43df51df0748a23f56617d6730c848a1a5929e2e73be"
+  },
+  "for-you/search--web--dark.png": {
+   "screen": "for-you",
+   "state": "search",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "a723e2b7bb8828f1de71e30d9e6561086e8a55b43ec1e83b59529c6a3fc8e318"
+  },
+  "for-you/search--web--light.png": {
+   "screen": "for-you",
+   "state": "search",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "550cfb6404f05c4b6a143f302d5707646a970251bdb3d2df9d54344211756f7e"
+  }
+ }
+}

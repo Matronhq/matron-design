@@ -1,0 +1,562 @@
+{
+ "format": 1,
+ "spec_rev": 1,
+ "source_build": {
+  "prototype": "matron-ui-proposal-v3",
+  "sha256": "ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb"
+ },
+ "note": "Measured from the prototype build named in frames.json, on the row for item 2160 (list states) unless a measure says otherwise. Colours are role names from tokens.json (the roles whose new value matches in both themes); a native build passes when its colour resolves to a listed role. Lengths are CSS px at 1x; native readings in points compare with a tolerance of 0.5.",
+ "tolerance": {
+  "length": 0.5,
+  "font_weight": 0,
+  "colour": "role"
+ },
+ "frame_sizes": {
+  "iphone": [
+   390,
+   845
+  ],
+  "mac": [
+   1280,
+   801
+  ],
+  "web": [
+   1280,
+   801
+  ]
+ },
+ "rules": {
+  "FY-1": {
+   "measures": {
+    "title.size": {
+     "iphone": 28,
+     "mac": 20,
+     "web": 20
+    },
+    "title.weight": {
+     "iphone": 700,
+     "mac": 600,
+     "web": 600
+    },
+    "title.colour": {
+     "iphone": "text.primary",
+     "mac": "text.primary",
+     "web": "text.primary"
+    },
+    "badge.width": {
+     "iphone": 27,
+     "mac": 27,
+     "web": 27
+    },
+    "badge.height": {
+     "iphone": 22,
+     "mac": 22,
+     "web": 22
+    },
+    "badge.fill": {
+     "iphone": "badge.needs-you",
+     "mac": "badge.needs-you",
+     "web": "badge.needs-you"
+    },
+    "badge.text": {
+     "iphone": "surface.page",
+     "mac": "surface.page",
+     "web": "surface.page"
+    },
+    "badge.size": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "badge.weight": {
+     "iphone": 600,
+     "mac": 600,
+     "web": 600
+    },
+    "badge.gap-after-title": {
+     "iphone": 8,
+     "mac": 8,
+     "web": 8
+    }
+   }
+  },
+  "FY-2": {
+   "measures": {
+    "tabs.count": {
+     "iphone": 3,
+     "mac": 3,
+     "web": 4
+    },
+    "tabs.labels": {
+     "iphone": "Needs you|Done|Spare allowance",
+     "mac": "Needs you|Done|Spare allowance",
+     "web": "Needs you|All open|Done|Spare allowance"
+    },
+    "tabs.height": {
+     "iphone": 40,
+     "mac": 37.2,
+     "web": 37.2
+    },
+    "tab.size": {
+     "iphone": 15,
+     "mac": 13,
+     "web": 13
+    },
+    "tab.selected.weight": {
+     "iphone": 600,
+     "mac": 600,
+     "web": 600
+    },
+    "tab.selected.colour": {
+     "iphone": "text.primary",
+     "mac": "text.primary",
+     "web": "text.primary"
+    },
+    "tab.other.weight": {
+     "iphone": 500,
+     "mac": 500,
+     "web": 500
+    },
+    "tab.other.colour": {
+     "iphone": "text.tertiary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
+    },
+    "tab.count.size": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "tab.count.colour": {
+     "iphone": "accent.fill",
+     "mac": "accent.fill",
+     "web": "accent.fill"
+    }
+   }
+  },
+  "FY-3": {
+   "measures": {
+    "field.height": {
+     "iphone": 44,
+     "mac": 40,
+     "web": 40
+    },
+    "field.size": {
+     "iphone": 15,
+     "mac": 13,
+     "web": 13
+    },
+    "field.placeholder": {
+     "iphone": "Search",
+     "mac": "Search For you",
+     "web": "Search For you"
+    },
+    "field.radius": {
+     "mac": 11,
+     "web": 11
+    },
+    "field.fill": {
+     "mac": "surface.sunken",
+     "web": "surface.sunken"
+    },
+    "result.rows": {
+     "iphone": 1,
+     "mac": 1,
+     "web": 1
+    },
+    "result.first-title": {
+     "iphone": "Which box should run the nightly build?",
+     "mac": "Which box should run the nightly build?",
+     "web": "Which box should run the nightly build?"
+    }
+   }
+  },
+  "FY-4": {
+   "measures": {
+    "row.height": {
+     "iphone": 70.3,
+     "mac": 70.3,
+     "web": 70.3
+    },
+    "row.padding-top": {
+     "iphone": 6,
+     "mac": 6,
+     "web": 6
+    },
+    "row.padding-bottom": {
+     "iphone": 6,
+     "mac": 6,
+     "web": 6
+    },
+    "row.padding-x": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "gap.title-summary": {
+     "iphone": 2,
+     "mac": 2,
+     "web": 2
+    },
+    "gap.summary-meta": {
+     "iphone": 2,
+     "mac": 2,
+     "web": 2
+    }
+   }
+  },
+  "FY-5": {
+   "measures": {
+    "glyph.size": {
+     "iphone": 18,
+     "mac": 18,
+     "web": 18
+    },
+    "glyph.inset": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "glyph.colour": {
+     "iphone": "text.tertiary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
+    },
+    "text.inset": {
+     "iphone": 40,
+     "mac": 40,
+     "web": 40
+    }
+   }
+  },
+  "FY-6": {
+   "measures": {
+    "title.size": {
+     "iphone": 15,
+     "mac": 15,
+     "web": 15
+    },
+    "title.weight": {
+     "iphone": 600,
+     "mac": 700,
+     "web": 700
+    },
+    "title.colour": {
+     "iphone": "text.primary",
+     "mac": "text.primary",
+     "web": "text.primary"
+    },
+    "title.line-height": {
+     "iphone": 19.5,
+     "mac": 19.5,
+     "web": 19.5
+    },
+    "title.gap-to-time": {
+     "iphone": 8,
+     "mac": 8,
+     "web": 8
+    }
+   }
+  },
+  "FY-7": {
+   "measures": {
+    "time.size": {
+     "iphone": 11,
+     "mac": 11,
+     "web": 11
+    },
+    "time.colour": {
+     "iphone": "text.tertiary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
+    },
+    "time.inset-right": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    }
+   }
+  },
+  "FY-8": {
+   "measures": {
+    "summary.size": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "summary.weight": {
+     "iphone": 400,
+     "mac": 400,
+     "web": 400
+    },
+    "summary.colour": {
+     "iphone": "text.secondary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
+    },
+    "summary.line-height": {
+     "iphone": 16.8,
+     "mac": 16.8,
+     "web": 16.8
+    }
+   }
+  },
+  "FY-9": {
+   "measures": {
+    "meta.size": {
+     "iphone": 11,
+     "mac": 11,
+     "web": 11
+    },
+    "meta.colour": {
+     "iphone": "text.tertiary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
+    },
+    "meta.line-height": {
+     "iphone": 16.8,
+     "mac": 16.8,
+     "web": 16.8
+    },
+    "meta.items": {
+     "iphone": "num|bx|cm",
+     "mac": "num|bx|cm",
+     "web": "num|bx|cm"
+    }
+   }
+  },
+  "FY-10": {
+   "measures": {
+    "button.height": {
+     "iphone": 24,
+     "mac": 24,
+     "web": 24
+    },
+    "button.size": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "button.weight": {
+     "iphone": 500,
+     "mac": 500,
+     "web": 500
+    },
+    "button.padding-x": {
+     "iphone": 10,
+     "mac": 10,
+     "web": 10
+    },
+    "button.radius": {
+     "iphone": 8,
+     "mac": 8,
+     "web": 8
+    },
+    "button.inset-right": {
+     "iphone": 12,
+     "mac": 12,
+     "web": 12
+    },
+    "button.centre-offset": {
+     "iphone": 0,
+     "mac": 0,
+     "web": 0
+    },
+    "button.gap-to-summary": {
+     "iphone": 10,
+     "mac": 10,
+     "web": 10
+    },
+    "button.visible-per-row": {
+     "iphone": 1,
+     "mac": 1,
+     "web": 1
+    },
+    "rows.with-two-visible-buttons": {
+     "iphone": 0,
+     "mac": 0,
+     "web": 0
+    },
+    "button.label.question-row": {
+     "iphone": "Keep it here",
+     "mac": "Keep it here",
+     "web": "Keep it here"
+    }
+   }
+  },
+  "FY-11": {
+   "measures": {
+    "recommended.fill": {
+     "iphone": "accent.fill",
+     "mac": "accent.fill",
+     "web": "accent.fill"
+    },
+    "recommended.text": {
+     "iphone": "accent.on",
+     "mac": "accent.on",
+     "web": "accent.on"
+    },
+    "recommended.filled": {
+     "iphone": true,
+     "mac": true,
+     "web": true
+    },
+    "none.fill": {
+     "iphone": "surface.card",
+     "mac": "surface.card",
+     "web": "surface.card"
+    },
+    "none.text": {
+     "iphone": "accent.fill",
+     "mac": "accent.fill",
+     "web": "accent.fill"
+    },
+    "none.border": {
+     "iphone": "accent.fill",
+     "mac": "accent.fill",
+     "web": "accent.fill"
+    },
+    "none.border-width": {
+     "iphone": 1,
+     "mac": 1,
+     "web": 1
+    },
+    "none.filled": {
+     "iphone": false,
+     "mac": false,
+     "web": false
+    },
+    "none.label": {
+     "iphone": "Keep it here",
+     "mac": "Keep it here",
+     "web": "Keep it here"
+    },
+    "rows.with-two-filled": {
+     "iphone": 0,
+     "mac": 0,
+     "web": 0
+    }
+   }
+  },
+  "FY-12": {
+   "measures": {
+    "selected.fill": {
+     "mac": "surface.card",
+     "web": "surface.card"
+    },
+    "selected.radius": {
+     "mac": 0,
+     "web": 0
+    }
+   }
+  },
+  "FY-13": {
+   "measures": {
+    "done.title.colour": {
+     "iphone": "text.secondary",
+     "mac": "text.secondary",
+     "web": "text.secondary"
+    },
+    "done.buttons-visible": {
+     "iphone": 0,
+     "mac": 0,
+     "web": 0
+    },
+    "spare.buttons-visible": {
+     "iphone": 0,
+     "mac": 0,
+     "web": 0
+    },
+    "done.rows": {
+     "iphone": 24,
+     "mac": 24,
+     "web": 24
+    },
+    "spare.rows": {
+     "iphone": 4,
+     "mac": 4,
+     "web": 4
+    }
+   }
+  },
+  "FY-14": {
+   "measures": {
+    "title.size": {
+     "iphone": 13,
+     "mac": 13,
+     "web": 13
+    },
+    "title.colour": {
+     "iphone": "text.primary",
+     "mac": "text.primary",
+     "web": "text.primary"
+    },
+    "body.size": {
+     "iphone": 13,
+     "mac": 13,
+     "web": 13
+    },
+    "body.colour": {
+     "iphone": "text.tertiary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
+    },
+    "title": {
+     "iphone": "Nothing needs you",
+     "mac": "Nothing needs you",
+     "web": "Nothing needs you"
+    },
+    "body": {
+     "iphone": "You are caught up.",
+     "mac": "You are caught up.",
+     "web": "You are caught up."
+    },
+    "rows": {
+     "iphone": 0,
+     "mac": 0,
+     "web": 0
+    }
+   }
+  },
+  "FY-15": {
+   "measures": {
+    "menu.items": {
+     "mac": "Split it out|Mark done|Open in detail|Copy link|Dismiss",
+     "web": "Split it out|Mark done|Open in detail|Copy link|Dismiss"
+    },
+    "menu.item.height": {
+     "mac": 32.2,
+     "web": 32.2
+    },
+    "menu.item.size": {
+     "mac": 13,
+     "web": 13
+    },
+    "menu.radius": {
+     "mac": 16,
+     "web": 16
+    },
+    "menu.min-width": {
+     "mac": 156,
+     "web": 156
+    },
+    "menu.destructive.colour": {
+     "mac": "status.failed",
+     "web": "status.failed"
+    },
+    "menu.first-focused": {
+     "mac": true,
+     "web": true
+    }
+   }
+  },
+  "FY-16": {
+   "measures": {
+    "list.width": {
+     "mac": 435,
+     "web": 435
+    }
+   }
+  }
+ }
+}
