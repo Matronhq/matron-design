@@ -6,4 +6,5 @@ here = Path(__file__).resolve().parent
 rc = 0
 for name in ("schema", "contrast", "drift", "generate_test", "spec_stamp", "ownership", "leak_check"):
     rc |= subprocess.run([sys.executable, str(here / f"{name}.py")]).returncode
+rc |= subprocess.run([sys.executable, str(here / "schema.py"), "--self-test"]).returncode
 sys.exit(1 if rc else 0)

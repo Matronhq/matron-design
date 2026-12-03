@@ -85,15 +85,22 @@ def gen_css(t, look, target, digest):
     out += [":root{"] + dims + ["}"]
 
     def themed(theme):
+        """Rules for one theme. A role that is n/a in this theme but set in the other is reset with `initial` (an invalid value, like nil in
+        Swift) so it does not inherit the other theme's value through a nested theme scope or the dark media query."""
+        other = "dark" if theme == "light" else "light"
         rows = []
         for n, e in t["colors"].items():
             v = pick(e, look, target, n, theme)
             if v is not None:
                 rows.append(f"  {cssname(n)}:{v};")
+            elif pick(e, look, target, n, other) is not None:
+                rows.append(f"  {cssname(n)}:initial;")
         for n, e in t["shadows"].items():
             v = pick(e, look, target, n, theme)
             if v is not None:
                 rows.append(f"  {cssname(n)}:{css_shadow(v)};")
+            elif pick(e, look, target, n, other) is not None:
+                rows.append(f"  {cssname(n)}:initial;")
         return rows
     out += [':root,:root[data-theme="light"]{'] + themed("light") + ["}"]
     out += [':root[data-theme="dark"]{'] + themed("dark") + ["}"]

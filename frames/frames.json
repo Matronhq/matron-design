@@ -5,8 +5,8 @@
   "prototype": "matron-ui-proposal-v3",
   "file": "matron-ui-proposal-v3.html",
   "sha256": "ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb",
-  "rendered_from_sha256": "8eaecbce0068309522e6113073cfb6eebef9f44614ac7d6128cb9908632a05cd",
-  "text_substitutions": 29,
+  "rendered_from_sha256": "ab1cbe719de84f214dd63934431cb4742f89d813c49fe81213022e8837d2c3fc",
+  "text_substitutions": 32,
   "mock_content": "generic, rewritten for this repo; item numbers 101 to 141"
  },
  "render": {
@@ -24,7 +24,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "3c7507774c292454e17642dfa355ad1884875ad72611c97e1981d18189988bc6"
+   "sha256": "333d66f934bce4ca9486680ed4f5674800f22b63708ffc5b85c16878b0a8fc78"
   },
   "for-you/detail-question--iphone--light.png": {
    "screen": "for-you",
@@ -33,7 +33,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "8cc2f48e08500bab0cfdad69cb722fccba9b0e1934a8bfaa0de7f04c8be7e628"
+   "sha256": "79f27b6ddc8ef8737bbcb037c59c7aa130bdfd681b143ed9b039791cbd80aec8"
   },
   "for-you/detail-question--mac--dark.png": {
    "screen": "for-you",
@@ -42,7 +42,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "4a6d5c4abddf4782331fa37f6da046c3cfbfd7e08444c118cde85f33b47006dc"
+   "sha256": "ce3d2e09f6764c6c386c9209ae89d4555808ded77d24f8df95faedd1aa7a8713"
   },
   "for-you/detail-question--mac--light.png": {
    "screen": "for-you",
@@ -51,7 +51,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "587bdbc6e4c17c798a37b32b8c00c4aa7ef8c16558630262aced6d1394175007"
+   "sha256": "b2836d802b1ab7d1e03d30f915159c060226e7e7386bdd097b37dac338802a1d"
   },
   "for-you/detail-question--web--dark.png": {
    "screen": "for-you",
@@ -60,7 +60,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ec0f29ce7f8470276ff89cf62bcc5631e4361a0fff96c9ea2d9e597fdc86ea02"
+   "sha256": "efa8cc2c7a870830bb84176389440b2a153f530043f87e4611953e9a1b1f8703"
   },
   "for-you/detail-question--web--light.png": {
    "screen": "for-you",
@@ -69,7 +69,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "7dbd17bd9272e9fea74d31e92665e421fe2716ef5af042761f97d914c07f56bd"
+   "sha256": "aceaba396bb6432f878c657b1070592682fc4449e0c95121dd4b412b6b30a6c6"
   },
   "for-you/empty--iphone--dark.png": {
    "screen": "for-you",

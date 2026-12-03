@@ -18,6 +18,7 @@
     {"glob": "screens/*", "owner": "design"},
     {"glob": "fixtures/*", "owner": "design"},
     {"glob": "protocol/*", "owner": "design"},
-    {"glob": "tools/*", "owner": "design"}
+    {"glob": "tools/*", "owner": "design"},
+    {"glob": "Package.swift", "owner": "design"}
   ]
 }

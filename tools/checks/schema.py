@@ -66,12 +66,17 @@ def main():
             f"{todo} current-value slots are TODO (each app team fills its own target)"
         )
     # fixtures: each file is checked against fixtures/schema/<kind>.schema.json named by its "kind"
-    fdir = ROOT / "fixtures"
+    check_fixtures(ROOT / "fixtures", rep)
+    return rep.finish()
+
+
+def check_fixtures(fdir, rep):
+    root = fdir.parent
     valid = {}  # path -> data, only for files that passed structural validation
     for p in sorted(fdir.glob("*/*.json")):
         if p.parent.name == "schema":
             continue
-        rel = p.relative_to(ROOT)
+        rel = p.relative_to(root)
         data = read(p, rep)
         if data is None:
             continue
@@ -88,11 +93,16 @@ def main():
             rep.error(f"{rel} {e}")
         if not errs:
             valid[p] = data
+    for p, data in list(valid.items()):
+        want = "for-you-items" if p.name == "items.json" else "for-you-state" if p.name.startswith("state-") else None
+        if want and data["kind"] != want:
+            rep.error(f"{p.relative_to(root)}: kind is {data['kind']!r} but a file with this name must be {want!r}")
+            del valid[p]
     # reference and membership rules, only for fixtures that are structurally sound
     for p, data in valid.items():
         if data["kind"] != "for-you-state":
             continue
-        rel = p.relative_to(ROOT)
+        rel = p.relative_to(root)
         ents = valid.get(p.parent / "items.json")
         if ents is None:
             rep.error(f"{rel}: items.json next to it is missing or invalid")
@@ -152,9 +162,31 @@ def main():
             for i in data["items"]:
                 if i["status"] == "done" and "resolution" not in i:
                     rep.error(
-                        f"{p.relative_to(ROOT)}: closed item {i['id']} has no resolution"
+                        f"{p.relative_to(root)}: closed item {i['id']} has no resolution"
                     )
+
+
+def self_test():
+    """A state fixture placed in items.json must be reported, not crash; a non-object fixture must be reported."""
+    import shutil, tempfile
+    rep = Report("schema self-test")
+    with tempfile.TemporaryDirectory() as tmp:
+        fdir = Path(tmp) / "fixtures"
+        shutil.copytree(ROOT / "fixtures", fdir)
+        shutil.copy(fdir / "for-you" / "state-list.json", fdir / "for-you" / "items.json")  # wrong kind in items.json
+        (fdir / "for-you" / "state-search.json").write_text("[]")  # not an object
+        inner = Report("inner")
+        try:
+            check_fixtures(fdir, inner)
+        except Exception as e:  # noqa: BLE001
+            rep.error(f"check_fixtures raised {type(e).__name__}: {e}")
+        else:
+            if not any("items.json" in e and "must be" in e for e in inner.errors):
+                rep.error("a state fixture in items.json was not reported")
+            if not any("state-search.json" in e and "JSON object" in e for e in inner.errors):
+                rep.error("a non-object fixture was not reported")
     return rep.finish()
 
 
-sys.exit(main())
+if __name__ == "__main__":
+    sys.exit(self_test() if "--self-test" in sys.argv else main())
