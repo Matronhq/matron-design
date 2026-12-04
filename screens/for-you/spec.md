@@ -80,9 +80,9 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-9 Meta line
-- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the box chip (dot and name), the comment count. Closed rows add "Closed" and the resolution. On lists 560 wide or wider the mission name appears right-aligned on this line, at most 12em.
+- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the box chip (dot and name), the comment count. Closed rows add "Closed" and the resolution. An item on a mission adds the mission chip (mission glyph and name) after the comment count, 10 after it like the other parts, at every list width and on iPhone. The chip ends in an ellipsis when the line runs out of room and never runs under the row button; on lists 560 wide or wider it is at most 12em. The box dot takes its colour from the box palette (see protocol/needs.md).
 - states: list, list-done
-- tokens: type.label, text.tertiary, line.meta
+- tokens: type.label, text.tertiary, line.meta, box.1, box.2, box.3, box.4, box.5, box.6, box.7
 - measures: yes
 
 ### FY-10 Row button
