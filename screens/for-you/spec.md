@@ -1,7 +1,7 @@
 ---
 screen: for-you
-rev: 1
-prototype_build: ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb
+rev: 2
+prototype_build: 500e361a89bf983bec2cec1a71faf5a666b0134b3688ac0723a2404e44b21500
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
 ---
@@ -143,3 +143,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | rev | date | change |
 |---|---|---|
 | 1 | 2026-12-03 | First cut from the prototype build named above |
+| 2 | 2026-12-04 | New build: the mission chip joins the meta line (FY-9, four new measures); OP-2 closed with the new tokens; the row menu leaves approvals open (FY-15); the box palette. Frames re-rendered; rows and other measures unchanged apart from the chip |
