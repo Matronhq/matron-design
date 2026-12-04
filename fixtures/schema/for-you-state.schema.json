@@ -32,11 +32,12 @@
       "type": "object", "required": ["rows"], "additionalProperties": false,
       "properties": {"rows": {"type": "array", "items": {
         "type": "object",
-        "required": ["id", "title", "latest_message", "time", "meta", "button", "button_filled"],
+        "required": ["id", "title", "latest_message", "time", "meta", "mission", "button", "button_filled"],
         "additionalProperties": false,
         "properties": {
           "id": {"type": "integer"}, "title": {"type": "string", "minLength": 1}, "latest_message": {"type": "string"},
           "time": {"type": "string", "minLength": 1}, "meta": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "mission": {"type": ["string", "null"], "description": "the mission chip's text on the meta line (the mission name), or null when the item has no mission"},
           "button": {"type": ["string", "null"]}, "button_filled": {"type": ["boolean", "null"]}
         }}}}
     }

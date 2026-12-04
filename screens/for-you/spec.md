@@ -1,7 +1,7 @@
 ---
 screen: for-you
-rev: 1
-prototype_build: ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb
+rev: 2
+prototype_build: 500e361a89bf983bec2cec1a71faf5a666b0134b3688ac0723a2404e44b21500
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
 ---
@@ -30,21 +30,21 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ### FY-1 Header
 - rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold.
 - states: list, list-done, list-spare
-- tokens: type.root-title, type.page, badge.needs-you, surface.page, text.primary, space.4
+- tokens: type.root-title, type.page, badge.needs-you, badge.header-width, badge.header-height, surface.page, text.primary, space.4
 - pairs: text.primary/surface.page, surface.page/badge.needs-you
 - measures: yes
 
 ### FY-2 Tabs
 - rule: Tabs read "Needs you", "Done", "Spare allowance", each followed by its count. Web adds "All open" after "Needs you". The selected tab is semibold in the primary text colour; the others are medium in the tertiary colour; counts use the accent colour. Counts follow the items: Needs you counts items awaiting the user, including a notice that was opened but not yet marked Seen; All open (web only) counts those plus items with an agent and other open items; Done counts closed items; Spare allowance counts queued spare items. The header badge equals the Needs you count.
 - states: list, list-done, list-spare
-- tokens: type.body, text.primary, text.tertiary, accent.fill
+- tokens: type.body, text.primary, text.tertiary, accent.fill, height.list-tab, height.list-tab-phone
 - pairs: text.tertiary/surface.page, accent.fill/surface.page
 - measures: yes
 
 ### FY-3 Search
 - rule: Mac and web show a search field under the header with the placeholder "Search For you". iPhone shows a glass magnifier among the header buttons; tapping it opens a 44 high field in place with a Cancel link. Typing filters the current tab live to rows whose title or opening message (the item body) contains the text, ignoring case. No match shows the "No matches" empty message. The search state uses the query "overnight", which matches only an opening message.
 - states: search
-- tokens: surface.sunken, height.glass, type.body
+- tokens: surface.sunken, height.glass, radius.field, type.body
 - measures: yes
 
 ### FY-4 Row skeleton
@@ -56,7 +56,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ### FY-5 Kind glyph
 - rule: An 18 glyph for the item kind sits 12 from the row's left edge, spanning the three lines; text starts at 40. Glyph colour is the tertiary text colour.
 - states: list
-- tokens: space.6, text.tertiary
+- tokens: space.6, size.glyph, text.tertiary
 - measures: yes
 
 ### FY-6 Title
@@ -80,15 +80,15 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-9 Meta line
-- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the box chip (dot and name), the comment count. Closed rows add "Closed" and the resolution. On lists 560 wide or wider the mission name appears right-aligned on this line, at most 12em.
+- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the box chip (dot and name), the comment count. Closed rows add "Closed" and the resolution. An item on a mission adds the mission chip (mission glyph and name) after the comment count, 10 after it like the other parts, at every list width and on iPhone. It has no fixed width: it takes the room up to 10 before the row button and ends in an ellipsis only there, or runs to the row edge when the row has no button. The box dot takes its colour from the box palette (see protocol/needs.md).
 - states: list, list-done
-- tokens: type.label, text.tertiary, line.meta
+- tokens: type.label, text.tertiary, line.meta, box.1, box.2, box.3, box.4, box.5, box.6, box.7
 - measures: yes
 
 ### FY-10 Row button
 - rule: One 24 high button with 12 text, medium weight, 10 side padding. Its label is the recommended option for a question, "Approve" for an approval, "Seen" for a notice. Tasks and decisions without listed options show no row button. Closed and spare rows show none. Never two buttons in a row.
 - states: list, list-done, list-spare
-- tokens: height.pill, type.meta, space.5, space.6
+- tokens: height.pill, radius.button, type.meta, space.5, space.6
 - measures: yes
 
 ### FY-11 Button emphasis
@@ -117,7 +117,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-15 Row menu
-- rule: Right-click on a row (Mac and web) opens a glass menu at the pointer. Items in order: the secondary option (Decline on approvals), Mark done, Open in detail, Copy link, then Dismiss in the failed colour. The first item has focus on open; Tab moves through; Escape closes.
+- rule: Right-click on a row (Mac and web) opens a glass menu at the pointer. Items in order: the secondary option (Decline on approvals), Mark done, Open in detail, Copy link, then Dismiss in the failed colour. A pending approval has no Mark done and no Dismiss: closing it would hide an ask that stays open on the server, so its menu is the secondary option, Open in detail and Copy link. An item whose answer needs the detail (a step-up confirmation or a choice of several) offers no answer in the menu; Open in detail stays. The first item has focus on open; Tab moves through; Escape closes.
 - states: row-menu
 - tokens: radius.sheet, status.failed, glass.blur, shadow.popover
 - pairs: status.failed/surface.card
@@ -132,7 +132,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ## Open points
 
 - OP-1 In the empty state the prototype header badge still reads 13 while the tab counts read 0. The rule says the badge equals the Needs you count, so native shows 0 or hides it.
-- OP-2 Values with no token yet: glyph size 18, row button radius 8, search field radius 11, count badge 27 by 22, tab height 40 on iPhone and 37 on Mac and web.
+- OP-2 Closed: the values that had no token now do: size.glyph (18), radius.button (8), radius.field (11), badge.header-width and badge.header-height (27 by 22), height.list-tab-phone (40) and height.list-tab (37.2 on Mac and web), and opacity.disabled (0.45).
 - OP-3 iPhone latest message uses text.secondary; Mac and web use text.tertiary. Confirm the split is intended.
 - OP-4 The alert edge and the recommended-action field are small open tweaks, signed off when seen (see protocol/needs.md).
 - OP-5 In light, text.secondary and text.tertiary have the same value; they differ in dark. Decide whether light gets two values; until then native may use either in light.
@@ -143,3 +143,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | rev | date | change |
 |---|---|---|
 | 1 | 2026-12-03 | First cut from the prototype build named above |
+| 2 | 2026-12-04 | New build: the mission chip joins the meta line (FY-9, four new measures); OP-2 closed with the new tokens; the row menu leaves approvals open (FY-15); the box palette. Frames re-rendered; rows and other measures unchanged apart from the chip |
