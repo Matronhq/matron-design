@@ -62,7 +62,7 @@ def num(v):
 
 
 def css_dim(v, unit):
-    return {"px": f"{num(v)}px", "ratio": num(v), "percent": f"{num(v)}%"}[unit]
+    return {"px": f"{num(v)}px", "ratio": num(v), "percent": f"{num(v)}%", "number": num(v)}[unit]
 
 
 def css_shadow(layers):
@@ -130,7 +130,8 @@ def gen_swift(t, look, target, digest):
          ""]
     # lengths are points; ratios (multipliers) and percentages get their own enums and a name suffix so they are never read as points
     groups = {"px": ("MatronMetrics", "points", ""), "ratio": ("MatronRatios", "a multiplier, not points", "Ratio"),
-              "percent": ("MatronPercents", "a percentage from 0 to 100, not points", "Percent")}
+              "percent": ("MatronPercents", "a percentage from 0 to 100, not points", "Percent"),
+              "number": ("MatronNumbers", "a plain number: a font weight or a stacking layer, not points", "")}
     for unit, (enum, what, suffix) in groups.items():
         rows = [(n, e, pick(e, look, target, n)) for n, e in t["dimensions"].items() if e["unit"] == unit]
         rows = [r for r in rows if r[2] is not None]

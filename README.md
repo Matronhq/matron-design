@@ -6,7 +6,7 @@ The design source for Matron's apps: tokens, per-screen specs, reference frames,
 
 | path | what |
 |---|---|
-| `tokens/tokens.json`, `tokens/schema.json` | The one token source: roles for space, type, radius, height, colour and shadow, light and dark, each with a `current` and a `new` value set. `new` comes from the design prototype. `current` is TODO until each app team fills it from its own app. Lengths are points or px; ratios (line-height multiplier, saturation) are named with a `Ratio` suffix (CSS `--matron-line-body-ratio`, Swift `MatronRatios.lineBodyRatio`) and percentages sit in `MatronPercents`, so neither reads as a length. |
+| `tokens/tokens.json`, `tokens/schema.json` | The one token source: roles for space, type, radius, height, colour and shadow, light and dark, each with a `current` and a `new` value set. `new` comes from the design prototype. `current` is TODO until each app team fills it from its own app. Lengths are points or px; ratios (line-height multiplier, saturation) are named with a `Ratio` suffix (CSS `--matron-line-body-ratio`, Swift `MatronRatios.lineBodyRatio`) percentages sit in `MatronPercents`, and plain numbers (font weights, stacking layers) sit in `MatronNumbers`, so none of them reads as a length. |
 | `generated/` | Committed output of `tools/generate`: `css/matron-tokens.css` and `swift/MatronTokens.swift`. CI fails if it differs from a fresh generate. |
 | `components/components.md` | One row per shared component: states, tokens, native API, fallback. |
 | `screens/<screen>/spec.md` | Rules with stable ids (`FY-1`...), states, visible strings, tokens, fixtures and a rev log. |

@@ -21,7 +21,18 @@ What a screen shows, whether the journal protocol carries it today, and the fall
 | mission name | meta line on wide lists | partly: `mission_id` and `mission_num` are carried, the name comes from the missions routes | show the mission number, or omit |
 | row button label | row button | yes, `actions[]` (up to four labels); notices carry `Seen`; approvals carry `Approve` and `Decline` | no button |
 | recommended action | which option is filled on a question or decision | no. The prototype assumes the first action is the recommendation, with an explicit index for exceptions and none allowed | convention: first action is recommended; else an outline on the first. Approvals and notices need no field: their one action is always filled |
+| box colour | box dot in the meta line | no: the item carries `device_name` only, and the reference images give each box its own dot colour | a colour picked from the box name with a stable hash; or one neutral dot |
+| agent display name | detail header, comment author | no: the item and its comments name the box, while the reference images show the agent's name ("Agent A") | the box name |
 | resolution | closed rows, after "Closed" | yes, `resolution`; the fixtures carry it on every closed item | "Closed" only |
+
+## For you item detail
+
+The detail has its own spec later. These fields already show in the reference images, so the server work can start now.
+
+| field shown | where | carried today | fallback |
+|---|---|---|---|
+| owner | OWNER field | no: the item names the conversation that owns it (`convo_id`) but not a display form of it | the owning conversation's title, looked up from the conversation list |
+| sessions | SESSIONS field | no: the conversations that worked on the item are not listed on it | the owning conversation only |
 
 ## Open small tweaks
 
