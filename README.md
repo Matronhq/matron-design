@@ -44,6 +44,7 @@ Run `python3 tools/checks/run_all.py`. Python standard library only.
 | spec-stamp | a spec, its metrics, frames, fixtures, tokens, components or rev disagree |
 | ownership | a tracked file has no declared owner |
 | leak-check | a secret or private data (emails, IPs, internal hostnames, home paths) is in the tree |
+| org-leak-check | the change matches the organisation's private leak patterns, or a commit carries a non-noreply address (shared with every public Matronhq repo) |
 
 CI runs on GitHub-hosted runners. Actions are pinned by commit SHA.
 
