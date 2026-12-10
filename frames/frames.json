@@ -3285,19 +3285,19 @@
      "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
     },
     "media-tall": {
-     "build": "live web design harness",
+     "build": "new-look web design harness",
      "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
      "case": "aspect-agent",
      "focus": "media-tall"
     },
     "media-wide": {
-     "build": "live web design harness",
+     "build": "new-look web design harness",
      "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
      "case": "aspect-agent",
      "focus": "media-wide"
     },
     "media-tiny": {
-     "build": "live web design harness",
+     "build": "new-look web design harness",
      "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
      "case": "aspect-agent",
      "focus": "media-tiny"

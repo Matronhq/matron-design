@@ -41,4 +41,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | rev | date | change |
 |---|---|---|
 | 1 | 2026-12-08 | Initial new-look reference |
-| 2 | 2026-12-09 | Pinned final build and shipped defaults |
+| 2 | 2026-12-09 | Pinned new-look build and its design defaults |

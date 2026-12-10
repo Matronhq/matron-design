@@ -27,4 +27,4 @@ uses: box-status
 
 | rev | date | change |
 |---|---|---|
-| 1 | 2026-12-09 | Shipped default |
+| 1 | 2026-12-09 | New-look design default |

@@ -98,7 +98,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-9 Media actions
-- rule: Shipping actions: Download then Expand, always visible at the tile’s top-right (6px inset, 4px gap). Each tile owns its pair; the +N overlay stays below it. Rounded 32×32 scrim buttons (rgba(0,0,0,.65)), white 16px icons; 44×44 and 20px icons on phone / coarse pointer. Expand only if both buttons plus 16px of picture do not fit. Audio actions sit at the right of each track row, without a scrim. File actions sit in the header; files without a viewer offer Download only. Sender gap: 8px. Pinned summary: full pane with 16px margins.
+- rule: New-look design actions: Download then Expand, always visible at the tile’s top-right (6px inset, 4px gap). Each tile owns its pair; the +N overlay stays below it. Rounded 32×32 scrim buttons (rgba(0,0,0,.65)), white 16px icons; 44×44 and 20px icons on phone / coarse pointer. Expand only if both buttons plus 16px of picture do not fit. Audio actions sit at the right of each track row, without a scrim. File actions sit in the header; files without a viewer offer Download only. Sender gap: 8px. Pinned summary: full pane with 16px margins.
 - states: media, media-three, media-more, video, audio, files, file-badges, reply-media
 - tokens: radius.card, height.control, height.glass, space.2, space.3, space.4, size.media-icon, size.media-icon-phone, surface.media-scrim, text.media-on
 - pairs: text.media-on/surface.media-scrim
@@ -122,7 +122,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - tokens: type.meta, type.label, space.2, space.3, space.4, space.5, border.hair, text.secondary, text.tertiary, status.failed, status.working, line.default
 - measures: yes
 
-**Live wording table**
+**New-look wording table**
 
 | Before | After |
 |---|---|
@@ -251,8 +251,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | rev | date | change |
 |---|---|---|
 | 1 | 2026-12-08 | Initial new-look reference |
-| 2 | 2026-12-09 | Pinned final build and shipped defaults |
-| 3 | 2026-12-09 | Default event folding, live wording and event-row frames. |
+| 2 | 2026-12-09 | Pinned new-look build and its design defaults |
+| 3 | 2026-12-09 | Default event folding, new-look wording and event-row frames. |
 | 4 | 2026-12-09 | File-tool basenames, fallback and reminder retention. |
 | 5 | 2026-12-09 | Provider marks, corner status badges and phone targets. |
 | 6 | 2026-12-10 | Captioned extreme media shapes and final reference refresh. |
