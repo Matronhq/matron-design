@@ -34,6 +34,8 @@ def parse(text):
             mm = re.match(r"- (\w+): (.*)", ln)
             if mm:
                 d[mm.group(1)] = mm.group(2).strip()
+        if rid in rules:
+            raise ValueError(f"duplicate rule id: {rid}")
         rules[rid] = d
     states = []
     sec = re.search(r"## States\n(.*?)\n## ", text, re.S)
@@ -59,6 +61,11 @@ def rev_of(obj, screen):
 def main():
     rep = Report("spec-stamp")
     tokens = load_json(ROOT / "tokens" / "tokens.json")
+    source = tokens["source"]
+    if source.get("screen_builds") and source["note"].count(
+        "Screen frames and measurements identify the pinned build in screen_builds."
+    ) != 1:
+        rep.error("tokens source note must mention screen_builds exactly once")
     names = set(tokens["dimensions"]) | set(tokens["colors"]) | set(tokens["shadows"])
     pairs = {f"{p['fg']}/{p['bg']}" for p in tokens["contrast_pairs"]}
     comps = set(
@@ -74,18 +81,32 @@ def main():
     specs = sorted((ROOT / "screens").glob("*/spec.md"))
     for spec in specs:
         screen = spec.parent.name
-        fm, rules, states, revs = parse(spec.read_text(encoding="utf-8"))
+        text = spec.read_text(encoding="utf-8")
+        if re.search(r"(?m)^\|[^\n]*\|\n\n+(?=\|)", text):
+            rep.error(f"{screen}: blank line inside table")
+        try:
+            fm, rules, states, revs = parse(text)
+        except ValueError as exc:
+            rep.error(f"{screen}: {exc}")
+            continue
         rev = int(fm.get("rev", 0))
         if not revs or max(revs) != rev:
             rep.error(
                 f"{screen}: front matter rev {rev} is not the newest rev-log row {max(revs) if revs else None}"
             )
-        if fm.get("prototype_build") != tokens["source"]["build_sha256"]:
-            rep.error(f"{screen}: prototype_build differs from tokens.json source")
+        expected_build = tokens["source"].get("screen_builds", {}).get(
+            screen, tokens["source"]["build_sha256"]
+        )
+        if (fm.get("prototype_build") != expected_build
+            or frames.get("screen_builds", {}).get(screen, frames["source_build"]["sha256"]) != expected_build
+            or metrics.get("screen_builds", {}).get(screen, metrics["source_build"]["sha256"]) != expected_build):
+            rep.error(f"{screen}: prototype_build differs from frame or metrics source")
         for c in [x.strip() for x in fm.get("uses", "").split(",") if x.strip()]:
             if c not in comps:
                 rep.error(f"{screen}: uses {c!r}, not in components.md")
         for rid, d in rules.items():
+            if rid in all_rules:
+                rep.error(f"duplicate rule id across specs: {rid}")
             all_rules.add(rid)
             for k in ("rule", "states", "tokens", "measures"):
                 if k not in d:

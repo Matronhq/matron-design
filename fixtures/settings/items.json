@@ -1,0 +1,349 @@
+{
+ "kind": "screen-items",
+ "spec_rev": 1,
+ "states": [
+  "account",
+  "new-chats",
+  "appearance",
+  "devices",
+  "boxes",
+  "for-you",
+  "archive",
+  "coordinator",
+  "people",
+  "notifications",
+  "users"
+ ],
+ "items": {
+  "account": [
+   {
+    "text": "User\nsam\nServer\nhttps://journal.north.test\nDevice\nSam's iPhone\nConnection\nConnected\nAccount email\nsample address · Used to reset your password if you forget it. This journal can't send email yet.\nChange\nChange password\nUsed to sign in on a new device.\nChange\nTwo-factor authentication\nSet Up…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "App lock\nUnlock with Face ID (Mac and iPhone)",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Devices\nPeople\nUsers\nBoxes\nServer\nFork only\nCoordinator\nNotifications",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Default model\nUsed when a new chat starts without a choice of its own. Box default uses each box's setting.\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax\nRemember last choices per box\nPre-fills folder, agent, model and effort from your last new chat on that box. Off: the box's defaults apply.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Offer to move pins to a new session\nShow a suggestion when a pinned chat has a new session.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "For you",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Archive",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Appearance",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Developer view\nShow each turn's tool calls, commands and helper activity inline.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Sign out",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "new-chats": [
+   {
+    "text": "User\nsam\nServer\nhttps://journal.north.test\nDevice\nSam's iPhone\nConnection\nConnected\nAccount email\nsample address · Used to reset your password if you forget it. This journal can't send email yet.\nChange\nChange password\nUsed to sign in on a new device.\nChange\nTwo-factor authentication\nSet Up…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "App lock\nUnlock with Face ID (Mac and iPhone)",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Devices\nPeople\nUsers\nBoxes\nServer\nFork only\nCoordinator\nNotifications",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Default model\nUsed when a new chat starts without a choice of its own. Box default uses each box's setting.\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax\nRemember last choices per box\nPre-fills folder, agent, model and effort from your last new chat on that box. Off: the box's defaults apply.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Offer to move pins to a new session\nShow a suggestion when a pinned chat has a new session.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "For you",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Archive",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Appearance",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Developer view\nShow each turn's tool calls, commands and helper activity inline.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Sign out",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "appearance": [
+   {
+    "text": "Appearance\nLight, Dark or System\nLight\nDark\nSystem\nColour scheme\nThe default is the existing Matron scheme. Applied live.\nMatron\nForest\nTerra\nClay\nSaffron\nLagoon\nText and density\nFive steps for row height, text size and spacing. Applied live.\nTight\nSnug\nDefault\nRoomy\nLarge\nKeyboard shortcuts\nShow…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "devices": [
+   {
+    "text": "Sam's MacBook Pro\nClient · Mac app · Last seen 1 min. ago · Up to date\nRename…\nRevoke…\nSam's iPhone\nThis device\nClient · iPhone app · Last seen now · Up to date\nRename…\nSign Out…\nChrome on Linux\nClient · Web · Last seen 2 days ago · Up to date\nRename…\nRevoke…\nSafari on iPhone\nClient · Web app · Last seen 4 hr. ago · Up to date\nRename…\nRevoke…\nbuild-1\nAgent · Linux · Last seen 1 min. ago · Up to date · Tag M\nTag…\nRename…\nRevoke…\ndev1\nAgent · Linux · Last seen 3 hr. ago · 2 events behind · Tag D\nTag…\nRename…\nRevoke…\nLink a Device\nShows a QR code to scan\nLink\nAdd Agent\nAdd",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "boxes": [
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Defaults for new sessions on this box.\nDefault agent\nBox default\nClaude\nAgent B\nDefault model\nBox default\nAgent A\nAgent A 1M\nAgent C\nAgent C 1M\nHaiku\nAgent A Plan\nFable\nDefault effort\nBox default\nLow\nMedium\nHigh\nX-High\nMax",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "for-you": [
+   {
+    "text": "Send things I need to read to For you\nAgents file things you should read as items with a Seen button, instead of leaving them in chat.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "archive": [
+   {
+    "text": "Archive idle chats\nChats with no activity move to Archived. Pinned chats, running sessions and chats with open missions or items stay. A new message brings a chat back.\nOff\nAfter 14 days\nAfter 30 days\nAfter 90 days",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "coordinator": [
+   {
+    "text": "Coordinator conversation\nRelease desk\nChange…\nClear\nLet the Coordinator approve chats and spawns\nEach request it answers says so on its card, with the reason.\nLet the Coordinator approve file transfers\nFiles it had another session send. Flagged files, user-only boxes and its own sends stay yours.\nAuto-approve spawns and chat invites I ask for\nA sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Your account's approval key protects the Coordinator settings. This iPhone holds the key; the web app has none, so these rows change only here and on your other Mac.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Routines\nRoutines…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "people": [
+   {
+    "text": "S\nSam\nsample address\nConnected\nP\nPriya\nsample address\nConnected\nA\nAlex\nsample address\nPending · Contact request received\nO\nOffers bot\nsample address\nThey cannot contact you or your agents.\nBlocked",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Invite someone on another Matron\nBy their address, name@host\nInvite\nMake an open invite link\nA single-use link to share yourself\nMake link\nOpen an invite link\nPaste the link someone sent you.\nOpen",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Invite link\nMade 2 Dec · expires 9 Dec\nWithdraw\nTo sample address\nMade 30 Nov · expires 7 Dec\nWithdraw",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "notifications": [
+   {
+    "text": "Notifications\nAllowed on this iPhone.\nPlay sound",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Mode\nOnly the Coordinator's turns and anything that needs you\nCoordinator mode\nEvery session\nCustom",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Permission prompts & secret requests\nAlways on: an unanswered prompt blocks an agent.\nQuestions and items awaiting me\nThings to read\nCoordinator finished a turn\nOther sessions finished a turn\nA session stopped or crashed mid-turn\nAgent room messages\nRoutine activity (batched)",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "On this device\nAll of the above\nNeeds-me only\nOff",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Poll loop review\nNeeds me\nClear\nRelease desk\nAll\nClear",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "users": [
+   {
+    "text": "Alex\nsample address\nEmail…\nPriya\nNo email address\nEmail…\nSam\nAdmin\nsample address\nEmail…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ }
+}

@@ -1,0 +1,258 @@
+---
+screen: chat
+rev: 6
+prototype_build: 53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623
+platforms: iphone, mac, web
+uses: chat-bubble, author-run, steps-card, reply-card, media-card, file-card
+---
+
+# Chat
+
+Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and locale.
+
+## States
+
+| id | fixture | platforms | themes | shows |
+|---|---|---|---|---|
+| conversation | state-conversation.json | iphone, mac, web | light, dark | Rich conversation with author runs, user and agent bubbles and lists |
+| reply | state-reply.json | iphone, mac, web | light, dark | Pending reply card |
+| steps-collapsed | state-steps-collapsed.json | iphone, mac, web | light, dark | Collapsed header with running indicator and summary |
+| steps-running | state-steps-running.json | iphone, mac, web | light, dark | Expanded steps with active command |
+| steps-done | state-steps-done.json | iphone, mac, web | light, dark | Expanded completed steps |
+| steps-failed | state-steps-failed.json | iphone, mac, web | light, dark | Expanded failed steps |
+| answered | state-answered.json | iphone, mac, web | light, dark | Answered reply |
+| media | state-media.json | iphone, mac, web | light, dark | Media |
+| media-three | state-media-three.json | iphone, mac, web | light, dark | Media three |
+| media-more | state-media-more.json | iphone, mac, web | light, dark | Media more |
+| video | state-video.json | iphone, mac, web | light, dark | Video |
+| video-large | state-video-large.json | iphone, mac, web | light, dark | Video large |
+| audio | state-audio.json | iphone, mac, web | light, dark | Audio |
+| files | state-files.json | iphone, mac, web | light, dark | Files |
+| file-excerpts | state-file-excerpts.json | iphone, mac, web | light, dark | File excerpts |
+| file-badges | state-file-badges.json | iphone, mac, web | light, dark | File badges |
+| file-over-cap | state-file-over-cap.json | iphone, mac, web | light, dark | File over cap |
+| reply-media | state-reply-media.json | iphone, mac, web | light, dark | Reply media |
+| header-fold | state-header-fold.json | iphone, mac, web | light, dark | Header fold |
+| events-collapsed | state-events-collapsed.json | iphone, mac, web | light, dark | events collapsed |
+| events-expanded | state-events-expanded.json | iphone, mac, web | light, dark | events expanded |
+| events-running | state-events-running.json | iphone, mac, web | light, dark | events running |
+| events-failed | state-events-failed.json | iphone, mac, web | light, dark | events failed |
+| subagents | state-subagents.json | iphone, mac, web | light, dark | Mixed provider chips with done, running and failed badges |
+| subagent-open | state-subagent-open.json | iphone, mac, web | light, dark | Read-only helper pane and sibling switcher |
+| media-tall | state-media-tall.json | iphone, mac, web | light, dark | Caption width under tall single image |
+| media-wide | state-media-wide.json | iphone, mac, web | light, dark | Caption width under wide single image |
+| media-tiny | state-media-tiny.json | iphone, mac, web | light, dark | Caption width under tiny single image |
+
+## Rules
+
+### CH-1 Lane
+- rule: A single scroll lane; above 700 pane width centre the inner frame at clamp(860, 78% of pane, 1120), with at least 14 inset on each edge; composer and summary share the alignment. Narrow screens use their available width.
+- states: conversation
+- tokens: width.chat-min, width.chat-max, width.chat-percent, width.chat-breakpoint, space.chat-gutter
+- measures: yes
+
+### CH-2 Bubbles
+- rule: Agent prose has the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane.
+- states: conversation
+- tokens: surface.card, line.default, border.hair, radius.card, shadow.glass, space.4, space.5, surface.own-bubble, width.chat-user, width.chat-user-percent
+- pairs: text.primary/surface.card, text.primary/surface.own-bubble
+- measures: yes
+
+### CH-3 Author runs
+- rule: Show author and time at the beginning of a run, not on each continuation; list markers align at the text edge, with hanging text rather than a separate lane. The number and period of a nested ordered-list marker stay together.
+- states: conversation
+- tokens: text.tertiary, type.label, type.body
+- pairs: text.tertiary/surface.page
+- measures: yes
+
+### CH-4 Steps
+- rule: Collapsed header reads “N steps · [grouped summary]”; singular is “1 step”. Example: “4 steps · Searched code, read 2 files, ran 2 commands”. Expanded rows read “Searched the code”, “Read 2 files”, “Ran a command”, “Running a command” in the sample; each has a 16-wide glyph, a flexible ellipsized action, a 44-wide right-aligned metadata cell, and a 16-wide status cell, separated by 8. The header and each row are 32 high on desktop. Running uses teal spinner, done a check, failed a cross; running row is not a disclosure. Phone rows and header use the 44 touch target. The collapsed header has the running indicator; in expanded state the running row owns it. Completed grouped rows disclose their constituent steps; failed rows disclose details and carry a cross.
+- states: steps-collapsed, steps-running, steps-done, steps-failed
+- tokens: height.control, height.glass, space.7, space.4, status.working, status.done, status.failed, radius.card
+- pairs: text.primary/surface.card, text.tertiary/surface.card, status.working/surface.card, status.done/surface.card, status.failed/surface.card
+- measures: yes
+
+### CH-5 Reply
+- rule: A reply card offers the available answer actions and typed reply; after answering replace the card body with “Replied” and the item number, plus “Closed” if the item is closed, never offer the same actions again.
+- states: reply, answered
+- tokens: surface.card, radius.card, accent.fill, accent.on, text.tertiary
+- pairs: accent.on/accent.fill, text.tertiary/surface.card
+- measures: yes
+
+### CH-6 Media
+- rule: 320 desktop / 240 phone maximum media height. Preserve single-image aspect ratio; grids use crops, a shared gap and outer radius. Captions live on the bubble surface. Several images or videos in a row from one sender, at most 2 minutes apart, form one card. A captioned item closes the card and gives it its caption. Grid: 2 side by side; 3 as one large plus two small; 4 or more as 2×2 with +N from the fifth. Video loads its first frame only near view and when it's at most 8 MB on a laptop or 2 MB on a phone; otherwise it shows its size and downloads on play. No new client library, nothing in the initial bundle. Load media on demand; native playback and existing viewer.
+- states: media, media-three, media-more, video, video-large, audio, reply-media
+- tokens: radius.card, surface.card, height.media-max, height.media-max-phone
+- measures: yes
+
+### CH-7 Cost and file cards
+- rule: Anything heavy loads only near view (IntersectionObserver), and on a phone only on tap when costly (the first PDF page needs pdf.js: lazy chunk, never in the initial bundle; on phone show the PDF card without the page until tapped, or a server thumbnail when the journal provides one). The journal's /media sends whole files (no range requests), so: CSV, text and code excerpts load near view only when the file is at most 256 KB (64 KB on a phone); bigger files show the badge card (group d style) with a "Preview" tap that loads it. Raster / HEIC: /media/:id/preview; HEIC conversion requires journal support.
+- states: files, file-excerpts, file-badges, file-over-cap
+- tokens: surface.card, radius.card
+- measures: yes
+
+### CH-8 Header fold
+- rule: At insufficient header width, fold Rooms, Compact context and Media into the ellipsis menu in the shared fit order; never show the same action twice. Phone also offers Usage in the menu.
+- states: header-fold
+- tokens: height.control, text.primary
+- measures: yes
+
+### CH-9 Media actions
+- rule: Shipping actions: Download then Expand, always visible at the tile’s top-right (6px inset, 4px gap). Each tile owns its pair; the +N overlay stays below it. Rounded 32×32 scrim buttons (rgba(0,0,0,.65)), white 16px icons; 44×44 and 20px icons on phone / coarse pointer. Expand only if both buttons plus 16px of picture do not fit. Audio actions sit at the right of each track row, without a scrim. File actions sit in the header; files without a viewer offer Download only. Sender gap: 8px. Pinned summary: full pane with 16px margins.
+- states: media, media-three, media-more, video, audio, files, file-badges, reply-media
+- tokens: radius.card, height.control, height.glass, space.2, space.3, space.4, size.media-icon, size.media-icon-phone, surface.media-scrim, text.media-on
+- pairs: text.media-on/surface.media-scrim
+- measures: no
+
+### CH-10 Reply media
+- rule: Agent replied shows the first attachment of a grouped comment and +N for remaining pictures in that group; separate earlier comments keep the latest single image visible. Open the tapped item’s attachment collection, not the chat collection.
+- states: reply-media
+- tokens: surface.card, radius.card
+- measures: no
+
+### CH-11 File preview shapes
+- rule: PDF shows page 1 (tap Preview first on phone when no thumbnail). CSV / TSV share a 4 × 4 table excerpt; text and code show a short source excerpt. Office, archive and unrecognized files use a type badge, file name and size with Download only. Files above the preview cap use the badge treatment with a Preview button.
+- states: files, file-excerpts, file-badges, file-over-cap
+- tokens: radius.card, type.meta, surface.card, height.control
+- measures: no
+
+### CH-14 Event rows
+- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Every other consecutive system event folds into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently.
+- states: events-collapsed, events-expanded, events-running, events-failed
+- tokens: type.meta, type.label, space.2, space.3, space.4, space.5, border.hair, text.secondary, text.tertiary, status.failed, status.working, line.default
+- measures: yes
+
+**Live wording table**
+
+| Before | After |
+|---|---|
+| Idle 51 min — asked this session to refresh… | Idle 51 min · asked to refresh |
+| Compacted — context now 3.7k/1m | Compacted the conversation |
+| Context compacted — conversation history was summarized to free up space | Compacted the conversation |
+| /compact is already queued | Conversation shortening is already scheduled |
+| Sending /compact | Shortening the conversation |
+| Delivered 1 queued message | Sent 1 queued message |
+| Sending 2 queued messages: | Sending 2 queued messages |
+| No queued messages | No messages waiting |
+| Session was idle, auto-resuming | Resuming the inactive session |
+| A restart is pending | Restart scheduled |
+| Waiting for turn to finish before restarting | Restarting after this reply |
+| Restarting… | Restarting the session |
+| Codex session restarted. | Restarted the session |
+| Session stopped. | Stopped the session |
+| Session ended (exit 0) | Session ended normally |
+| Logged out | Signed out |
+| Allowed once | Allowed once |
+| Always allowing | Always allowed |
+| Could not deliver your message | Message not sent · try again |
+| Could not deliver your answer | Answer not sent · try again |
+| The session couldn’t resume | Could not resume · start a new session |
+| That conversation can no longer be found or resumed | Conversation unavailable · start a new session |
+| Could not carry on | Could not continue |
+| Session ended (exit 1) | Session ended unexpectedly |
+| Mission #12 renamed · Release review | Renamed mission #12 · Release review |
+| Mission #12 started · Release review | Started mission #12 · Release review |
+| Joined mission #12 | Joined mission #12 |
+| Left mission #12 | Left mission #12 |
+| Mission #12 closed | Closed mission #12 |
+| Mission #12 closed over #14, #15 | Closed mission #12 with items #14, #15 still open |
+| Mission #12 handed to Sam · Release review | Transferred mission #12 to Sam |
+| Agent saved a memory · Release checklist | Saved a memory · Release checklist |
+| Agent updated a memory · Release checklist | Updated a memory · Release checklist |
+| You deleted a memory · Release checklist | You deleted a memory · Release checklist |
+| This chat is now the Coordinator | This chat is now the Coordinator |
+| This chat is no longer the Coordinator | This chat is no longer the Coordinator |
+| Coordinator created a routine · Daily check | Created a scheduled task · Daily check |
+| Coordinator updated a routine · Daily check | Updated a scheduled task · Daily check |
+| You deleted a routine · Daily check | You deleted a scheduled task · Daily check |
+| Coordinator · Daily check · Done | Ran scheduled task · Daily check |
+| Coordinator · Daily check · Queued | Scheduled task waiting · Daily check |
+| Routine missed · Daily check | Missed scheduled task · Daily check |
+| Routine not delivered · Daily check — no Coordinator box | Daily check not sent · no Coordinator machine |
+| Routine not delivered · Daily check — timeout | Daily check not sent · timed out |
+| Routine session-health | Checked session health |
+| Coordinator approved the spawn request | Coordinator approved starting a helper |
+| Coordinator declined the chat request | Coordinator declined the chat request |
+| Spawned session started | Started a helper session |
+| Spawn declined | Helper request declined |
+| Spawn request expired | Helper request expired |
+| Spawn failed — timeout | Could not start helper · timed out |
+| Spawn request resolved | Helper request answered |
+| Agent spawn request | Request to start a helper |
+| Sam → an agent chat · #14 | Sam requested an agent chat · #14 |
+| 19 important things unseen for over 2 hours | 19 important updates unread for over 2 h |
+| Reminder #12 (set by the agent): “Check the release” | Reminder · Check the release |
+| Timer #12: sending “Check the release” | Sending reminder · Check the release |
+| Idle 51 min — asked this session to refresh its mission status before it sleeps. | Idle 51 min · asked to refresh mission status |
+| Idle 51 min — compacting this session’s context (42%) before it sleeps. | Idle 51 min · shortening the conversation |
+| Idle 51 min — asked this session to refresh its mission status; compacting its context (42%) once it answers. | Idle 51 min · asked to refresh and will shorten the conversation |
+| Model switched — carrying on. | Switched models · continuing |
+| You are now in a room | Joined the room |
+| Sam: The example review is ready. | Received a room message from Sam |
+| Agent “Sam” requests a chat with this session about “Release check” | Sam requested a chat · Release check |
+| Agent “Sam” asks to join the chat “Release check” | Sam asked to join · Release check |
+| Agent “Sam” started a chat with this session | Sam started a chat |
+| Example link | Shared a link |
+| 3 sessions crashed within 60s | 3 sessions crashed within 1 min |
+| The usage limit has reset — carrying on automatically. | Usage limit reset · continuing |
+| The usage limit has reset — sending the Coordinator’s carry-on now. | Usage limit reset · continuing the Coordinator’s task |
+| Queued — this chat is mid-turn. It will be delivered when the turn ends. | Message waiting until the reply finishes |
+| Not delivered — this chat is muted. | Message not sent · chat muted |
+| This session was asleep — waking it to deliver a message from an agent chat room. | Waking the session to deliver a message |
+| Couldn’t deliver 1 queued message to this chat — it’s still in the room, and the agent can re-read it with agent_chat_read. | Message not sent · still available in the room |
+| Example other | Session update |
+| Bash running · 10m | Running a command · 10 min |
+| exec_command running · 10m | Running exec_command · 10 min |
+| Read running · 10m | Reading a file · 10 min |
+| Grep running · 10m | Reading files · 10 min |
+| Glob running · 10m | Reading files · 10 min |
+| Edit running · 10m | Editing a file · 10 min |
+| Write running · 10m | Editing a file · 10 min |
+| MultiEdit running · 10m | Editing a file · 10 min |
+| apply_patch running · 10m | Editing a file · 10 min |
+| file_change running · 10m | Editing a file · 10 min |
+| WebFetch running · 10m | Searching the web · 10 min |
+| WebSearch running · 10m | Searching the web · 10 min |
+| Task running · 10m | Running a subagent · 10 min |
+| Agent running · 10m | Running a subagent · 10 min |
+| NotebookEdit running · 10m | Running NotebookEdit · 10 min |
+| TodoWrite running · 10m | Running TodoWrite · 10 min |
+| AskUserQuestion running · 10m | Running AskUserQuestion · 10 min |
+| Skill running · 10m | Running Skill · 10 min |
+| ToolSearch running · 10m | Running ToolSearch · 10 min |
+| mcp__calendar__list_events running · 10m | Using calendar · 10 min |
+| Other tool running · 10m | Running Other tool · 10 min |
+| Bash failed | Command failed · retried |
+| Steps-only work card | Ran 4 steps · 2 min |
+| Read running · 10m (file available) | Reading index.js · 10 min |
+| Edit running · 10m (file available) | Editing index.js · 10 min |
+| Write running · 10m (file available) | Editing index.js · 10 min |
+| MultiEdit running · 10m (file available) | Editing index.js · 10 min |
+| NotebookEdit running · 10m (file available) | Editing index.js · 10 min |
+| apply_patch running · 10m (file available) | Editing index.js · 10 min |
+| file_change running · 10m (file available) | Editing index.js · 10 min |
+| Read running · 6m (description: Reviewing the release; file: index.js) | Reviewing the release · 6 min |
+
+
+### CH-12 Provider subagent chips
+- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. The pane remains read-only.
+- states: subagents, subagent-open
+- tokens: text.secondary, text.tertiary, status.working, status.done, status.failed, surface.sunken, surface.raised, border.hair, height.glass, type.meta, type.label
+- measures: yes
+
+### CH-13 Captioned single images
+- rule: A captioned single image uses the available bubble width, even when its natural image is narrow or tiny. Preserve image aspect ratio and respect the height cap; never upscale the pixels beyond their intrinsic dimensions. Align image and caption at the leading edge; the caption is outside the image hit target and wraps at bubble width. An uncaptioned image may shrink to its intrinsic or capped width. Keep a minimum 44px image target on touch screens without drawing a placeholder behind small images.
+- states: media-tall, media-wide, media-tiny
+- tokens: radius.card, surface.card, height.media-max, height.media-max-phone, height.glass
+- measures: yes
+
+## Rev log
+
+| rev | date | change |
+|---|---|---|
+| 1 | 2026-12-08 | Initial new-look reference |
+| 2 | 2026-12-09 | Pinned final build and shipped defaults |
+| 3 | 2026-12-09 | Default event folding, live wording and event-row frames. |
+| 4 | 2026-12-09 | File-tool basenames, fallback and reminder retention. |
+| 5 | 2026-12-09 | Provider marks, corner status badges and phone targets. |
+| 6 | 2026-12-10 | Captioned extreme media shapes and final reference refresh. |

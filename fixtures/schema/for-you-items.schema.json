@@ -40,6 +40,7 @@
         "comment_count": {"type": "integer", "minimum": 0},
         "options": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}},
         "recommended_index": {"type": ["integer", "null"], "minimum": 0},
+        "row_action": {"const": "open-detail"},
         "resolution": {"type": "string"},
         "approval": {"type": "object"},
         "thread": {"type": "array", "items": {"type": "object", "required": ["author", "age_seconds", "text"]}}

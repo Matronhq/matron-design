@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 2,
+ "spec_rev": 3,
  "state": "search",
  "clock": {
   "now": "2026-12-03T09:41:00Z",
@@ -32,8 +32,8 @@
      "1"
     ],
     "mission": "Nightly build scheduling",
-    "button": "Use dev1",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    }
   ]
  },

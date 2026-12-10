@@ -26,7 +26,7 @@ To fill the `current` set for your target, edit your target's entries in `tokens
 
 ## Frames, screenshots and checks
 
-- Frames are reference renders of the prototype build named in `frames/frames.json`. They are committed files, not release downloads.
+- Frames are reference renders of the prototype build named in `frames/frames.json`. With screens stacked on an earlier revision, `screen_builds` in the token source, frame catalog and metrics records each screen’s build; inherited frames retain their original provenance. They are committed files, not release downloads.
 - An app PR that changes what users see attaches native screenshots for each platform it touches, named like the frames: `<state>--<platform>--<theme>.png`.
 - `tools/contact-sheet/contact_sheet.py --native DIR` puts each native screenshot beside its frame, one block per state; a missing screenshot prints "not shot".
 - `tools/fidelity/compare.py NATIVE.json --platform iphone` compares an app's measurements with `frames/metrics.json`.
@@ -52,3 +52,5 @@ CI runs on GitHub-hosted runners. Actions are pinned by commit SHA.
 - Changes are PRs only. The repo owner merges each at an exact head; rebases happen before the ask, since they move the head.
 - Never edit `generated/` or `frames/` by hand. Change the source and regenerate.
 - Nothing private goes in this repo: no names, emails, hosts, internal paths or ticket numbers. The leak-check workflow enforces the machine-checkable part.
+
+When stamping screen build provenance, use `tools/stamp-screen-builds SCREEN SHA256` (repeat pairs for multiple screens), then run `tools/generate`. The stamp keeps the source note idempotent.
