@@ -26,7 +26,6 @@ For the maintainer of matron-apple. Sources: matron-design (`screens/for-you/spe
 - The `current` value sets for `apple` are all TODO. `tools/generate --look current --target apple` refuses to run, so the tokens cannot describe the old look yet. Keep the old look on its existing code (section 5).
 - All sizes are fixed points. There is no Dynamic Type mapping. Today the app uses text styles (`.subheadline`, `.caption2`).
 - Line heights (`lineMeta = 16.8`, `lineRowTitle = 19.5`) have no direct SwiftUI equivalent. Approximate them with `lineSpacing` or fixed frame heights.
-- Spec OP-2 still lists glyph size, button radius, field radius, header badge size and tab heights as having no token. On this branch they do have tokens (`sizeGlyph`, `radiusButton`, `radiusField`, `badgeHeaderWidth/Height`, `heightListTab`, `heightListTabPhone`). The spec text is behind the tokens.
 - The spec's open points are still open. OP-3: latest-message colour differs between iPhone and Mac. OP-5: `textSecondary` and `textTertiary` are the same in light. OP-6: filing age or latest-activity age.
 
 ## 2. Files that change
