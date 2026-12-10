@@ -1,6 +1,6 @@
 # For you on Apple: mapping the design spec and tokens
 
-For the maintainer of matron-apple. Sources: matron-design (`screens/for-you/spec.md` rev 2, `tokens/tokens.json`, `generated/swift/MatronTokens.swift`) and the finished web version in matron-web (`src/journal/new/for-you/`). Rule ids (FY-n) refer to the spec.
+For the maintainer of matron-apple. Sources: matron-design (`screens/for-you/spec.md` rev 2, `tokens/tokens.json`, `generated/swift/MatronTokens.swift`) and the web implementation. Rule ids (FY-n) refer to the spec.
 
 ## 1. What the token package gives you
 
@@ -53,14 +53,14 @@ Today For you is called "Decisions" in the code. iPhone uses SwiftUI `DecisionsL
 
 ## 3. Behaviour to match
 
-The reference is `src/journal/new/for-you/model.ts` in matron-web. The menu is `rowMenuItems` in `ForYouScreen.tsx`.
+The following describes the intended design behaviour.
 
 - **Row button (FY-10, 11), `rowButton`.** A row has at most one button. Closed, spare and answered rows have none. An approval shows its yes answer (Approve or Accept), filled. A notice awaiting the user shows Seen, filled. A question or decision with options shows its recommended option, filled. It shows the first option as an outline if `recommended_index` is null. If the index is absent, the first option is the recommended one. Multi-select has no row options. Tasks have no button. *Apple today:* notices get Seen (`TrackerItem.offersSeen`). Consent asks get both answers on a line under the row (`TrackerItem.rowConsentAnswers`, drawn in `DecisionsListView.consentAnswers`). Questions and decisions get no row button.
 - **Consent answers.** The row only offers an answer when every action is one of Approve, Accept or Decline and the item is not multi-select. This matches `rowConsentAnswers` in `MatronShared/Sources/Models/TrackerItem.swift` exactly. Keep that rule. Only change the drawing: yes on the row, no in the menu.
 - **No close on approvals.** An open approval never offers Mark done or Dismiss. The journal closes it once the ask is decided. *Apple today:* the row menu has no close option at all, so this is new with FY-15.
 - **Tabs (FY-2), `inTab`.** Needs you: open, awaiting the user, not spare. The header badge equals this count. Done: closed. Spare: open tasks labelled `spare-allowance` and not `dispatched`. *Apple today:* `ItemsPanelViewModel.awaitingYou`, `decided` (with `TrackerItem.isDoneForUser`) and `spareAllowance` (with `isSpareAllowanceTask`). Two of these differ from the spec. See open questions 2 and 3.
 - **Age label (FY-7), `ageLabel`.** "N min" under an hour, "N h" under a day, then "N d", counted from filing. Spare rows show "queued". *Apple today:* open rows show no time. Done rows show "Answered · 2 hr ago" (`ItemGlyph.closedCaption`).
-- **Meta line (FY-9), `toRow`.** "#num", then the closed status if present ("Closed · <resolution>", or "Seen" for a closed notice), then the box chip, then the comment count. Then the mission name, 10 after the comment count, at every width and on iPhone. It ends in an ellipsis only where it reaches the 10 gap before the row button (or the row edge if there is none); no fixed max width. *Apple today:* `ItemRow` shows a "Needs you" tag, the origin conversation, the comment count, "#num" and a mission chip.
+- **Meta line (FY-9), `toRow`.** The design chooses "#num", then the closed status if present ("Closed · <resolution>", or "Seen" for a closed notice), then the box chip, then the comment count. Then the mission name, 10 after the comment count, at every width and on iPhone. It ends in an ellipsis only where it reaches the 10 gap before the row button (or the row edge if there is none); no fixed max width. *Upstream web today:* #num is on the title line; the meta line has a number-only mission chip, status without a "Closed ·" prefix, then comment count, and no box chip. *Apple today:* `ItemRow` shows a "Needs you" tag, the origin conversation, the comment count, "#num" and a mission chip.
 - **Search (FY-3), `matchesQuery`.** Case-insensitive substring match on title or opening message. *Apple today:* `DecisionsListView.matches` requires every word to match, across number, title, text and origin. That is broader than the spec. See open question 4.
 
 ## 4. Suggested PR order

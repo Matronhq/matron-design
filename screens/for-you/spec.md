@@ -80,7 +80,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-9 Meta line
-- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the closed status if present ("Closed" and the resolution, or "Seen" for a closed notice), the box chip (dot and name), the comment count. An item on a mission adds the mission chip (mission glyph and name) after the comment count, 10 after it like the other parts, at every list width and on iPhone. It has no fixed width: it takes the room up to 10 before the row button and ends in an ellipsis only there, or runs to the row edge when the row has no button. The box dot takes its colour from the box palette (see protocol/needs.md).
+- rule: 11, in this order: the item number (fixtures store a plain integer; the app renders it with a leading hash), the closed status if present ("Closed" and the resolution, or "Seen" for a closed notice), the box chip (dot and name), the comment count. An item on a mission adds the mission chip (mission glyph and name) after the comment count, 10 after it like the other parts, at every list width and on iPhone. It has no fixed width: it takes the room up to 10 before the row button and ends in an ellipsis only there, or runs to the row edge when the row has no button. The box dot takes its colour from the box palette (see protocol/needs.md). This order is a design choice: upstream web today puts #num on the title line, and its meta line uses a number-only mission chip, status without a "Closed ·" prefix, then comment count, with no box chip.
 - states: list, list-done
 - tokens: type.label, text.tertiary, line.meta, box.1, box.2, box.3, box.4, box.5, box.6, box.7
 - measures: yes
