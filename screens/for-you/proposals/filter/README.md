@@ -20,6 +20,6 @@ Filter off, filter on, then the sheet.
 
 Filter off, filter on, then the popover.
 
-![Filter off on desktop](filter-off--mac--light.png)
-![Filter on on desktop](filter-on--mac--light.png)
-![Filter popover on desktop](filter-popover--mac--light.png)
+![Filter off on desktop](filter-off--web--light.png)
+![Filter on on desktop](filter-on--web--light.png)
+![Filter popover on desktop](filter-popover--web--light.png)
