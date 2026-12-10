@@ -4,7 +4,7 @@ for the `new` look and for any `current` set already filled in. --self-test chec
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _lib import ROOT, THEMES, TARGETS, Report, load_json, parse_color, ratio, role_colors
+from _lib import ROOT, THEMES, TARGETS, Report, load_json, over, parse_color, ratio, role_colors
 
 
 def self_test():
@@ -17,6 +17,10 @@ def self_test():
         rep.error("grey 119 on white should fail AA")
     if ratio(parse_color("rgba(118,118,118,1)"), white) < 4.5:
         rep.error("grey 118 on white should pass AA")
+    # a translucent fill is composited over its surface before the ratio
+    fill = over(parse_color("rgba(0,0,0,0.5)"), white[:3]) + (1.0,)
+    if abs(ratio(black, fill) - ratio(black, parse_color("rgba(128,128,128,1)"))) > 0.01:
+        rep.error("a half-black fill over white should read as grey 128")
     return rep.finish()
 
 
@@ -31,12 +35,16 @@ def main():
         cols = role_colors(tokens, look, target)
         label = look + (f".{target}" if target else "")
         for p in tokens["contrast_pairs"]:
-            if p["fg"] not in cols or p["bg"] not in cols:
+            if any(p[k] not in cols for k in ("fg", "bg", "over") if k in p):
                 if look == "new":
                     rep.error(f"pair {p['fg']} on {p['bg']}: role missing from the new set")
                 continue
             for th in THEMES:
-                r = ratio(cols[p["fg"]][th], cols[p["bg"]][th])
+                bg = cols[p["bg"]][th]
+                if "over" in p:
+                    # a translucent fill: composite it over the surface it sits on first
+                    bg = over(bg, cols[p["over"]][th][:3]) + (1.0,)
+                r = ratio(cols[p["fg"]][th], bg)
                 checked += 1
                 if r < p["min"]:
                     rep.error(f"{label} {th}: {p['fg']} on {p['bg']} is {r:.2f}:1, needs {p['min']}")

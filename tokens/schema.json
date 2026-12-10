@@ -23,12 +23,12 @@
     "dimensions": {
       "type": "object",
       "additionalProperties": false,
-      "patternProperties": {"^(space|type|line|radius|height|width|border|pill|badge|glass)\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/dimension"}}
+      "patternProperties": {"^(space|type|line|radius|height|width|border|pill|badge|glass|size|weight|layer|opacity|tint)\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/dimension"}}
     },
     "colors": {
       "type": "object",
       "additionalProperties": false,
-      "patternProperties": {"^(surface|text|line|accent|status|kind|badge|usage|glass)\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/color"}}
+      "patternProperties": {"^(surface|text|line|accent|status|kind|badge|usage|glass|box)\\.[a-z0-9]+(-[a-z0-9]+)*$": {"$ref": "#/$defs/color"}}
     },
     "shadows": {
       "type": "object",
@@ -45,6 +45,7 @@
         "properties": {
           "fg": {"$ref": "#/$defs/colorRole"},
           "bg": {"$ref": "#/$defs/colorRole"},
+          "over": {"$ref": "#/$defs/colorRole"},
           "min": {"type": "number", "minimum": 3},
           "note": {"type": "string"}
         }
@@ -52,7 +53,7 @@
     }
   },
   "$defs": {
-    "colorRole": {"type": "string", "pattern": "^(surface|text|line|accent|status|kind|badge|usage|glass)\\.[a-z0-9]+(-[a-z0-9]+)*$"},
+    "colorRole": {"type": "string", "pattern": "^(surface|text|line|accent|status|kind|badge|usage|glass|box)\\.[a-z0-9]+(-[a-z0-9]+)*$"},
     "colorValue": {"type": "string", "pattern": "^(#[0-9a-f]{6}([0-9a-f]{2})?|rgba\\((?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d),(?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d),(?:25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d),(?:0|1|1\\.0+|0?\\.\\d+)\\))$"},
     "themedColor": {
       "type": "object",
@@ -74,7 +75,7 @@
       "required": ["unit", "use", "new", "current"],
       "additionalProperties": false,
       "properties": {
-        "unit": {"enum": ["px", "ratio", "percent"]},
+        "unit": {"enum": ["px", "ratio", "percent", "number"]},
         "use": {"type": "string", "minLength": 3},
         "new": {"type": "number"},
         "current": {

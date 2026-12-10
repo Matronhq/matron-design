@@ -1,11 +1,11 @@
 {
  "format": 1,
- "spec_rev": 1,
+ "spec_rev": 2,
  "source_build": {
   "prototype": "matron-ui-proposal-v3",
-  "sha256": "ce009f08c4769f42e4a51d54dd468e8d9cbf00ff9ae5738c0fe1a7ccb5fc84cb"
+  "sha256": "500e361a89bf983bec2cec1a71faf5a666b0134b3688ac0723a2404e44b21500"
  },
- "note": "Measured from the prototype build named in frames.json, on the row for item 2160 (list states) unless a measure says otherwise. Colours are role names from tokens.json (the roles whose new value matches in both themes); a native build passes when its colour resolves to a listed role. Lengths are CSS px at 1x; native readings in points compare with a tolerance of 0.5.",
+ "note": "Measured from the prototype build named in frames.json, on the row for item 106 (list states) unless a measure says otherwise. Colours are role names from tokens.json (the roles whose new value matches in both themes); a native build passes when its colour resolves to a listed role. Lengths are CSS px at 1x; native readings in points compare with a tolerance of 0.5.",
  "tolerance": {
   "length": 0.5,
   "font_weight": 0,
@@ -322,6 +322,26 @@
      "iphone": "num|bx|cm",
      "mac": "num|bx|cm",
      "web": "num|bx|cm"
+    },
+    "chip.gap-after-meta": {
+     "iphone": 10,
+     "mac": 10,
+     "web": 10
+    },
+    "chip.same-line": {
+     "iphone": true,
+     "mac": true,
+     "web": true
+    },
+    "chip.size": {
+     "iphone": 11,
+     "mac": 11,
+     "web": 11
+    },
+    "chip.colour": {
+     "iphone": "text.tertiary",
+     "mac": "text.tertiary",
+     "web": "text.tertiary"
     }
    }
   },
