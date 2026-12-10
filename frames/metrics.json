@@ -407,11 +407,6 @@
      "mac": 0,
      "web": 0
     },
-    "button.label.question-row": {
-     "iphone": null,
-     "mac": null,
-     "web": null
-    },
     "question-row.buttons.visible": {
      "iphone": 0,
      "mac": 0,

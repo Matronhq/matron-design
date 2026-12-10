@@ -53,4 +53,4 @@ CI runs on GitHub-hosted runners. Actions are pinned by commit SHA.
 - Never edit `generated/` or `frames/` by hand. Change the source and regenerate.
 - Nothing private goes in this repo: no names, emails, hosts, internal paths or ticket numbers. The leak-check workflow enforces the machine-checkable part.
 
-When stamping screen build provenance, use `tools/stamp-screen-builds SCREEN SHA256` (repeat pairs for multiple screens), then run `tools/generate`. The stamp keeps the source note idempotent.
+When stamping screen build provenance, use `tools/stamp-screen-builds SCREEN SHA256` (repeat pairs for multiple screens), then run `tools/generate`. The stamp keeps the source note idempotent. When a digest changes, update `prototype_build` in the affected screen's `spec.md`, increment its rev and add a rev-log entry, and update the fixtures to carry that rev. Regenerate frames with the frame tooling, including `frames/frames.json` and `frames/metrics.json`, so their screen build pins and spec revs agree with the spec. Do not hand-edit `frames/`. Run `python3 tools/checks/run_all.py` to verify the restamp.

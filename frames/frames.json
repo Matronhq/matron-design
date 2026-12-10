@@ -3526,7 +3526,7 @@
    "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
   },
   "for-you": {
-   "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+   "sha256": "951a1c4c6ef9c1ddd0d98d0eb11b8651fbcb82730cde108ee48ecc2abeebab7c",
    "build": "matron-ui-proposal-v3",
    "mock_content": "generic fixture substitutions",
    "states": {
@@ -3539,11 +3539,8 @@
     "row-menu": "Row context menu",
     "no-recommendation": "No recommended action"
    },
-   "rendered_from_sha256": "4259d46fdb56420690c4c7195918f05b2e97d54b5ca1ad0f068ac9e226a15b40",
+   "rendered_from_sha256": "951a1c4c6ef9c1ddd0d98d0eb11b8651fbcb82730cde108ee48ecc2abeebab7c",
    "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
   }
- },
- "screen_rendered_from": {
-  "for-you": "2a82c6939f5334fbdf3443d4032baad66bc06221dea252f41b03bef80f7ab3e0"
  }
 }

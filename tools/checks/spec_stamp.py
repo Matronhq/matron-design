@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """spec-stamp check. For every screens/<name>/spec.md:
  - front matter rev equals the newest row of the rev log, and prototype_build equals tokens.json source;
+ - each screen render record, when present, carries the same pinned prototype hash;
  - every rule has rule, states, tokens, measures; tokens exist; every pair is a declared contrast pair;
  - every `measures: yes` rule has an entry in frames/metrics.json;
  - every `uses` component has a row in components/components.md;
@@ -58,6 +59,22 @@ def rev_of(obj, screen):
     return r.get(screen) if isinstance(r, dict) else r
 
 
+def check_render_pin(rep, frames, screen, expected_build):
+    records = frames.get("screen_render")
+    if records is not None and records.get(screen, {}).get("sha256") != expected_build:
+        rep.error(f"{screen}: screen_render sha256 differs from pinned prototype_build")
+
+
+def self_test():
+    rep = Report("spec-stamp self-test")
+    for record, should_fail in (({"sha256": "pin"}, False), ({"sha256": "other"}, True), ({}, True)):
+        example = Report("example")
+        check_render_pin(example, {"screen_render": {"screen": record}}, "screen", "pin")
+        if bool(example.errors) != should_fail:
+            rep.error(f"unexpected render pin result for {record}")
+    return rep.finish()
+
+
 def main():
     rep = Report("spec-stamp")
     tokens = load_json(ROOT / "tokens" / "tokens.json")
@@ -101,6 +118,7 @@ def main():
             or frames.get("screen_builds", {}).get(screen, frames["source_build"]["sha256"]) != expected_build
             or metrics.get("screen_builds", {}).get(screen, metrics["source_build"]["sha256"]) != expected_build):
             rep.error(f"{screen}: prototype_build differs from frame or metrics source")
+        check_render_pin(rep, frames, screen, expected_build)
         for c in [x.strip() for x in fm.get("uses", "").split(",") if x.strip()]:
             if c not in comps:
                 rep.error(f"{screen}: uses {c!r}, not in components.md")
@@ -182,4 +200,5 @@ def main():
     return rep.finish()
 
 
-sys.exit(main())
+if __name__ == "__main__":
+    sys.exit(self_test() if "--self-test" in sys.argv else main())
