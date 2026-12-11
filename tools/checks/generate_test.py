@@ -43,6 +43,16 @@ def main():
     t["colors"]["kind.task"]["current"]["apple"]["dark"] = "n/a"  # concrete light only
     t["colors"]["usage.ring"]["current"]["apple"] = "n/a"  # whole target n/a
     t["shadows"]["shadow.float"]["current"]["apple"]["light"] = "n/a"
+    # Deliberately different current values exercise units independently of
+    # the published new-look metrics.
+    for role, value in (
+        ("tracking.page-title", -0.025),
+        ("duration.running-ring", 1.75),
+        ("line.chat", 1.6),
+        ("line.composer", 19),
+        ("count.composer-lines", 8),
+    ):
+        t["dimensions"][role]["current"]["apple"] = value
     with tempfile.TemporaryDirectory() as tmp:
         tok, out = Path(tmp) / "tokens.json", Path(tmp) / "out"
         tok.write_text(json.dumps(t))
@@ -52,6 +62,27 @@ def main():
             return rep.finish()
         swift = (out / "swift" / "MatronTokens.swift").read_text()
         css = (out / "css" / "matron-tokens.css").read_text()
+        # Font-relative tracking, animation time, line boxes and multipliers
+        # must retain their units in CSS and live in the right Swift enums.
+        for prop, value in (
+            ("tracking-page-title-em", "-0.025em"),
+            ("duration-running-ring-seconds", "1.75s"),
+            ("line-chat-ratio", "1.6"),
+            ("line-composer", "19px"),
+            ("count-composer-lines", "8"),
+        ):
+            if f"--matron-{prop}:{value};" not in css:
+                rep.error(f"CSS: {prop} lost its unit or value")
+        for enum, declaration in (
+            ("MatronEms", "trackingPageTitleEm: CGFloat = -0.025"),
+            ("MatronSeconds", "durationRunningRingSeconds: CGFloat = 1.75"),
+            ("MatronRatios", "lineChatRatio: CGFloat = 1.6"),
+            ("MatronMetrics", "lineComposer: CGFloat = 19"),
+            ("MatronNumbers", "countComposerLines: CGFloat = 8"),
+        ):
+            block = swift.partition(f"public enum {enum} {{")[2].partition("\n}")[0]
+            if f"public static let {declaration}" not in block:
+                rep.error(f"Swift: {declaration} is absent from {enum}")
         if (
             "kindNotice: MatronColor?" not in swift
             or "kindTask: MatronColor?" not in swift

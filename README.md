@@ -6,7 +6,7 @@ The design source for Matron's apps: tokens, per-screen specs, reference frames,
 
 | path | what |
 |---|---|
-| `tokens/tokens.json`, `tokens/schema.json` | The one token source: roles for space, type, radius, height, colour and shadow, light and dark, each with a `current` and a `new` value set. `new` comes from the design prototype. `current` is TODO until each app team fills it from its own app. Lengths are points or px; ratios (line-height multiplier, saturation) are named with a `Ratio` suffix (CSS `--matron-line-body-ratio`, Swift `MatronRatios.lineBodyRatio`), percentages sit in `MatronPercents`, and plain numbers (font weights, stacking layers) sit in `MatronNumbers`, so none of them reads as a length. |
+| `tokens/tokens.json`, `tokens/schema.json` | The one token source: roles for space, type, controls, layout, motion, colour and shadow, light and dark, each with a `current` and a `new` value set. The original `new` roles come from the design prototype; further roles capture values used in the web implementation. `current` is TODO until each app team fills it from its own app. Lengths are points or px; ratios (line-height multiplier, saturation) are named with a `Ratio` suffix (CSS `--matron-line-body-ratio`, Swift `MatronRatios.lineBodyRatio`), percentages sit in `MatronPercents`, and plain numbers (font weights, stacking layers, counts) sit in `MatronNumbers`. Font-relative tracking uses em (CSS `--matron-tracking-page-title-em`, Swift `MatronEms.trackingPageTitleEm`); durations use seconds (CSS `--matron-duration-quick-seconds`, Swift `MatronSeconds.durationQuickSeconds`). None of these non-point values is a point length. |
 | `generated/` | Committed output of `tools/generate`: `css/matron-tokens.css` and `swift/MatronTokens.swift`. CI fails if it differs from a fresh generate. |
 | `components/components.md` | One row per shared component: states, tokens, native API, fallback. |
 | `screens/<screen>/spec.md` | Rules with stable ids (`FY-1`...), states, visible strings, tokens, fixtures and a rev log. |
@@ -23,6 +23,14 @@ The design source for Matron's apps: tokens, per-screen specs, reference frames,
 4. Moving to a newer design commit is a normal PR in the app that changes `design.lock` and the token file together.
 
 To fill the `current` set for your target, edit your target's entries in `tokens/tokens.json` by PR, then run `tools/generate --look current --target web --out build/` (or `apple`). `--out` is required for `current`, so the committed `generated/` files always stay the new look. It stops with an error while any value for that target, in either theme, is still TODO.
+
+### Choosing a role
+
+Use the existing type size scale with the regular, medium, semibold and bold weights. Line roles without a ratio suffix are fixed line boxes in points or px; ratio roles multiply the text size and can be inherited. Choose the appropriate line role for the text or control rather than treating a line box as a font size.
+
+The shared spacing, corner, glyph and control roles also serve the rail, phone tabs, sheets, chat bubbles, message composer and previews. A component-specific width, height or offset is kept separate when it describes that component's own layout. Equal numbers alone do not make a font size, glyph size, control height and spacing the same role.
+
+Tint tokens are percentages for mixing a role colour with another surface or transparency; retain the palette roles and the mix destination instead of baking a colour for the default palette. Use the themed colour roles directly for the box dots and usage chart series. Keep breakpoint selection, safe-area and container calculations, runtime values and platform font fallbacks in the app, using the shared metrics in those calculations.
 
 ## Frames, screenshots and checks
 
