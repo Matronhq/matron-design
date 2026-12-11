@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 2,
+ "spec_rev": 3,
  "state": "list-done",
  "clock": {
   "now": "2026-12-03T09:41:00Z",
@@ -56,7 +56,7 @@
     ],
     "mission": "Job queue is durable",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 115,
@@ -70,7 +70,7 @@
     ],
     "mission": "Cut background wakeups",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 116,
@@ -84,7 +84,7 @@
     ],
     "mission": "Compare two test runners",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 117,
@@ -98,7 +98,7 @@
     ],
     "mission": "Job queue is durable",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 118,
@@ -112,7 +112,7 @@
     ],
     "mission": "Dark theme tokens",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 119,
@@ -127,7 +127,7 @@
     ],
     "mission": "Job queue is durable",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 120,
@@ -142,7 +142,7 @@
     ],
     "mission": "Dark theme tokens",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 121,
@@ -156,7 +156,7 @@
     ],
     "mission": "CSV export",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 122,
@@ -170,7 +170,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 123,
@@ -185,7 +185,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 124,
@@ -200,7 +200,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 125,
@@ -215,7 +215,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 126,
@@ -230,7 +230,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 127,
@@ -244,7 +244,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 128,
@@ -259,7 +259,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 129,
@@ -274,7 +274,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 130,
@@ -289,7 +289,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 131,
@@ -304,7 +304,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 132,
@@ -318,7 +318,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 133,
@@ -333,7 +333,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 134,
@@ -348,7 +348,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 135,
@@ -362,7 +362,7 @@
     ],
     "mission": "Cut background wakeups",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 136,
@@ -377,7 +377,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 137,
@@ -391,7 +391,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    }
   ]
  },

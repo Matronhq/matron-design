@@ -26,7 +26,7 @@ To fill the `current` set for your target, edit your target's entries in `tokens
 
 ## Frames, screenshots and checks
 
-- Frames are reference renders of the prototype build named in `frames/frames.json`. They are committed files, not release downloads.
+- Frames are reference renders of the prototype build named in `frames/frames.json`. With screens stacked on an earlier revision, `screen_builds` in the token source, frame catalog and metrics records each screen’s build; inherited frames retain their original provenance. They are committed files, not release downloads.
 - An app PR that changes what users see attaches native screenshots for each platform it touches, named like the frames: `<state>--<platform>--<theme>.png`.
 - `tools/contact-sheet/contact_sheet.py --native DIR` puts each native screenshot beside its frame, one block per state; a missing screenshot prints "not shot".
 - `tools/fidelity/compare.py NATIVE.json --platform iphone` compares an app's measurements with `frames/metrics.json`.
@@ -53,3 +53,5 @@ CI runs on GitHub-hosted runners. Third-party actions are pinned by commit SHA. 
 - Changes are PRs only. The repo owner merges each at an exact head; rebases happen before the ask, since they move the head.
 - Never edit `generated/` or `frames/` by hand. Change the source and regenerate.
 - Nothing private goes in this repo: no names, emails, hosts, internal paths or ticket numbers. The leak-check workflow enforces the machine-checkable part.
+
+When stamping screen build provenance, use `tools/stamp-screen-builds SCREEN SHA256` (repeat pairs for multiple screens), then run `tools/generate`. The stamp keeps the source note idempotent. When a digest changes, update `prototype_build` in the affected screen's `spec.md`, increment its rev and add a rev-log entry, and update the fixtures to carry that rev. Then the frames have to be rendered again from the new build: `frames/` (the PNGs, `frames/frames.json` and `frames/metrics.json`) carries the old pins, so `spec-stamp` fails until it is regenerated. This repo has no command for that step. The frames are rendered from the prototype build, which is not published, by the design owner's frame tooling, which scrubs the private content out of the frames. Ask the design owner for a re-render at the new digest, in the same PR. Do not hand-edit `frames/`, and do not stamp a new digest onto old frames. Run `python3 tools/checks/run_all.py` to verify the restamp.

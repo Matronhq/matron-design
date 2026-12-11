@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Stamp token provenance for screen renders, without repeating the source note.
+
+Usage: tools/stamp-screen-builds [SCREEN SHA256] ...
+With no arguments, normalize the note for the existing screen build map.
+"""
+import argparse
+import json
+import re
+from pathlib import Path
+
+NOTE = "Screen frames and measurements identify the pinned build in screen_builds."
+path = Path(__file__).resolve().parent.parent / "tokens" / "tokens.json"
+ap = argparse.ArgumentParser(description=__doc__)
+ap.add_argument("pairs", nargs="*")
+args = ap.parse_args()
+if len(args.pairs) % 2:
+    ap.error("expected SCREEN SHA256 pairs")
+data = json.loads(path.read_text())
+source = data["source"]
+for screen, digest in zip(args.pairs[::2], args.pairs[1::2]):
+    if not re.fullmatch(r"[0-9a-f]{64}", digest):
+        ap.error("expected a SHA256 digest")
+    source.setdefault("screen_builds", {})[screen] = digest
+if source.get("screen_builds"):
+    source["note"] = source["note"].replace(NOTE, "").strip() + " " + NOTE
+path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")

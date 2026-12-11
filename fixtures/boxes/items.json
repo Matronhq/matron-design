@@ -1,0 +1,97 @@
+{
+ "kind": "screen-items",
+ "spec_rev": 1,
+ "states": [
+  "now",
+  "usage"
+ ],
+ "items": {
+  "now": [
+   {
+    "text": "Now\nUsage",
+    "status": "",
+    "label": "Boxes view",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "build-1\nNear limit · Week 91%\n16 live · 42 GB free\nClaude\nWeek\n91%\nresets Sat 4am\nFable\n18%\nAgent B\nWeekly\n6%\nresets Tue 3pm\nBox\nCPU\n34%\nRAM\n62%\nDisk\n91%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "dev1\nMost spare\n· 1m ago\n2 live · 87 GB free\nClaude\nWeek\n34%\nresets Sat 4am\nFable\n18%\nAgent B\nWeekly\n6%\nresets Tue 3pm\nBox\nCPU\n12%\nRAM\n41%\nDisk\n55%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "desktop\n607 GB free\nWake\nAsleep · last seen 6h ago\nBox\nDisk\n40%\nDisk last reported 6h ago",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "sample\n· 1m ago\n2 live · 158 GB free\nClaude\nWeek\n63%\nresets Sat 4am\nFable\n18%\nBox\nCPU\n22%\nRAM\n35%\nDisk\n52%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "build-2\nMost spare\n· 1m ago\n1 live · 472 GB free\nClaude\nWeek\n20%\nresets Sat 4am\nFable\n18%\nBox\nCPU\n56%\nRAM\n48%\nDisk\n33%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "gpu-a\n· 1m ago\n640 GB free\nAgent B\nWeekly\n6%\nresets Tue 3pm\nBox\nCPU\n8%\nRAM\n71%\nDisk\n29%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "laptop\n172 GB free\nWake\nAsleep · last seen 3d ago\nBox\nDisk\n44%\nDisk last reported 3d ago",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "ci-runner\n· 1m ago\n3 live · 71 GB free\nAgent B\nWeekly\n6%\nresets Tue 3pm\nBox\nCPU\n83%\nRAM\n58%\nDisk\n66%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "usage": [
+   {
+    "text": "Now\nUsage",
+    "status": "",
+    "label": "Boxes view",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "All accounts\nAllowance\nPartial data\nNov 30\n50%\nDec 1\n66%\nDec 2\n49%\nDec 3\n64%\nDec 4\n58%\nDec 5\n63%\nDec 6\n56%\nUsed\nUnused\nUnknown\nBy model\nShare of used · Estimate\nAgent A\n39%\n≈ $367\nAgent C\n29%\n≈ $188\nGPT-5\n20%\n≈ $93\nGPT-5 mini\n11%\n≈ $16",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Agent A",
+     "share": "39%",
+     "estimate": "≈ $367",
+     "period": "Nov 30",
+     "used": "50%"
+    }
+   }
+  ]
+ }
+}

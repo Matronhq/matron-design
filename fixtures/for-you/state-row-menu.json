@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 2,
+ "spec_rev": 3,
  "state": "row-menu",
  "clock": {
   "now": "2026-12-03T09:41:00Z",
@@ -58,8 +58,8 @@
      "2"
     ],
     "mission": "Job queue is durable",
-    "button": "Update now",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    },
    {
     "id": 103,
@@ -72,8 +72,8 @@
      "1"
     ],
     "mission": "Nightly build scheduling",
-    "button": "Use dev1",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    },
    {
     "id": 104,
@@ -87,7 +87,7 @@
     ],
     "mission": "Job queue is durable",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 105,
@@ -113,8 +113,8 @@
      "3"
     ],
     "mission": "Job queue is durable",
-    "button": "Keep it here",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    },
    {
     "id": 107,
@@ -127,8 +127,8 @@
      "2"
     ],
     "mission": "Ship release 0.14",
-    "button": "Send it",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    },
    {
     "id": 108,
@@ -141,8 +141,8 @@
      "1"
     ],
     "mission": "Job queue is durable",
-    "button": "Merge",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    },
    {
     "id": 109,
@@ -155,7 +155,7 @@
     ],
     "mission": "Retire the old status page",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 110,
@@ -168,8 +168,8 @@
      "2"
     ],
     "mission": "Cut background wakeups",
-    "button": "Keep it",
-    "button_filled": true
+    "button": null,
+    "button_filled": false
    },
    {
     "id": 111,
@@ -182,7 +182,7 @@
     ],
     "mission": "CSV export",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 112,
@@ -196,7 +196,7 @@
     ],
     "mission": "CSV export",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 113,

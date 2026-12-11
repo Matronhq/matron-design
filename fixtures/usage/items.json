@@ -1,0 +1,474 @@
+{
+ "kind": "screen-items",
+ "spec_rev": 2,
+ "states": [
+  "overview",
+  "day-account",
+  "month-machine",
+  "custom-range"
+ ],
+ "items": {
+  "overview": [
+   {
+    "text": "Day\nWeek\nMonth\nCustom",
+    "status": "",
+    "label": "Time range",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "By account\nBy model\nBy machine",
+    "status": "",
+    "label": "Group by",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "≈ $664 at API prices · Nov 30 – Dec 6\nEstimate",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "estimate": "≈ $664 at API prices · Nov 30 – Dec 6"
+    }
+   },
+   {
+    "text": "Nov 30\n50%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 30",
+     "used": "50%"
+    }
+   },
+   {
+    "text": "Dec 1\n66%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 1",
+     "used": "66%"
+    }
+   },
+   {
+    "text": "Dec 2\n49%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 2",
+     "used": "49%"
+    }
+   },
+   {
+    "text": "Dec 3\n64%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 3",
+     "used": "64%"
+    }
+   },
+   {
+    "text": "Dec 4\n58%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 4",
+     "used": "58%"
+    }
+   },
+   {
+    "text": "Dec 5\n63%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 5",
+     "used": "63%"
+    }
+   },
+   {
+    "text": "Dec 6\n56%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 6",
+     "used": "56%"
+    }
+   },
+   {
+    "text": "Agent A\n39%\n≈ $367",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Agent A",
+     "share": "39%",
+     "estimate": "≈ $367"
+    }
+   },
+   {
+    "text": "Agent C\n29%\n≈ $188",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Agent C",
+     "share": "29%",
+     "estimate": "≈ $188"
+    }
+   },
+   {
+    "text": "GPT-5\n20%\n≈ $93",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "GPT-5",
+     "share": "20%",
+     "estimate": "≈ $93"
+    }
+   },
+   {
+    "text": "GPT-5 mini\n11%\n≈ $16",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "GPT-5 mini",
+     "share": "11%",
+     "estimate": "≈ $16"
+    }
+   }
+  ],
+  "day-account": [
+   {
+    "text": "Day\nWeek\nMonth\nCustom",
+    "status": "",
+    "label": "Time range",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "By account\nBy model\nBy machine",
+    "status": "",
+    "label": "Group by",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "≈ $95 at API prices · Dec 6\nEstimate",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "estimate": "≈ $95 at API prices · Dec 6"
+    }
+   },
+   {
+    "text": "Dec 6\n56%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 6",
+     "used": "56%"
+    }
+   },
+   {
+    "text": "Claude · north\n68%\n≈ $79",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Claude · north",
+     "share": "68%",
+     "estimate": "≈ $79"
+    }
+   },
+   {
+    "text": "Agent B · harbor\n32%\n≈ $16",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Agent B · harbor",
+     "share": "32%",
+     "estimate": "≈ $16"
+    }
+   }
+  ],
+  "month-machine": [
+   {
+    "text": "Day\nWeek\nMonth\nCustom",
+    "status": "",
+    "label": "Time range",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "By account\nBy model\nBy machine",
+    "status": "",
+    "label": "Group by",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "≈ $2,877 at API prices · Nov 7 – Dec 6\nEstimate",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "estimate": "≈ $2,877 at API prices · Nov 7 – Dec 6"
+    }
+   },
+   {
+    "text": "Nov 7\n—",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 7",
+     "used": "—"
+    }
+   },
+   {
+    "text": "Nov 11\n—",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 11",
+     "used": "—"
+    }
+   },
+   {
+    "text": "Nov 15\n—",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 15",
+     "used": "—"
+    }
+   },
+   {
+    "text": "Nov 19\n—",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 19",
+     "used": "—"
+    }
+   },
+   {
+    "text": "Nov 23\n—",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 23",
+     "used": "—"
+    }
+   },
+   {
+    "text": "Nov 27\n50%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 27",
+     "used": "50%"
+    }
+   },
+   {
+    "text": "Dec 1\n59%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 1",
+     "used": "59%"
+    }
+   },
+   {
+    "text": "Dec 5\n60%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 5",
+     "used": "60%"
+    }
+   },
+   {
+    "text": "box-a\n59%\n≈ $1,992",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "box-a",
+     "share": "59%",
+     "estimate": "≈ $1,992"
+    }
+   },
+   {
+    "text": "box-b\n41%\n≈ $885",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "box-b",
+     "share": "41%",
+     "estimate": "≈ $885"
+    }
+   }
+  ],
+  "custom-range": [
+   {
+    "text": "Day\nWeek\nMonth\nCustom",
+    "status": "",
+    "label": "Time range",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "By account\nBy model\nBy machine",
+    "status": "",
+    "label": "Group by",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "≈ $664 at API prices · Nov 30 – Dec 6\nEstimate",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "estimate": "≈ $664 at API prices · Nov 30 – Dec 6"
+    }
+   },
+   {
+    "text": "Nov 30\n50%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Nov 30",
+     "used": "50%"
+    }
+   },
+   {
+    "text": "Dec 1\n66%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 1",
+     "used": "66%"
+    }
+   },
+   {
+    "text": "Dec 2\n49%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 2",
+     "used": "49%"
+    }
+   },
+   {
+    "text": "Dec 3\n64%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 3",
+     "used": "64%"
+    }
+   },
+   {
+    "text": "Dec 4\n58%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 4",
+     "used": "58%"
+    }
+   },
+   {
+    "text": "Dec 5\n63%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 5",
+     "used": "63%"
+    }
+   },
+   {
+    "text": "Dec 6\n56%",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "period": "Dec 6",
+     "used": "56%"
+    }
+   },
+   {
+    "text": "Agent A\n39%\n≈ $367",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Agent A",
+     "share": "39%",
+     "estimate": "≈ $367"
+    }
+   },
+   {
+    "text": "Agent C\n29%\n≈ $188",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "Agent C",
+     "share": "29%",
+     "estimate": "≈ $188"
+    }
+   },
+   {
+    "text": "GPT-5\n20%\n≈ $93",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "GPT-5",
+     "share": "20%",
+     "estimate": "≈ $93"
+    }
+   },
+   {
+    "text": "GPT-5 mini\n11%\n≈ $16",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "account": "GPT-5 mini",
+     "share": "11%",
+     "estimate": "≈ $16"
+    }
+   }
+  ]
+ }
+}

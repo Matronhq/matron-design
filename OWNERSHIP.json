@@ -6,19 +6,89 @@
     "frames": "Written from a prototype build named in frames/frames.json. Replaced as a set, never edited by hand."
   },
   "paths": [
-    {"glob": "generated/*", "owner": "generated"},
-    {"glob": "frames/for-you/*", "owner": "frames"},
-    {"glob": "frames/*", "owner": "design"},
-    {"glob": "README.md", "owner": "design"},
-    {"glob": "OWNERSHIP.json", "owner": "design"},
-    {"glob": ".gitignore", "owner": "design"},
-    {"glob": ".github/*", "owner": "design"},
-    {"glob": "tokens/*", "owner": "design"},
-    {"glob": "components/*", "owner": "design"},
-    {"glob": "screens/*", "owner": "design"},
-    {"glob": "fixtures/*", "owner": "design"},
-    {"glob": "protocol/*", "owner": "design"},
-    {"glob": "tools/*", "owner": "design"},
-    {"glob": "Package.swift", "owner": "design"}
+    {
+      "glob": "generated/*",
+      "owner": "generated"
+    },
+    {
+      "glob": "frames/for-you/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/chat/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/chats-list/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/item-panel/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/usage/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/projects-all/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/settings/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/boxes/*",
+      "owner": "frames"
+    },
+    {
+      "glob": "frames/*",
+      "owner": "design"
+    },
+    {
+      "glob": "README.md",
+      "owner": "design"
+    },
+    {
+      "glob": "OWNERSHIP.json",
+      "owner": "design"
+    },
+    {
+      "glob": ".gitignore",
+      "owner": "design"
+    },
+    {
+      "glob": ".github/*",
+      "owner": "design"
+    },
+    {
+      "glob": "tokens/*",
+      "owner": "design"
+    },
+    {
+      "glob": "components/*",
+      "owner": "design"
+    },
+    {
+      "glob": "screens/*",
+      "owner": "design"
+    },
+    {
+      "glob": "fixtures/*",
+      "owner": "design"
+    },
+    {
+      "glob": "protocol/*",
+      "owner": "design"
+    },
+    {
+      "glob": "tools/*",
+      "owner": "design"
+    },
+    {
+      "glob": "Package.swift",
+      "owner": "design"
+    }
   ]
 }

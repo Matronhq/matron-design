@@ -14,7 +14,8 @@
       "properties": {
         "prototype": {"type": "string", "minLength": 1},
         "build_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
-        "note": {"type": "string"}
+        "note": {"type": "string"},
+        "screen_builds": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
       }
     },
     "looks": {"const": ["current", "new"]},

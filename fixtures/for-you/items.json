@@ -1,6 +1,6 @@
 {
  "kind": "for-you-items",
- "spec_rev": 2,
+ "spec_rev": 3,
  "clock": {
   "now": "2026-12-03T09:41:00Z",
   "locale": "en-US",
@@ -89,7 +89,8 @@
     "Update now",
     "Not yet"
    ],
-   "recommended_index": 0
+   "recommended_index": 0,
+   "row_action": "open-detail"
   },
   {
    "id": 103,
@@ -107,7 +108,8 @@
     "Use dev1",
     "Use build-2"
    ],
-   "recommended_index": 0
+   "recommended_index": 0,
+   "row_action": "open-detail"
   },
   {
    "id": 104,
@@ -184,7 +186,8 @@
      "age_seconds": 360,
      "text": "About a day of work, and the release moves to Monday. Splitting it out keeps this mission on time."
     }
-   ]
+   ],
+   "row_action": "open-detail"
   },
   {
    "id": 107,
@@ -202,7 +205,8 @@
     "Send it",
     "Wait until Monday"
    ],
-   "recommended_index": 0
+   "recommended_index": 0,
+   "row_action": "open-detail"
   },
   {
    "id": 108,
@@ -220,7 +224,8 @@
     "Merge",
     "Hold"
    ],
-   "recommended_index": 0
+   "recommended_index": 0,
+   "row_action": "open-detail"
   },
   {
    "id": 109,
@@ -235,7 +240,8 @@
    "created_at": "2026-12-03T08:41:00Z",
    "comment_count": 0,
    "options": null,
-   "recommended_index": null
+   "recommended_index": null,
+   "row_action": "open-detail"
   },
   {
    "id": 110,
@@ -253,7 +259,8 @@
     "Pause it",
     "Keep it"
    ],
-   "recommended_index": 1
+   "recommended_index": 1,
+   "row_action": "open-detail"
   },
   {
    "id": 111,
@@ -442,7 +449,8 @@
    "comment_count": 0,
    "options": null,
    "recommended_index": null,
-   "resolution": "Answered"
+   "resolution": "Answered",
+   "row_action": "open-detail"
   },
   {
    "id": 123,
@@ -490,7 +498,8 @@
    "comment_count": 3,
    "options": null,
    "recommended_index": null,
-   "resolution": "Answered"
+   "resolution": "Answered",
+   "row_action": "open-detail"
   },
   {
    "id": 126,
@@ -538,7 +547,8 @@
    "comment_count": 1,
    "options": null,
    "recommended_index": null,
-   "resolution": "Answered"
+   "resolution": "Answered",
+   "row_action": "open-detail"
   },
   {
    "id": 129,
@@ -586,7 +596,8 @@
    "comment_count": 4,
    "options": null,
    "recommended_index": null,
-   "resolution": "Answered"
+   "resolution": "Answered",
+   "row_action": "open-detail"
   },
   {
    "id": 132,
@@ -634,7 +645,8 @@
    "comment_count": 1,
    "options": null,
    "recommended_index": null,
-   "resolution": "Approved"
+   "resolution": "Approved",
+   "row_action": "open-detail"
   },
   {
    "id": 135,
