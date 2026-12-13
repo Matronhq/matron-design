@@ -62,7 +62,8 @@ def num(v):
 
 
 def css_dim(v, unit):
-    return {"px": f"{num(v)}px", "ratio": num(v), "percent": f"{num(v)}%", "number": num(v)}[unit]
+    return {"px": f"{num(v)}px", "ratio": num(v), "percent": f"{num(v)}%", "number": num(v),
+            "em": f"{num(v)}em", "s": f"{num(v)}s"}[unit]
 
 
 def css_shadow(layers):
@@ -70,8 +71,8 @@ def css_shadow(layers):
 
 
 def cssname(n, unit=None):
-    """CSS custom property name. A ratio gets a -ratio suffix so it cannot be read as a length."""
-    return "--matron-" + n.replace(".", "-") + ("-ratio" if unit == "ratio" else "")
+    """CSS custom property name. Suffixes distinguish ratios, font-relative lengths and durations."""
+    return "--matron-" + n.replace(".", "-") + {"ratio": "-ratio", "em": "-em", "s": "-seconds"}.get(unit, "")
 
 
 def camel(n):
@@ -128,10 +129,12 @@ def gen_swift(t, look, target, digest):
          "    public let color: MatronColor",
          "}", "",
          ""]
-    # lengths are points; ratios (multipliers) and percentages get their own enums and a name suffix so they are never read as points
+    # px lengths are points; other units have their own enums so they are never read as points
     groups = {"px": ("MatronMetrics", "points", ""), "ratio": ("MatronRatios", "a multiplier, not points", "Ratio"),
               "percent": ("MatronPercents", "a percentage from 0 to 100, not points", "Percent"),
-              "number": ("MatronNumbers", "a plain number: a font weight or a stacking layer, not points", "")}
+              "number": ("MatronNumbers", "a plain number: a font weight, stacking layer or count, not points", ""),
+              "em": ("MatronEms", "a fraction of the font size, not points", "Em"),
+              "s": ("MatronSeconds", "seconds, not points", "Seconds")}
     for unit, (enum, what, suffix) in groups.items():
         rows = [(n, e, pick(e, look, target, n)) for n, e in t["dimensions"].items() if e["unit"] == unit]
         rows = [r for r in rows if r[2] is not None]
