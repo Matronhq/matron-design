@@ -1,0 +1,37 @@
+{
+ "kind": "screen-items",
+ "spec_rev": 2,
+ "states": [
+  "open",
+  "lightbox"
+ ],
+ "items": {
+  "open": [
+   {
+    "text": "Remove the old /status route now the new page is live?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "#109 · Decision\nNeeds you\n1 h ago\nMISSION\n Retire the old status page #201\nORIGIN\nbuild-1\nRetire the old status page\nO\nOps agent · 1 h ago\nThe new page has served all traffic for a day.\nOps agent\nRetire the old status page\n09:24\nCopy\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nApprove\nNot now",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "author": "Ops agent · 1 h ago",
+     "body": "The new page has served all traffic for a day."
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "lightbox": []
+ }
+}
