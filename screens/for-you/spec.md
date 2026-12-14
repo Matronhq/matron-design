@@ -1,7 +1,7 @@
 ---
 screen: for-you
-rev: 2
-prototype_build: 500e361a89bf983bec2cec1a71faf5a666b0134b3688ac0723a2404e44b21500
+rev: 3
+prototype_build: 951a1c4c6ef9c1ddd0d98d0eb11b8651fbcb82730cde108ee48ecc2abeebab7c
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
 ---
@@ -28,7 +28,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ## Rules
 
 ### FY-1 Header
-- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold.
+- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold, with the Back and Forward arrows fixed at the right of the list header. The badge sits on the title's text baseline rather than centred on the title. This is a design choice of our new-look web build, not upstream behaviour; upstream web today has no For you title with a count on phone (its header reads "Tracker" at 17, with the Needs-you badge centred).
 - states: list, list-done, list-spare
 - tokens: type.root-title, type.page, badge.needs-you, badge.header-width, badge.header-height, surface.page, text.primary, space.4
 - pairs: text.primary/surface.page, surface.page/badge.needs-you
@@ -86,13 +86,13 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-10 Row button
-- rule: One 24 high button with 12 text, medium weight, 10 side padding. Its label is the recommended option for a question, "Approve" for an approval, "Seen" for a notice. Tasks and decisions without listed options show no row button. Closed and spare rows show none. Never two buttons in a row.
+- rule: A question or decision row shows its title, latest message and meta line, without a recommended-option button. A weighty choice like Merge is decided from the opened question, not in one tap on the row. Approvals and notices retain at most one 24-high button (Approve or Seen), with 12 text, medium weight and 10 side padding. Tasks, closed and spare rows show none.
 - states: list, list-done, list-spare
 - tokens: height.pill, radius.button, type.meta, space.5, space.6
 - measures: yes
 
 ### FY-11 Button emphasis
-- rule: The recommended action is the one filled button (accent fill, on-accent text). The recommendation is the `recommended_index` of an item that carries a list of options (questions and decisions); the default is the first option. A null `recommended_index` on such an item means no recommendation, so every button on it is an outline, and a row then shows its first option as an outline: surface fill, accent text, 1 accent border. Approvals and notices carry no option list and no recommendation: their single button (Approve, Seen) is always filled. Nothing else in a row is ever filled.
+- rule: Approvals and notices have a single filled button (accent fill, on-accent text). Questions and decisions show options only in the opened detail; the recommended option there uses the recommended_index (first option by default), while a null recommendation leaves options outlined.
 - states: list, no-recommendation
 - tokens: accent.fill, accent.on, surface.card, border.hair
 - pairs: accent.on/accent.fill, accent.fill/surface.card
@@ -144,3 +144,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 |---|---|---|
 | 1 | 2026-12-03 | First cut from the prototype build named above |
 | 2 | 2026-12-04 | New build: the mission chip joins the meta line (FY-9, four new measures); OP-2 closed with the new tokens; the row menu leaves approvals open (FY-15); the box palette. Frames re-rendered; rows and other measures unchanged apart from the chip; iPhone: question detail is a pushed page, so the tab bar hides there, as on other pushed pages today. This does not settle the open app-shell question about the tab bar on pushed pages. |
+| 3 | 2026-12-09 | Removed OWNER from the detail panel (our new-look build: origin and sessions identify the context); Chats badge 90 → 7 (updated mock unread count); question rows no longer show recommended-option buttons (FY-10: weighty choices are made in detail), freeing text width; detail CSV table previews restored to match CH-11. Release remains R (mock identity, not a layout requirement); For you arrows remain in the list header at a fixed position. Five design choices of our new-look build, not upstream behaviour, for the repo owner to decide at merge: (1) Attach uses + because a plain plus reads as “add” for files and media, one glyph for all attachment kinds; (2) browser address shows matron.app/u/you/N because numbered item routes make items linkable and match tracker links; (3) image card shows name and size without a PNG tag because the type tag repeats what the preview shows; (4) the second agent message is labelled “Load test runner” to show which conversation the comment came from; (5) iPhone count badge sits on the title’s text baseline, not centred (FY-1), so it reads as part of the title line, consistent with other headers in the new look. Wider shell rail (our new-look build: 82px rail); phone tab badges include More, title inset and detail typography follow our new-look shell; approval target stays desktop to match its title, origin and chip. |

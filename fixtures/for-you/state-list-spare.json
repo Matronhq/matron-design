@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 2,
+ "spec_rev": 3,
  "state": "list-spare",
  "clock": {
   "now": "2026-12-03T09:41:00Z",
@@ -36,7 +36,7 @@
     ],
     "mission": "Compare two test runners",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 139,
@@ -50,7 +50,7 @@
     ],
     "mission": null,
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 140,
@@ -64,7 +64,7 @@
     ],
     "mission": "Ship release 0.14",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    },
    {
     "id": 141,
@@ -78,7 +78,7 @@
     ],
     "mission": "Dark theme tokens",
     "button": null,
-    "button_filled": null
+    "button_filled": false
    }
   ]
  },

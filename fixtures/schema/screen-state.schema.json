@@ -1,0 +1,207 @@
+{
+  "type": "object",
+  "required": [
+    "kind",
+    "spec_rev",
+    "state",
+    "clock",
+    "visible",
+    "elements"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "kind": {
+      "const": "screen-state"
+    },
+    "spec_rev": {
+      "type": "integer"
+    },
+    "state": {
+      "type": "string"
+    },
+    "clock": {
+      "type": "object",
+      "required": [
+        "now",
+        "locale",
+        "time_zone"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "now": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+        },
+        "locale": {
+          "const": "en-US"
+        },
+        "time_zone": {
+          "const": "UTC"
+        }
+      }
+    },
+    "visible": {
+      "type": "object",
+      "required": [
+        "iphone-light",
+        "iphone-dark",
+        "mac-light",
+        "mac-dark",
+        "web-light",
+        "web-dark"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "iphone-light": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "iphone-dark": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mac-light": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mac-dark": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "web-light": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "web-dark": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "elements": {
+      "type": "object",
+      "required": [
+        "iphone",
+        "mac",
+        "web"
+      ],
+      "properties": {
+        "iphone": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "status",
+              "label",
+              "answered",
+              "parts"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "answered": {
+                "type": "boolean"
+              },
+              "parts": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "mac": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "status",
+              "label",
+              "answered",
+              "parts"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "answered": {
+                "type": "boolean"
+              },
+              "parts": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "web": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "status",
+              "label",
+              "answered",
+              "parts"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "answered": {
+                "type": "boolean"
+              },
+              "parts": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

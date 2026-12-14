@@ -26,3 +26,15 @@ Native API names the system control to prefer where one exists. Glass uses the s
 | message-bubble | Message bubble | screen-local | own, agent | surface.own-bubble, radius.bubble, space.small-gap, space.5, line.chat, width.chat-bubble, width.bubble-share, width.bubble-share-phone | Message row | Rounded message and prose |
 | usage-meter | Usage meter | primitive | ok, warn, critical, stale | height.usage-bar, radius.progress, usage.ok, usage.warn, usage.critical, usage.track, tint.usage-stale | Progress view | Coloured bar |
 | file-preview | File preview | primitive | side panel, full-screen | width.preview-list-min, width.preview-chat-min, height.compact-button, radius.button, tint.chip, layer.preview, surface.media-scrim | File or media viewer | In-app preview |
+| author-run | Author run | screen-local | first, continuation | type.label, text.tertiary | Custom native view | Semantic HTML |
+| steps-card | Steps card | screen-local | collapsed, running, done, failed | height.control, status.working, status.done, status.failed | Custom native view | Semantic HTML |
+| reply-card | Reply card | screen-local | pending, answered | surface.card, accent.fill | Custom native view | Semantic HTML |
+| chat-list-row | Chat list row | screen-local | running helpers, idle helpers, unread | status.working, text.tertiary | Custom native view | Semantic HTML |
+| item-viewer | Item viewer | screen-local | side panel, sheet | surface.card, radius.sheet | Custom native view | Semantic HTML |
+| usage-overview | Usage overview | screen-local | week, day, month, custom | usage.ok, usage.track | Custom native view | Semantic HTML |
+| project-tile | Project tile | screen-local | art, placeholder | surface.card, surface.sunken | Custom native view | Semantic HTML |
+| view-toggle | View toggle | screen-local | tiles, list | surface.selected, text.primary | Custom native view | Semantic HTML |
+| media-card | Chat media | screen-local | single, grid, poster, size | surface.card, radius.card | Native media view | Lazy media |
+| file-card | File attachment | screen-local | excerpt, badge, preview tap | surface.card, radius.card | Native file view | Semantic HTML |
+| box-status | Box status | screen-local | Now, Usage | surface.card, radius.card | Native list | Semantic HTML |
+| settings-group | Settings group | screen-local | list, detail | surface.card, type.body | Native controls | Semantic HTML |
