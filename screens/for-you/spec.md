@@ -28,7 +28,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ## Rules
 
 ### FY-1 Header
-- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold, with the Back and Forward arrows fixed at the right of the list header. The badge is centred vertically on the title on every platform.
+- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold, with the Back and Forward arrows fixed at the right of the list header. On iPhone the badge is centred vertically on the title; on Mac and web it sits on the title's text baseline.
 - states: list, list-done, list-spare
 - tokens: type.root-title, type.page, badge.needs-you, badge.header-width, badge.header-height, surface.page, text.primary, space.4
 - pairs: text.primary/surface.page, surface.page/badge.needs-you

@@ -88,8 +88,8 @@
      "mac": 8,
      "web": 8
     },
-    "badge.vertical-alignment": {
-     "iphone": "centred on the title"
+    "badge.centre-offset-from-title": {
+     "iphone": 0
     }
    }
   },
