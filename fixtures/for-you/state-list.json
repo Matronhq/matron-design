@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 3,
+ "spec_rev": 4,
  "state": "list",
  "clock": {
   "now": "2026-12-03T09:41:00Z",
@@ -146,7 +146,7 @@
    },
    {
     "id": 109,
-    "title": "Remove the old /status route now the new page is live?",
+    "title": "Remove the old /health route now the new page is live?",
     "latest_message": "The new page has served all traffic for a day.",
     "time": "1 h",
     "meta": [

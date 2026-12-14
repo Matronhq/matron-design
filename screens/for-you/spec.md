@@ -1,7 +1,7 @@
 ---
 screen: for-you
-rev: 3
-prototype_build: 951a1c4c6ef9c1ddd0d98d0eb11b8651fbcb82730cde108ee48ecc2abeebab7c
+rev: 4
+prototype_build: 964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
 ---
@@ -28,7 +28,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ## Rules
 
 ### FY-1 Header
-- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold, with the Back and Forward arrows fixed at the right of the list header. The badge sits on the title's text baseline rather than centred on the title. This is a design choice of our new-look web build, not upstream behaviour; upstream web today has no For you title with a count on phone (its header reads "Tracker" at 17, with the Needs-you badge centred).
+- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold, with the Back and Forward arrows fixed at the right of the list header. The badge is centred vertically on the title on every platform.
 - states: list, list-done, list-spare
 - tokens: type.root-title, type.page, badge.needs-you, badge.header-width, badge.header-height, surface.page, text.primary, space.4
 - pairs: text.primary/surface.page, surface.page/badge.needs-you
@@ -144,4 +144,5 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 |---|---|---|
 | 1 | 2026-12-03 | First cut from the prototype build named above |
 | 2 | 2026-12-04 | New build: the mission chip joins the meta line (FY-9, four new measures); OP-2 closed with the new tokens; the row menu leaves approvals open (FY-15); the box palette. Frames re-rendered; rows and other measures unchanged apart from the chip; iPhone: question detail is a pushed page, so the tab bar hides there, as on other pushed pages today. This does not settle the open app-shell question about the tab bar on pushed pages. |
-| 3 | 2026-12-09 | Removed OWNER from the detail panel (our new-look build: origin and sessions identify the context); Chats badge 90 → 7 (updated mock unread count); question rows no longer show recommended-option buttons (FY-10: weighty choices are made in detail), freeing text width; detail CSV table previews restored to match CH-11. Release remains R (mock identity, not a layout requirement); For you arrows remain in the list header at a fixed position. Five design choices of our new-look build, not upstream behaviour, for the repo owner to decide at merge: (1) Attach uses + because a plain plus reads as “add” for files and media, one glyph for all attachment kinds; (2) browser address shows matron.app/u/you/N because numbered item routes make items linkable and match tracker links; (3) image card shows name and size without a PNG tag because the type tag repeats what the preview shows; (4) the second agent message is labelled “Load test runner” to show which conversation the comment came from; (5) iPhone count badge sits on the title’s text baseline, not centred (FY-1), so it reads as part of the title line, consistent with other headers in the new look. Wider shell rail (our new-look build: 82px rail); phone tab badges include More, title inset and detail typography follow our new-look shell; approval target stays desktop to match its title, origin and chip. |
+| 3 | 2026-12-09 | Removed OWNER from the detail panel (our new-look build: origin and sessions identify the context); Chats badge 90 → 7 (updated mock unread count); question rows no longer show recommended-option buttons (FY-10: weighty choices are made in detail), freeing text width; detail CSV table previews restored to match CH-11. Release remains R (mock identity, not a layout requirement); For you arrows remain in the list header at a fixed position. Three design choices of our new-look build, not upstream behaviour, for the repo owner to decide at merge: (1) Attach uses + because a plain plus reads as “add” for files and media, one glyph for all attachment kinds; (2) browser address shows matron.app/u/you/N because numbered item routes make items linkable and match tracker links; (3) the second agent message is labelled “Load test runner” to show which conversation the comment came from. Wider shell rail (our new-look build: 82px rail); phone tab badges include More, title inset and detail typography follow our new-look shell; approval target stays desktop to match its title, origin and chip. |
+| 4 | 2026-12-14 | Image cards keep the format tag and size above the file name, like the CSV card ("PNG 84 KB"). The iPhone count badge is centred on the title (FY-1). Frames re-rendered from the new build. |

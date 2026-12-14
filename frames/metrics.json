@@ -1,7 +1,7 @@
 {
  "format": 1,
  "spec_rev": {
-  "for-you": 3,
+  "for-you": 4,
   "chat": 6,
   "chats-list": 2,
   "item-panel": 2,
@@ -87,6 +87,9 @@
      "iphone": 8,
      "mac": 8,
      "web": 8
+    },
+    "badge.vertical-alignment": {
+     "iphone": "centred on the title"
     }
    }
   },
@@ -6339,7 +6342,7 @@
   }
  },
  "screen_builds": {
-  "for-you": "951a1c4c6ef9c1ddd0d98d0eb11b8651fbcb82730cde108ee48ecc2abeebab7c",
+  "for-you": "964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7",
   "chat": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "chats-list": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "item-panel": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",

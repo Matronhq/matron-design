@@ -1,6 +1,6 @@
 {
  "kind": "for-you-items",
- "spec_rev": 3,
+ "spec_rev": 4,
  "clock": {
   "now": "2026-12-03T09:41:00Z",
   "locale": "en-US",
@@ -231,7 +231,7 @@
    "id": 109,
    "kind": "decision",
    "status": "needs-you",
-   "title": "Remove the old /status route now the new page is live?",
+   "title": "Remove the old /health route now the new page is live?",
    "body": "The new page has served all traffic for a day.",
    "latest_message": "The new page has served all traffic for a day.",
    "mission_id": "m7",
