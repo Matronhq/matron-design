@@ -61,3 +61,4 @@ CI runs on GitHub-hosted runners. Third-party actions are pinned by commit SHA. 
 - Changes are PRs only. The repo owner merges each at an exact head; rebases happen before the ask, since they move the head.
 - Never edit `generated/` or `frames/` by hand. Change the source and regenerate.
 - Nothing private goes in this repo: no names, emails, hosts, internal paths or ticket numbers. The leak-check workflow enforces the machine-checkable part.
+
