@@ -675,7 +675,7 @@
    "800px"
   ],
   "web-light": [
-   "matron.app/app/chats/ch7",
+   "journal.example/app/chats/ch7",
    "2",
    "1",
    "Coordinator",
@@ -925,7 +925,7 @@
    "800px"
   ],
   "web-dark": [
-   "matron.app/app/chats/ch7",
+   "journal.example/app/chats/ch7",
    "2",
    "1",
    "Coordinator",

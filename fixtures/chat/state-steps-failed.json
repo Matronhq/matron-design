@@ -443,7 +443,7 @@
    "800px"
   ],
   "web-light": [
-   "matron.app/app/chats/steps-study",
+   "journal.example/app/chats/steps-study",
    "2",
    "1",
    "Coordinator",
@@ -637,7 +637,7 @@
    "800px"
   ],
   "web-dark": [
-   "matron.app/app/chats/steps-study",
+   "journal.example/app/chats/steps-study",
    "2",
    "1",
    "Coordinator",

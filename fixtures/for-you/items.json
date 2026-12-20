@@ -89,7 +89,7 @@
     "Update now",
     "Not yet"
    ],
-   "recommended_index": 0,
+   "recommended_index": null,
    "row_action": "open-detail"
   },
   {
@@ -109,6 +109,7 @@
     "Use build-2"
    ],
    "recommended_index": 0,
+   "recommended_action": "Use dev1",
    "row_action": "open-detail"
   },
   {
@@ -158,6 +159,7 @@
     "Split it out"
    ],
    "recommended_index": 0,
+   "recommended_action": "Keep it here",
    "thread": [
     {
      "author": "Agent A",
@@ -205,7 +207,7 @@
     "Send it",
     "Wait until Monday"
    ],
-   "recommended_index": 0,
+   "recommended_index": null,
    "row_action": "open-detail"
   },
   {
@@ -225,6 +227,7 @@
     "Hold"
    ],
    "recommended_index": 0,
+   "recommended_action": "Merge",
    "row_action": "open-detail"
   },
   {
@@ -260,6 +263,7 @@
     "Keep it"
    ],
    "recommended_index": 1,
+   "recommended_action": "Keep it",
    "row_action": "open-detail"
   },
   {

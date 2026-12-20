@@ -633,7 +633,7 @@
    "800px"
   ],
   "web-light": [
-   "matron.app/app/chats/rt-specimen",
+   "journal.example/app/chats/rt-specimen",
    "2",
    "1",
    "Coordinator",
@@ -873,7 +873,7 @@
    "800px"
   ],
   "web-dark": [
-   "matron.app/app/chats/rt-specimen",
+   "journal.example/app/chats/rt-specimen",
    "2",
    "1",
    "Coordinator",

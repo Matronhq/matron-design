@@ -20,7 +20,7 @@ What a screen shows, whether the journal protocol carries it today, and the fall
 | comment count | meta line | yes, `comment_count` | omit |
 | mission name | meta line, after the comment count | partly: `mission_id` and `mission_num` are carried, the name comes from the missions routes | show the mission number, or omit |
 | row button label | row button | yes, `actions[]` (up to four labels); notices carry `Seen`; approvals carry `Approve` and `Decline` | no button |
-| recommended action | which option gets the accent tint and stronger outline in the opened question or decision | no. The prototype assumes the first action is the recommendation, with an explicit index for exceptions and none allowed | The first action is recommended by default. With no recommendation, unchosen options use the standard outline. Approve, Seen and chosen answers use the solid accent style. |
+| recommended action | which unchosen option gets the accent tint, stronger outline and semibold accent label | yes, optional `recommended_action` names one label from `actions` | With no recommendation, every unchosen answer uses the standard outline. Chosen answers and the separate Approve and Seen controls use the solid accent style. |
 | box colour | box dot in the meta line | no: the item carries `device_name` only, and the reference images give each box its own dot colour | one of the seven `box.1` to `box.7` colours, picked from the box name: take the 32-bit FNV-1a hash of the name (offset basis 2166136261, prime 16777619, over the name's UTF-16 code units, unsigned), then the slot is (hash mod 10) mod 7, plus 1. So every app gives a box the same colour |
 | agent display name | detail header, comment author | no: the item and its comments name the box, while the reference images show the agent's name ("Agent A") | the box name |
 | resolution | closed rows, after "Closed" | yes, `resolution`; the fixtures carry it on every closed item | "Closed" only |
@@ -36,7 +36,6 @@ The detail has its own spec later. These fields already show in the reference im
 
 ## Open small tweaks
 
-- **Recommended action.** A field naming the recommended option (an index into `actions`, or none), or an agreed convention that the first action is the recommendation. Signed off when seen.
 - **Alert edge.** How an item raised from an alerts channel is marked and reached from For you. Not yet specified; this line holds its place.
 
 ## Chat and Chats list
