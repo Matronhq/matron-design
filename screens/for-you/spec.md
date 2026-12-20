@@ -1,7 +1,7 @@
 ---
 screen: for-you
-rev: 4
-prototype_build: 964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7
+rev: 5
+prototype_build: d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
 ---
@@ -28,7 +28,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 ## Rules
 
 ### FY-1 Header
-- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold, with the Back and Forward arrows fixed at the right of the list header. On iPhone the badge is centred vertically on the title; on Mac and web it sits on the title's text baseline.
+- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone uses a fixed 28 bold title and centres the badge vertically against the title. Mac and web use a 20 semibold title and align the badge to the title's text baseline. The Mac and web Back and Forward arrows stay fixed at the right of the list header.
 - states: list, list-done, list-spare
 - tokens: type.root-title, type.page, badge.needs-you, badge.header-width, badge.header-height, surface.page, text.primary, space.4
 - pairs: text.primary/surface.page, surface.page/badge.needs-you
@@ -92,9 +92,9 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-11 Button emphasis
-- rule: Approvals and notices have a single filled button (accent fill, on-accent text). Questions and decisions show options only in the opened detail; the recommended option there uses the recommended_index (first option by default), while a null recommendation leaves options outlined.
-- states: list, no-recommendation
-- tokens: accent.fill, accent.on, surface.card, border.hair
+- rule: Approve, Seen and a chosen answer use solid `accent.fill` with `accent.on` text. Questions and decisions show options in the opened detail. Before an answer is chosen, `recommended_index` identifies the recommended option (first by default). It uses `color-mix(in srgb, <accent> 14%, transparent)` with `text.action.accent` as the accent. The border is 1px in the same accent with `box-shadow: inset 0 0 0 1px <accent>`. The label uses the same accent at weight 600. Hover raises the tint to 22%. A null recommendation leaves all unchosen options outlined.
+- states: list, detail-question, no-recommendation
+- tokens: accent.fill, accent.on, text.action.accent, surface.card, border.hair, weight.semibold
 - pairs: accent.on/accent.fill, accent.fill/surface.card
 - measures: yes
 
@@ -146,3 +146,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 2 | 2026-12-04 | New build: the mission chip joins the meta line (FY-9, four new measures); OP-2 closed with the new tokens; the row menu leaves approvals open (FY-15); the box palette. Frames re-rendered; rows and other measures unchanged apart from the chip; iPhone: question detail is a pushed page, so the tab bar hides there, as on other pushed pages today. This does not settle the open app-shell question about the tab bar on pushed pages. |
 | 3 | 2026-12-09 | Removed OWNER from the detail panel (our new-look build: origin and sessions identify the context); Chats badge 90 → 7 (updated mock unread count); question rows no longer show recommended-option buttons (FY-10: weighty choices are made in detail), freeing text width; detail CSV table previews restored to match CH-11. Release remains R (mock identity, not a layout requirement); For you arrows remain in the list header at a fixed position. Three design choices of our new-look build, not upstream behaviour, for the repo owner to decide at merge: (1) Attach uses + because a plain plus reads as “add” for files and media, one glyph for all attachment kinds; (2) browser address shows journal.example/u/you/N because numbered item routes make items linkable and match tracker links (matron.app was a placeholder host; the real link form is `<web host>/u/<name>/N` on each journal's own web host, under the web app's mount path if it is not served at the root); (3) the second agent message is labelled “Load test runner” to show which conversation the comment came from. Wider shell rail (our new-look build: 82px rail); phone tab badges include More, title inset and detail typography follow our new-look shell; approval target stays desktop to match its title, origin and chip. |
 | 4 | 2026-12-14 | Image cards keep the format tag and size above the file name, like the CSV card ("PNG 84 KB"). The iPhone count badge is centred on the title (FY-1). Frames re-rendered from the new build. |
+| 5 | 2026-12-20 | FY-11 gives the recommended answer a tint, stronger outline and semibold accent label and records the solid roles for Approve and Seen. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |

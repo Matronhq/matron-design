@@ -1,8 +1,8 @@
 {
  "format": 1,
  "spec_rev": {
-  "for-you": 4,
-  "chat": 6,
+  "for-you": 5,
+  "chat": 7,
   "chats-list": 2,
   "item-panel": 2,
   "usage": 2,
@@ -12,8 +12,10 @@
  },
  "source_build": {
   "prototype": "matron-ui-proposal-v3",
-  "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
-  "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
+  "sha256": "d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac",
+  "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
+  "rendered_from_sha256": "cbf6bb8904af4883a42203664c199663abb308758c6abfc57e274f8a16569cfc",
+  "state": "for-you/detail-question"
  },
  "note": "Measured from the prototype build named in frames.json, on the row for item 106 (list states) unless a measure says otherwise. Colours are role names from tokens.json (the roles whose new value matches in both themes); a native build passes when its colour resolves to a listed role. Lengths are CSS px at 1x; native readings in points compare with a tolerance of 0.5. Later screen rules use the state named in each rule entry, measured at the default reference viewport in both themes. Later screen rules use the state named in each rule entry, measured at the default reference viewport in both themes.",
  "tolerance": {
@@ -90,6 +92,11 @@
     },
     "badge.centre-offset-from-title": {
      "iphone": 0
+    },
+    "badge.alignment": {
+     "iphone": "center",
+     "mac": "baseline",
+     "web": "baseline"
     }
    }
   },
@@ -418,6 +425,11 @@
    }
   },
   "FY-11": {
+   "state": "list",
+   "additional_states": [
+    "detail-question",
+    "no-recommendation"
+   ],
    "measures": {
     "rows.with-two-filled": {
      "iphone": 0,
@@ -428,6 +440,71 @@
      "iphone": true,
      "mac": true,
      "web": true
+    },
+    "approval.fill-role": {
+     "iphone": "accent.fill",
+     "mac": "accent.fill",
+     "web": "accent.fill"
+    },
+    "approval.text-role": {
+     "iphone": "accent.on",
+     "mac": "accent.on",
+     "web": "accent.on"
+    },
+    "notice.fill-role": {
+     "iphone": "accent.fill",
+     "mac": "accent.fill",
+     "web": "accent.fill"
+    },
+    "notice.text-role": {
+     "iphone": "accent.on",
+     "mac": "accent.on",
+     "web": "accent.on"
+    },
+    "recommended.filled": {
+     "iphone": false,
+     "mac": false,
+     "web": false
+    },
+    "recommended.fill-role": {
+     "iphone": "text.action.accent",
+     "mac": "text.action.accent",
+     "web": "text.action.accent"
+    },
+    "recommended.tint-percent": {
+     "iphone": 14,
+     "mac": 14,
+     "web": 14
+    },
+    "recommended.hover-tint-percent": {
+     "iphone": 22,
+     "mac": 22,
+     "web": 22
+    },
+    "recommended.outline-role": {
+     "iphone": "text.action.accent",
+     "mac": "text.action.accent",
+     "web": "text.action.accent"
+    },
+    "recommended.border-width": {
+     "iphone": 1,
+     "mac": 1,
+     "web": 1
+    },
+    "recommended.inset-outline-width": {
+     "iphone": 1,
+     "mac": 1,
+     "web": 1
+    },
+    "recommended.text-role": {
+     "iphone": "text.action.accent",
+     "mac": "text.action.accent",
+     "web": "text.action.accent"
+    },
+    "recommended.weight": {
+     "iphone": 600,
+     "mac": 600,
+     "web": 600
     }
    }
   },
@@ -4547,7 +4624,11 @@
       "dark": "text.secondary"
      }
     }
-   }
+   },
+   "additional_states": [
+    "reply",
+    "header-fold"
+   ]
   },
   "US-1": {
    "state": "overview",
@@ -6342,8 +6423,8 @@
   }
  },
  "screen_builds": {
-  "for-you": "964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7",
-  "chat": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+  "for-you": "d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac",
+  "chat": "5cc3ca18479e8c7835bce5e036f9d84303ea4126fa8ce572342d36160913dbde",
   "chats-list": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "item-panel": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",

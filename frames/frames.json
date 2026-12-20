@@ -1,8 +1,8 @@
 {
  "format": 1,
  "spec_rev": {
-  "for-you": 4,
-  "chat": 6,
+  "for-you": 5,
+  "chat": 7,
   "chats-list": 2,
   "item-panel": 2,
   "usage": 2,
@@ -13,18 +13,18 @@
  "source_build": {
   "prototype": "matron-ui-proposal-v3",
   "file": "matron-ui-proposal-v3.html",
-  "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
-  "rendered_from_sha256": "4259d46fdb56420690c4c7195918f05b2e97d54b5ca1ad0f068ac9e226a15b40",
-  "text_substitutions": 32,
+  "sha256": "d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac",
+  "rendered_from_sha256": "cbf6bb8904af4883a42203664c199663abb308758c6abfc57e274f8a16569cfc",
   "mock_content": "generic, rewritten for this repo; item numbers 101 to 141",
-  "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
+  "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
+  "state": "for-you/detail-question"
  },
  "render": {
   "tool": "Playwright with Chromium headless shell 146",
   "scale": 1,
   "animations": "disabled",
   "hash_flags": "screen=foryou, dev=phone|mac|web (mac and web at mw=1280), theme=light|dark, chrome=0, nofit=1, capfreeze=1",
-  "note": "Two renders of the same build gave identical pixels on the machine that made them; some PNGs were then re-encoded losslessly so their bytes pass the public-repo scrub. Pixels can differ on other machines (fonts, GPU); the frames are references to look at, and metrics.json is what a check compares."
+  "note": "Two renders of the same build gave identical pixels on the machine that made them; some PNGs were then re-encoded losslessly so their bytes pass the public-repo scrub. Pixels can differ on other machines (fonts, GPU); the frames are references to look at, and metrics.json is what a check compares. The refreshed states record their Chromium version and their own render input."
  },
  "frames": {
   "for-you/detail-question--iphone--dark.png": {
@@ -34,7 +34,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "fa1a49318b77806ec4f2bd699a4bf088d846c5d2aeddbef8ac2fd8da3820ca2a"
+   "sha256": "7d0e4e8ce0aa6797518843c1e34357a6fb8f3958a96f0643700a158b023c88e7"
   },
   "for-you/detail-question--iphone--light.png": {
    "screen": "for-you",
@@ -43,7 +43,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "17d4259ff0a357a8c659cf36833defa6c1a4eeae8d9ed1255bd4f2b9f246563b"
+   "sha256": "5343dea9fbbb2b2b2964d23ba1457186e7bde74fde8436c362502e2d0755a601"
   },
   "for-you/detail-question--mac--dark.png": {
    "screen": "for-you",
@@ -52,7 +52,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "cd380aae4ad6a5419f1ad3fd62a65f817c89cfb01bd4b16abc9afbc874484166"
+   "sha256": "2064b9d2877ab493eeaa90ffb8305a55118f663d649d94fed41ca560e9e0a4c5"
   },
   "for-you/detail-question--mac--light.png": {
    "screen": "for-you",
@@ -61,7 +61,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "6a35715c90b6f07ae75f9c413e68bd15b1d51602bc43562dde67167aff73185b"
+   "sha256": "9ae36aafb504a45311046d13085169c380ae333a4249290d450920c5c6342fe4"
   },
   "for-you/detail-question--web--dark.png": {
    "screen": "for-you",
@@ -70,7 +70,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "3729057b1792797e1e0b75ed39edfe96e83a99201b29a5637cd855f105fcbcd6"
+   "sha256": "47cc66744eba4cad1e7657182869f79b0d343a2c9c0fcdeac32c8992a8c19535"
   },
   "for-you/detail-question--web--light.png": {
    "screen": "for-you",
@@ -79,7 +79,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "027ba574dbabdec75c3983d6ae1b6c36ed64787a18e3072dcccaa8cecce4b201"
+   "sha256": "10a5023f53d82d001b1291b68d92b94b96245299168585fea6f0c0037690b25b"
   },
   "for-you/empty--iphone--dark.png": {
    "screen": "for-you",
@@ -1258,7 +1258,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "ae2346532309c04b7832135f58139e8e9a527a55287eaf2ecf6203d9915ae3f6"
+   "sha256": "d175e85e078a33023206ff7cb5a966e1ea48fe558b6e1ea54d624d23247aeb66"
   },
   "chat/header-fold--iphone--dark.png": {
    "screen": "chat",
@@ -1267,7 +1267,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "a6129e3c827ac8e482b58951313ab7f47b437dcaba775678cc7405601e389470"
+   "sha256": "01bf3c8579406b3bf5b3063128fefc62fa799f24aa500998d068d3bc0040b10f"
   },
   "chat/header-fold--mac--light.png": {
    "screen": "chat",
@@ -1276,7 +1276,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "c944d369be2991d6d08d512f7e7b222543bfe96cdbd28d122e0de83e821411b8"
+   "sha256": "dc60077b6182dc2051f91456fcda5035002f61b75485e19f428f55ad374bd051"
   },
   "chat/header-fold--mac--dark.png": {
    "screen": "chat",
@@ -1285,7 +1285,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "51fc1cbcf41e0f10587332539788c75c7f834b7b83596f07a455b7d14ff055d5"
+   "sha256": "b6cd9726c424c3c5c1c31eee69679496606beb224536640ccdc109b8510f152d"
   },
   "chat/header-fold--web--light.png": {
    "screen": "chat",
@@ -1294,7 +1294,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "9904c7995e08e4a9f08de3aa893dbf32562e76d5f136786bfdeebcd9af5e4330"
+   "sha256": "5bd358c6c6a79047d753040b492c2498f6d537f5a6e459c71c0ec20b390e91a2"
   },
   "chat/header-fold--web--dark.png": {
    "screen": "chat",
@@ -1303,7 +1303,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "31726c21c8f66e3cf9de30ffed088ab8866263489b9d0c27fe725b2f47ef5360"
+   "sha256": "c62c05502e5313b7701617a982798fb2dad0ccb8a835caaeee972d46b4d4b90b"
   },
   "chat/video--iphone--light.png": {
    "screen": "chat",
@@ -3143,8 +3143,8 @@
   }
  },
  "screen_builds": {
-  "for-you": "964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7",
-  "chat": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+  "for-you": "d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac",
+  "chat": "5cc3ca18479e8c7835bce5e036f9d84303ea4126fa8ce572342d36160913dbde",
   "chats-list": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "item-panel": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
@@ -3154,10 +3154,10 @@
  },
  "screen_render": {
   "chat": {
-   "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+   "sha256": "5cc3ca18479e8c7835bce5e036f9d84303ea4126fa8ce572342d36160913dbde",
    "build": "matron-ui-proposal-v3",
    "mock_content": "generic text substitutions on rendered DOM",
-   "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+   "rendered_from_sha256": "58a788a0200ecc21f483af90a56bf35055c4f3abae3d0e71d063bc3816b3acd0",
    "states": {
     "conversation": {
      "flags": "rt=1",
@@ -3252,7 +3252,9 @@
     "header-fold": {
      "flags": "screen=convos&chat=ch7&pv=chat",
      "action": "fold",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "58a788a0200ecc21f483af90a56bf35055c4f3abae3d0e71d063bc3816b3acd0",
+     "sha256": "5cc3ca18479e8c7835bce5e036f9d84303ea4126fa8ce572342d36160913dbde",
+     "browser": "Playwright Chromium headless shell 159"
     },
     "events-collapsed": {
      "flags": "eventcase=collapsed",
@@ -3311,7 +3313,11 @@
     "locale": "en-US",
     "time_zone": "UTC"
    },
-   "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
+   "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
+   "inherited_source": {
+    "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+    "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+   }
   },
   "chats-list": {
    "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
@@ -3526,7 +3532,7 @@
    "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
   },
   "for-you": {
-   "sha256": "964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7",
+   "sha256": "d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac",
    "build": "matron-ui-proposal-v3",
    "mock_content": "generic fixture substitutions",
    "states": {
@@ -3535,12 +3541,21 @@
     "list-spare": "Spare allowance",
     "empty": "Empty fixture",
     "search": "Search overnight",
-    "detail-question": "Question detail",
+    "detail-question": {
+     "description": "Question detail",
+     "sha256": "d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac",
+     "rendered_from_sha256": "cbf6bb8904af4883a42203664c199663abb308758c6abfc57e274f8a16569cfc",
+     "browser": "Playwright Chromium headless shell 159"
+    },
     "row-menu": "Row context menu",
     "no-recommendation": "No recommended action"
    },
-   "rendered_from_sha256": "a2d69ae3c6e3f128a9dbb0e3863f9c2c4917d600c9680c36c3bab30edc7e1454",
-   "web_commit": "b40d303b484384382f423d52ef028f51e6c770da"
+   "rendered_from_sha256": "cbf6bb8904af4883a42203664c199663abb308758c6abfc57e274f8a16569cfc",
+   "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
+   "inherited_source": {
+    "sha256": "964f56d5dd1401e19a111d3b5c759e1cb3d3785ef271892831b9d869dc0141f7",
+    "rendered_from_sha256": "a2d69ae3c6e3f128a9dbb0e3863f9c2c4917d600c9680c36c3bab30edc7e1454"
+   }
   }
  }
 }

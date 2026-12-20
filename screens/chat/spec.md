@@ -1,7 +1,7 @@
 ---
 screen: chat
-rev: 6
-prototype_build: 53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623
+rev: 7
+prototype_build: 5cc3ca18479e8c7835bce5e036f9d84303ea4126fa8ce572342d36160913dbde
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card
 ---
@@ -73,9 +73,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-5 Reply
-- rule: A reply card offers the available answer actions and typed reply; after answering replace the card body with “Replied” and the item number, plus “Closed” if the item is closed, never offer the same actions again.
-- states: reply, answered
-- tokens: surface.card, radius.card, accent.fill, accent.on, text.tertiary
+- rule: A reply card offers the available answer actions and typed reply. A recommended answer uses the tinted emphasis in FY-11. After answering, replace the card body with “Replied” and the item number, plus “Closed” if the item is closed, and remove the answer actions.
+- states: reply, answered, header-fold
+- tokens: surface.card, radius.card, accent.fill, accent.on, text.action.accent, text.tertiary, weight.semibold
 - pairs: accent.on/accent.fill, text.tertiary/surface.card
 - measures: yes
 
@@ -98,7 +98,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-9 Media actions
-- rule: New-look design actions: Download then Expand, always visible at the tile’s top-right (6px inset, 4px gap). Each tile owns its pair; the +N overlay stays below it. Rounded 32×32 scrim buttons (rgba(0,0,0,.65)), white 16px icons; 44×44 and 20px icons on phone / coarse pointer. Expand only if both buttons plus 16px of picture do not fit. Audio actions sit at the right of each track row, without a scrim. File actions sit in the header; files without a viewer offer Download only. Sender gap: 8px. Pinned summary: full pane with 16px margins.
+- rule: Each expandable tile shows Download followed by Expand at its top-right when both fit, with a 6px inset and a 4px gap. Keep Expand and hide Download when the tile is too narrow. The reference build uses Expand only below 90px on desktop and below 200px for phone and coarse-pointer grid tiles. The +N overlay stays below the controls. Use rounded 32×32 scrim buttons (rgba(0,0,0,.65)) with white 16px icons, and 44×44 buttons with 20px icons on phone and coarse pointers. Audio actions sit at the right of each track row without a scrim. File actions sit in the header. Files without a viewer offer Download only. Set the sender gap to 8px and the pinned summary to the full pane width with 16px margins.
 - states: media, media-three, media-more, video, audio, files, file-badges, reply-media
 - tokens: radius.card, height.control, height.glass, space.2, space.3, space.4, size.media-icon, size.media-icon-phone, surface.media-scrim, text.media-on
 - pairs: text.media-on/surface.media-scrim
@@ -241,7 +241,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-13 Captioned single images
-- rule: A captioned single image uses the available bubble width, even when its natural image is narrow or tiny. Preserve image aspect ratio and respect the height cap; never upscale the pixels beyond their intrinsic dimensions. Align image and caption at the leading edge; the caption is outside the image hit target and wraps at bubble width. An uncaptioned image may shrink to its intrinsic or capped width. Keep a minimum 44px image target on touch screens without drawing a placeholder behind small images.
+- rule: For a captioned single image, use the available width for the bubble and wrap the caption across the bubble's inner width. Draw the image at its intrinsic size, scaling down as needed to fit the available width and height cap while preserving aspect ratio. Align the image and caption at the leading edge and keep the caption outside the image hit target. An uncaptioned image bubble may shrink to the intrinsic or capped image width. Keep a minimum 44px image target on touch screens without drawing a placeholder behind small images.
 - states: media-tall, media-wide, media-tiny
 - tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone, height.glass
 - measures: yes
@@ -256,3 +256,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 4 | 2026-12-09 | File-tool basenames, fallback and reminder retention. |
 | 5 | 2026-12-09 | Provider marks, corner status badges and phone targets. |
 | 6 | 2026-12-10 | Captioned extreme media shapes and final reference refresh. |
+| 7 | 2026-12-20 | CH-5 uses the shared recommendation style. CH-9 keeps Expand on narrow tiles. CH-13 gives width to the bubble and caption while preserving the image's intrinsic size and cap. |
