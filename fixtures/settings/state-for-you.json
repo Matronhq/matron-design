@@ -119,7 +119,7 @@
    "800px"
   ],
   "web-light": [
-   "matron.app/app/settings",
+   "journal.example/app/settings",
    "2",
    "1",
    "Coordinator",
@@ -166,7 +166,7 @@
    "800px"
   ],
   "web-dark": [
-   "matron.app/app/settings",
+   "journal.example/app/settings",
    "2",
    "1",
    "Coordinator",

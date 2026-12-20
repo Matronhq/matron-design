@@ -139,7 +139,7 @@
    "Reset"
   ],
   "web-light": [
-   "matron.app/app/files/study-3.png",
+   "journal.example/app/files/study-3.png",
    "2",
    "1",
    "Coordinator",
@@ -185,7 +185,7 @@
    "Reset"
   ],
   "web-dark": [
-   "matron.app/app/files/study-3.png",
+   "journal.example/app/files/study-3.png",
    "2",
    "1",
    "Coordinator",

@@ -401,7 +401,7 @@
    "800px"
   ],
   "web-light": [
-   "matron.app/app/boxes",
+   "journal.example/app/boxes",
    "2",
    "1",
    "Coordinator",
@@ -507,7 +507,7 @@
    "800px"
   ],
   "web-dark": [
-   "matron.app/app/boxes",
+   "journal.example/app/boxes",
    "2",
    "1",
    "Coordinator",
