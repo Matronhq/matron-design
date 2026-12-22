@@ -1,14 +1,14 @@
 ---
 screen: for-you
-rev: 5
-prototype_build: d61ee398804a204ce678a389c30bc61240d6d77c0db9c19eb5dfc366bbf6a1ac
+rev: 6
+prototype_build: 0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86
 platforms: iphone, mac, web
-uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
+uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer
 ---
 
 # For you
 
-The list of items that need the user, with a quick action on each row. On iPhone a row opens the item as a pushed page. On Mac and web the list is a column and the selected row's item shows in the pane beside it. The item detail has its own spec later; here only the list, its header, tabs, search, empty state and row menu are specified.
+The list of items that need the user, with a quick action on each row. On iPhone a row opens the item as a pushed page. On Mac and web the list is a column and the selected row's item shows in the pane beside it. The list and detail share the item fixtures.
 
 Lengths are px on web and points on Apple. Colours are role names from `tokens/tokens.json`. Every measurable number below is also in `frames/metrics.json` under the same rule id.
 
@@ -24,6 +24,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | detail-question | state-detail-question.json | iphone, mac, web | light, dark | a question item opened |
 | row-menu | state-row-menu.json | mac, web | light, dark | context menu on a row |
 | no-recommendation | state-no-recommendation.json | iphone, mac, web | light, dark | a question with no recommended option |
+| tabs-more | state-tabs-more.json | mac, web | light, dark | More menu on a narrowed list pane |
 
 ## Rules
 
@@ -138,6 +139,18 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - OP-5 In light, text.secondary and text.tertiary have the same value; they differ in dark. Decide whether light gets two values; until then native may use either in light.
 - OP-6 The row time is the age since the item was filed, as the prototype shows. An item with replies has a more recent last message (item 106 was filed 14 min ago and last answered 6 min ago); confirm whether the app should show the filing age or the latest-activity age.
 
+### FY-17 Item detail header
+- rule: Keep “#N · Kind” together on one line. The originating chat link ellipsizes first. On iPhone and in narrow desktop panes, collapse the kind word to its icon and keep the number. Use equal padding above and below the header, 6px on iPhone and 14px on desktop.
+- states: detail-question
+- tokens: space.1, space.3, space.6, type.meta
+- measures: yes
+
+### FY-18 Tab overflow
+- rule: Move tabs that do not fit into More. Keep the selected tab visible after a switch, including when selected from More.
+- states: tabs-more
+- tokens: height.list-tab, height.list-tab-phone
+- measures: yes
+
 ## Rev log
 
 | rev | date | change |
@@ -147,3 +160,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 3 | 2026-12-09 | Removed OWNER from the detail panel (our new-look build: origin and sessions identify the context); Chats badge 90 → 7 (updated mock unread count); question rows no longer show recommended-option buttons (FY-10: weighty choices are made in detail), freeing text width; detail CSV table previews restored to match CH-11. Release remains R (mock identity, not a layout requirement); For you arrows remain in the list header at a fixed position. Three design choices of our new-look build, not upstream behaviour, for the repo owner to decide at merge: (1) Attach uses + because a plain plus reads as “add” for files and media, one glyph for all attachment kinds; (2) browser address shows journal.example/u/you/N because numbered item routes make items linkable and match tracker links (matron.app was a placeholder host; the real link form is `<web host>/u/<name>/N` on each journal's own web host, under the web app's mount path if it is not served at the root); (3) the second agent message is labelled “Load test runner” to show which conversation the comment came from. Wider shell rail (our new-look build: 82px rail); phone tab badges include More, title inset and detail typography follow our new-look shell; approval target stays desktop to match its title, origin and chip. |
 | 4 | 2026-12-14 | Image cards keep the format tag and size above the file name, like the CSV card ("PNG 84 KB"). The iPhone count badge is centred on the title (FY-1). Frames re-rendered from the new build. |
 | 5 | 2026-12-20 | FY-11 gives the unchosen answer named by the agent a tint, stronger outline and semibold accent label. With no recommendation, all unchosen answers use the standard outline. Only the chosen answer is solid. Approve and Seen keep their solid style on approval and notice cards. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |
+| 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
