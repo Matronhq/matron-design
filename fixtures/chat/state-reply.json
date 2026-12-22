@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 8,
+ "spec_rev": 9,
  "state": "reply",
  "clock": {
   "now": "2026-12-05T10:42:00Z",
@@ -50,7 +50,7 @@
    "Agent replied",
    "09:24",
    "#109",
-   "Remove the old /status route now the new page is live?",
+   "Remove the old status endpoint now the new page is live?",
    "Needs you",
    "",
    "The new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.",
@@ -131,7 +131,7 @@
    "Agent replied",
    "09:24",
    "#109",
-   "Remove the old /status route now the new page is live?",
+   "Remove the old status endpoint now the new page is live?",
    "Needs you",
    "",
    "The new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.",
@@ -375,7 +375,7 @@
    "Agent replied",
    "09:24",
    "#109",
-   "Remove the old /status route now the new page is live?",
+   "Remove the old status endpoint now the new page is live?",
    "Needs you",
    "",
    "The new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.",
@@ -620,7 +620,7 @@
    "Agent replied",
    "09:24",
    "#109",
-   "Remove the old /status route now the new page is live?",
+   "Remove the old status endpoint now the new page is live?",
    "Needs you",
    "",
    "The new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.",
@@ -866,7 +866,7 @@
    "Agent replied",
    "09:24",
    "#109",
-   "Remove the old /status route now the new page is live?",
+   "Remove the old status endpoint now the new page is live?",
    "Needs you",
    "",
    "The new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.",
@@ -1112,7 +1112,7 @@
    "Agent replied",
    "09:24",
    "#109",
-   "Remove the old /status route now the new page is live?",
+   "Remove the old status endpoint now the new page is live?",
    "Needs you",
    "",
    "The new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.",
@@ -1226,7 +1226,7 @@
     "parts": {}
    },
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
     "answered": false,
@@ -1378,7 +1378,7 @@
     "parts": {}
    },
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
     "answered": false,
@@ -1530,7 +1530,7 @@
     "parts": {}
    },
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
     "answered": false,

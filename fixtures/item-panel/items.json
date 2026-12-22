@@ -8,7 +8,7 @@
  "items": {
   "open": [
    {
-    "text": "Remove the old /status route now the new page is live?",
+    "text": "Remove the old status endpoint now the new page is live?",
     "status": "",
     "label": "",
     "answered": false,

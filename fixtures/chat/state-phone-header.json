@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 8,
+ "spec_rev": 9,
  "state": "phone-header",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -9,9 +9,9 @@
  },
  "visible": {
   "iphone-light": [
-   "Release desk",
+   "Coordinator",
    "build-1",
-   "#293",
+   "#293 Ship 0.14 to the test group",
    "1",
    "SUMMARY",
    "0.14 is archived and with the internal testers: 6 of 6 installed, no crashes in 2 hours.",
@@ -101,9 +101,9 @@
    "benchmark.csv"
   ],
   "iphone-dark": [
-   "Release desk",
+   "Coordinator",
    "build-1",
-   "#293",
+   "#293 Ship 0.14 to the test group",
    "1",
    "SUMMARY",
    "0.14 is archived and with the internal testers: 6 of 6 installed, no crashes in 2 hours.",
@@ -200,7 +200,7 @@
  "elements": {
   "iphone": [
    {
-    "text": "Release desk\nbuild-1\n#293\n1",
+    "text": "Coordinator\nbuild-1\n#293 Ship 0.14 to the test group\n1",
     "status": "",
     "label": "",
     "answered": false,

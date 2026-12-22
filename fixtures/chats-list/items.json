@@ -1,24 +1,24 @@
 {
  "kind": "screen-items",
- "spec_rev": 3,
+ "spec_rev": 4,
  "states": [
   "list"
  ],
  "items": {
   "list": [
    {
-    "text": "B\nParent chat\nbox-a\nClaude\nReview the notes.\n1m\n5\n10",
+    "text": "Parent chat\nbox-a\nReview the notes.\n1m\n3\n10",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
      "helpers": "10",
-     "unread": "5",
-     "helperState": "running"
+     "helperState": "running",
+     "unread": "3"
     }
    },
    {
-    "text": "B\nNext chat\nbox-a\nClaude\nReview the notes.\n2m\n1",
+    "text": "Next chat\nbox-a\nReview the notes.\n2m\n1",
     "status": "",
     "label": "",
     "answered": false,
@@ -27,21 +27,21 @@
     }
    },
    {
-    "text": "B\nThird chat\nbox-a\nClaude\nReview the notes.\n3m",
+    "text": "Third chat\nbox-a\nReview the notes.\n3m",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {}
    },
    {
-    "text": "B\nFourth chat\nbox-a\nClaude\nReview the notes.\n4m",
+    "text": "Fourth chat\nbox-a\nReview the notes.\n4m",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {}
    },
    {
-    "text": "B\nDone helpers\nbox-a\nClaude\nReview the notes.\n5m\n2",
+    "text": "Done helpers\nbox-a\nReview the notes.\n5m\n2",
     "status": "",
     "label": "",
     "answered": false,
@@ -51,7 +51,7 @@
     }
    },
    {
-    "text": "B\nLong metadata\nbox-a-extraordinarily-long-build-and-review-workspace-with-a-very-long-name\nClaude\nReview the notes and check the build results before preparing a detailed release checklist.\n6m\n1",
+    "text": "Long metadata\nbox-a-extraordinarily-long-build-and-review-workspace-with-a-very-long-name\nReview the notes and check the build results before preparing a detailed release checklist.\n6m\n1",
     "status": "",
     "label": "",
     "answered": false,
@@ -60,14 +60,14 @@
     }
    },
    {
-    "text": "B\nLong metadata helpers\nbox-a-extraordinarily-long-build-and-review-workspace-with-a-very-long-name\nClaude\nReview the notes and check the build results before preparing a detailed release checklist.\n7m\n1\n1",
+    "text": "Long metadata helpers\nbox-a-extraordinarily-long-build-and-review-workspace-with-a-very-long-name\nReview the notes and check the build results before preparing a detailed release checklist.\n7m\n1\n1",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
      "helpers": "1",
-     "unread": "1",
-     "helperState": "idle"
+     "helperState": "idle",
+     "unread": "1"
     }
    }
   ]

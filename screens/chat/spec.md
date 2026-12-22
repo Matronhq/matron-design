@@ -1,7 +1,7 @@
 ---
 screen: chat
-rev: 8
-prototype_build: 0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86
+rev: 9
+prototype_build: 00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control
 ---
@@ -99,7 +99,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-8 Header fold
-- rule: Phone regular chats show Find and ⋯. The title can take two lines. Box and mission share the next line with a 6px gap and ellipsize. Coordinator keeps Find, Your requests and ⋯. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
+- rule: Use the title of the selected chat row, including its pin label when opened from a pin. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission name share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Coordinator keeps Find, Your requests and ⋯. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
 - states: phone-header, coordinator-header, header-fold
 - tokens: height.control, space.3, text.primary
 - measures: yes
@@ -157,13 +157,13 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | That conversation can no longer be found or resumed | Conversation unavailable · start a new session |
 | Could not carry on | Could not continue |
 | Session ended (exit 1) | Session ended unexpectedly |
-| Mission #12 renamed · Release review | Renamed mission #12 · Release review |
-| Mission #12 started · Release review | Started mission #12 · Release review |
-| Joined mission #12 | Joined mission #12 |
-| Left mission #12 | Left mission #12 |
-| Mission #12 closed | Closed mission #12 |
-| Mission #12 closed over #14, #15 | Closed mission #12 with items #14, #15 still open |
-| Mission #12 handed to Sam · Release review | Transferred mission #12 to Sam |
+| Mission renamed · Release review | Renamed mission · Release review |
+| Mission started · Release review | Started mission · Release review |
+| Joined mission | Joined mission |
+| Left mission | Left mission |
+| Mission closed | Closed mission |
+| Mission closed with two items open | Closed mission with two items still open |
+| Mission handed to Reviewer · Release review | Transferred mission to Reviewer |
 | Agent saved a memory · Release checklist | Saved a memory · Release checklist |
 | Agent updated a memory · Release checklist | Updated a memory · Release checklist |
 | You deleted a memory · Release checklist | You deleted a memory · Release checklist |
@@ -289,3 +289,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 6 | 2026-12-10 | Captioned extreme media shapes and final reference refresh. |
 | 7 | 2026-12-20 | CH-5 uses the shared recommendation style. CH-9 keeps Expand on narrow tiles. CH-13 gives width to the bubble and caption while preserving the image's intrinsic size and cap. |
 | 8 | 2026-12-22 | Phone headers, grouped menus, bubble actions, jump confirmation and tighter expanded event rows. |
+| 9 | 2026-12-22 | Match the chat row title and show the mission name beside the box on phones. |

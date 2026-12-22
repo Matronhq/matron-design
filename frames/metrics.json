@@ -2,8 +2,8 @@
  "format": 1,
  "spec_rev": {
   "for-you": 6,
-  "chat": 8,
-  "chats-list": 3,
+  "chat": 9,
+  "chats-list": 4,
   "item-panel": 3,
   "usage": 2,
   "projects-all": 2,
@@ -2745,16 +2745,16 @@
     },
     "running-row.height": {
      "iphone": {
-      "light": 76.89,
-      "dark": 76.89
+      "light": 74.69,
+      "dark": 74.69
      },
      "mac": {
-      "light": 74.28,
-      "dark": 74.28
+      "light": 72.08,
+      "dark": 72.08
      },
      "web": {
-      "light": 74.28,
-      "dark": 74.28
+      "light": 72.08,
+      "dark": 72.08
      }
     },
     "running-row.font-size": {
@@ -2843,16 +2843,16 @@
     },
     "idle-row.height": {
      "iphone": {
-      "light": 76.89,
-      "dark": 76.89
+      "light": 74.69,
+      "dark": 74.69
      },
      "mac": {
-      "light": 74.28,
-      "dark": 74.28
+      "light": 72.08,
+      "dark": 72.08
      },
      "web": {
-      "light": 74.28,
-      "dark": 74.28
+      "light": 72.08,
+      "dark": 72.08
      }
     },
     "idle-row.font-size": {
@@ -2941,16 +2941,16 @@
     },
     "plain-row.height": {
      "iphone": {
-      "light": 76.89,
-      "dark": 76.89
+      "light": 74.69,
+      "dark": 74.69
      },
      "mac": {
-      "light": 74.28,
-      "dark": 74.28
+      "light": 72.08,
+      "dark": 72.08
      },
      "web": {
-      "light": 74.28,
-      "dark": 74.28
+      "light": 72.08,
+      "dark": 72.08
      }
     },
     "plain-row.font-size": {
@@ -3325,6 +3325,62 @@
      "web": {
       "light": "surface.card|surface.raised|accent.on|text.media-on",
       "dark": "surface.card"
+     }
+    },
+    "row-title.height": {
+     "iphone": {
+      "light": 19.5,
+      "dark": 19.5
+     },
+     "mac": {
+      "light": 16.89,
+      "dark": 16.89
+     },
+     "web": {
+      "light": 16.89,
+      "dark": 16.89
+     }
+    },
+    "row-title.font-size": {
+     "iphone": {
+      "light": 15,
+      "dark": 15
+     },
+     "mac": {
+      "light": 13,
+      "dark": 13
+     },
+     "web": {
+      "light": 13,
+      "dark": 13
+     }
+    },
+    "row-title.overflow": {
+     "iphone": {
+      "light": "ellipsis",
+      "dark": "ellipsis"
+     },
+     "mac": {
+      "light": "ellipsis",
+      "dark": "ellipsis"
+     },
+     "web": {
+      "light": "ellipsis",
+      "dark": "ellipsis"
+     }
+    },
+    "row-title.wrap": {
+     "iphone": {
+      "light": "nowrap",
+      "dark": "nowrap"
+     },
+     "mac": {
+      "light": "nowrap",
+      "dark": "nowrap"
+     },
+     "web": {
+      "light": "nowrap",
+      "dark": "nowrap"
      }
     }
    }
@@ -6621,8 +6677,8 @@
  },
  "screen_builds": {
   "for-you": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
-  "chat": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
-  "chats-list": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
+  "chat": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
+  "chats-list": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
   "item-panel": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "projects-all": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",

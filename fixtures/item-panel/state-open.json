@@ -1220,7 +1220,7 @@
  "elements": {
   "iphone": [
    {
-    "text": "Remove the old /status route now the new page is live?",
+    "text": "Remove the old status endpoint now the new page is live?",
     "status": "",
     "label": "",
     "answered": false,
@@ -1246,7 +1246,7 @@
   ],
   "mac": [
    {
-    "text": "Remove the old /status route now the new page is live?\nOpen in For you ↗",
+    "text": "Remove the old status endpoint now the new page is live?\nOpen in For you ↗",
     "status": "",
     "label": "",
     "answered": false,
@@ -1272,7 +1272,7 @@
   ],
   "web": [
    {
-    "text": "Remove the old /status route now the new page is live?\nOpen in For you ↗",
+    "text": "Remove the old status endpoint now the new page is live?\nOpen in For you ↗",
     "status": "",
     "label": "",
     "answered": false,
