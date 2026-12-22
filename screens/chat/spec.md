@@ -1,9 +1,9 @@
 ---
 screen: chat
-rev: 7
-prototype_build: 5cc3ca18479e8c7835bce5e036f9d84303ea4126fa8ce572342d36160913dbde
+rev: 8
+prototype_build: 0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86
 platforms: iphone, mac, web
-uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card
+uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control
 ---
 
 # Chat
@@ -42,6 +42,13 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | media-tall | state-media-tall.json | iphone, mac, web | light, dark | Caption width under tall single image |
 | media-wide | state-media-wide.json | iphone, mac, web | light, dark | Caption width under wide single image |
 | media-tiny | state-media-tiny.json | iphone, mac, web | light, dark | Caption width under tiny single image |
+| phone-header | state-phone-header.json | iphone | light, dark | Phone chat header with a count on More |
+| coordinator-header | state-coordinator-header.json | iphone | light, dark | Coordinator header with Your requests |
+| coordinator-menu | state-coordinator-menu.json | iphone, mac, web | light, dark | Coordinator menu with Routines and display choices |
+| helpers-menu | state-helpers-menu.json | iphone, mac, web | light, dark | Rooms and one Helper sessions entry |
+| message-actions | state-message-actions.json | iphone, mac, web | light, dark | Hover controls and touch Copy |
+| jump-sent | state-jump-sent.json | iphone, mac, web | light, dark | Send confirmation while reading above the latest message |
+| quiet-expanded | state-quiet-expanded.json | iphone, mac, web | light, dark | Expanded Quiet event group |
 
 ## Rules
 
@@ -92,9 +99,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-8 Header fold
-- rule: At insufficient header width, fold Rooms, Compact context and Media into the ellipsis menu in the shared fit order; never show the same action twice. Phone also offers Usage in the menu.
-- states: header-fold
-- tokens: height.control, text.primary
+- rule: Phone regular chats show Find and ⋯. The title can take two lines. Box and mission share the next line with a 6px gap and ellipsize. Coordinator keeps Find, Your requests and ⋯. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
+- states: phone-header, coordinator-header, header-fold
+- tokens: height.control, space.3, text.primary
 - measures: yes
 
 ### CH-9 Media actions
@@ -117,9 +124,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: no
 
 ### CH-14 Event rows
-- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Every other consecutive system event folds into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently.
-- states: events-collapsed, events-expanded, events-running, events-failed
-- tokens: type.meta, type.label, space.2, space.3, space.4, space.5, border.hair, text.secondary, text.tertiary, status.failed, status.working, line.default
+- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Consecutive background events fold into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently.
+- states: events-collapsed, events-expanded, events-running, events-failed, quiet-expanded
+- tokens: type.meta, type.label, space.1, space.2, space.3, space.4, space.5, border.hair, text.secondary, text.tertiary, status.failed, status.working, line.default
 - measures: yes
 
 **New-look wording table**
@@ -235,7 +242,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 
 
 ### CH-12 Provider subagent chips
-- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. The pane remains read-only.
+- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon carries the total helper count and running or idle state. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. The strip uses a hairline and scrolls horizontally when helpers are present. The compact nudge follows Summary. The pane remains read-only.
 - states: subagents, subagent-open
 - tokens: text.secondary, text.tertiary, status.working, status.done, status.failed, surface.sunken, surface.raised, border.hair, height.glass, type.meta, type.label
 - measures: yes
@@ -244,6 +251,30 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - rule: For a captioned single image, use the available width for the bubble and wrap the caption across the bubble's inner width. Draw the image at its intrinsic size, scaling down as needed to fit the available width and height cap while preserving aspect ratio. Align the image and caption at the leading edge and keep the caption outside the image hit target. An uncaptioned image bubble may shrink to the intrinsic or capped image width. Keep a minimum 44px image target on touch screens without drawing a placeholder behind small images.
 - states: media-tall, media-wide, media-tiny
 - tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone, height.glass
+- measures: yes
+
+### CH-15 Chat menu
+- rule: Separate available actions into groups in this order. In this chat has Media, Usage and Tasks. Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. Coordinator starts with Routines and includes Quiet and Everything in Session. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
+- states: header-fold, coordinator-menu, helpers-menu
+- tokens: size.glyph, line.default, text.primary
+- measures: no
+
+### CH-16 Message actions
+- rule: Hover reveals a round Reply button at the bubble’s top corner, trailing on agent messages and leading on user messages. Agent messages show Copy beside Reply. Touch keeps Copy visible at the trailing corner on the latest agent reply. Reply opens the quote composer and Copy confirms with “Copied”.
+- states: message-actions
+- tokens: radius.full, text.primary
+- measures: no
+
+### CH-17 Jump to latest
+- rule: While reading above the latest message, the round down arrow expands in place after a send to “Sent ✓ · Jump to latest ↓”, then collapses to the arrow. Phones omit the check. Preserve the reading position on send and scroll to the end on tap. Jump, Send, Stop and the working pill are 36px high. Use the activity label type for the confirmation and leave room for descenders inside the working label’s ellipsis clip.
+- states: jump-sent
+- tokens: height.send, type.meta, line.meta, space.1
+- measures: yes
+
+### CH-18 Expanded Quiet rows
+- rule: Use a 2px gap between expanded background rows. Align the time, glyph and single-line preview in columns.
+- states: quiet-expanded
+- tokens: space.1, type.meta
 - measures: yes
 
 ## Rev log
@@ -257,3 +288,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 5 | 2026-12-09 | Provider marks, corner status badges and phone targets. |
 | 6 | 2026-12-10 | Captioned extreme media shapes and final reference refresh. |
 | 7 | 2026-12-20 | CH-5 uses the shared recommendation style. CH-9 keeps Expand on narrow tiles. CH-13 gives width to the bubble and caption while preserving the image's intrinsic size and cap. |
+| 8 | 2026-12-22 | Phone headers, grouped menus, bubble actions, jump confirmation and tighter expanded event rows. |

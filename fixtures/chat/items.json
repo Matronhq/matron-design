@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 7,
+ "spec_rev": 8,
  "states": [
   "conversation",
   "reply",
@@ -29,7 +29,14 @@
   "subagent-open",
   "media-tall",
   "media-wide",
-  "media-tiny"
+  "media-tiny",
+  "coordinator-header",
+  "coordinator-menu",
+  "helpers-menu",
+  "jump-sent",
+  "message-actions",
+  "phone-header",
+  "quiet-expanded"
  ],
  "items": {
   "conversation": [
@@ -3364,6 +3371,132 @@
     "status": "",
     "label": "",
     "answered": false
+   }
+  ],
+  "coordinator-header": [
+   {
+    "text": "Coordinator\nbuild-1\n2",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "coordinator-menu": [
+   {
+    "text": "Coordinator\nbuild-1\n2",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Routines\nMedia\nUsage\nTasks and decisions 2\nHelper sessions (2)\nQuiet\nEverything\nModel and effort…\nMark as read",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "helpers-menu": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Media\nUsage\nTasks and decisions\nRooms · 2\nHelper sessions (3)\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nPin to Sidebar…\nMark as unread\nArchive",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "jump-sent": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Sent · Jump to latest",
+    "status": "",
+    "label": "Sent. Jump to latest",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "message-actions": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "phone-header": [
+   {
+    "text": "Release desk\nbuild-1\n#293\n1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Agent replied\n10:02\n#266\nLoad test is 31 of 50 restarts in, no lost turns\nClosed\n\nThe latest soak run is complete. No turns were lost during the restarts, and the queue recovered on every reconnect. I filed the detailed results with the release checklist. The next report will include the full timing comparison. I also checked the queued messages against the recorded sequence numbers, and the logs agree with the summary. No additional decisions are needed for this stage of the review.\n\nmore",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Replied\n#274\nNeeds you",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Replied\n#257\nNeeds you",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-expanded": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure\n10:49\n10:49\nMemory saved: Release checklist\n10:50\nClosed item #293 · Confirm the display order\n10:51\nComment on #293: The display order matches the checklist.\n10:51\nPermission request · Approved\n10:52\nRequest to start a helper · Approved\n10:53\nReminder sent: Check the release\n10:54\nCould not deliver the update. The test box was asleep and the update is available on main.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
    }
   ]
  }
