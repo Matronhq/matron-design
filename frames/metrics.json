@@ -2,9 +2,9 @@
  "format": 1,
  "spec_rev": {
   "for-you": 7,
-  "chat": 12,
+  "chat": 13,
   "chats-list": 6,
-  "item-panel": 5,
+  "item-panel": 6,
   "usage": 2,
   "projects-all": 2,
   "boxes": 1,
@@ -3427,12 +3427,12 @@
       "light": 390
      },
      "mac": {
-      "dark": 470,
-      "light": 470
+      "dark": 380,
+      "light": 380
      },
      "web": {
-      "dark": 470,
-      "light": 470
+      "dark": 380,
+      "light": 380
      }
     },
     "panel.height": {
@@ -3539,12 +3539,12 @@
       "light": 390
      },
      "mac": {
-      "dark": 416,
-      "light": 416
+      "dark": 379,
+      "light": 379
      },
      "web": {
-      "dark": 416,
-      "light": 416
+      "dark": 379,
+      "light": 379
      }
     },
     "header.height": {
@@ -3553,12 +3553,12 @@
       "light": 52
      },
      "mac": {
-      "dark": 61,
-      "light": 61
+      "dark": 53.38,
+      "light": 53.38
      },
      "web": {
-      "dark": 61,
-      "light": 61
+      "dark": 53.38,
+      "light": 53.38
      }
     },
     "header.font-size": {
@@ -3581,12 +3581,12 @@
       "light": 16
      },
      "mac": {
-      "dark": 10,
-      "light": 10
+      "dark": 12,
+      "light": 12
      },
      "web": {
-      "dark": 10,
-      "light": 10
+      "dark": 12,
+      "light": 12
      }
     },
     "header.padding-top": {
@@ -3595,12 +3595,12 @@
       "light": 0
      },
      "mac": {
-      "dark": 12,
-      "light": 12
+      "dark": 8,
+      "light": 8
      },
      "web": {
-      "dark": 12,
-      "light": 12
+      "dark": 8,
+      "light": 8
      }
     },
     "header.radius": {
@@ -3684,28 +3684,28 @@
     "open-narrow": {
      "sheet.top": {
       "mac": {
-       "dark": 16,
-       "light": 16
+       "dark": 28,
+       "light": 28
       },
       "web": {
-       "dark": 16,
-       "light": 16
+       "dark": 50,
+       "light": 50
       }
      },
      "sheet.height": {
       "mac": {
-       "dark": 784,
-       "light": 784
+       "dark": 772,
+       "light": 772
       },
       "web": {
-       "dark": 784,
-       "light": 784
+       "dark": 750,
+       "light": 750
       }
      },
      "sheet.safe-area-offset": {
       "mac": {
-       "dark": 16,
-       "light": 16
+       "dark": 28,
+       "light": 28
       },
       "web": {
        "dark": 16,
@@ -3731,6 +3731,26 @@
        "dark": "relative",
        "light": "relative"
       }
+     },
+     "sheet.scrim-top": {
+      "mac": {
+       "light": 0,
+       "dark": 0
+      },
+      "web": {
+       "light": 34,
+       "dark": 34
+      }
+     },
+     "sheet.grabber-visible": {
+      "mac": {
+       "light": false,
+       "dark": false
+      },
+      "web": {
+       "light": true,
+       "dark": true
+      }
      }
     }
    }
@@ -3744,12 +3764,12 @@
       "light": 250
      },
      "mac": {
-      "dark": 265.09,
-      "light": 265.09
+      "dark": 183,
+      "light": 183
      },
      "web": {
-      "dark": 265.09,
-      "light": 265.09
+      "dark": 183,
+      "light": 183
      }
     },
     "title.height": {
@@ -3842,12 +3862,12 @@
       "light": 390
      },
      "mac": {
-      "dark": 469,
-      "light": 469
+      "dark": 379,
+      "light": 379
      },
      "web": {
-      "dark": 469,
-      "light": 469
+      "dark": 379,
+      "light": 379
      }
     },
     "detail.height": {
@@ -3932,6 +3952,154 @@
      "web": {
       "light": "text.primary",
       "dark": "text.primary"
+     }
+    },
+    "open.width": {
+     "iphone": {
+      "light": 44,
+      "dark": 44
+     },
+     "mac": {
+      "light": 122,
+      "dark": 122
+     },
+     "web": {
+      "light": 122,
+      "dark": 122
+     }
+    },
+    "open.height": {
+     "iphone": {
+      "light": 44,
+      "dark": 44
+     },
+     "mac": {
+      "light": 26,
+      "dark": 26
+     },
+     "web": {
+      "light": 26,
+      "dark": 26
+     }
+    },
+    "close.width": {
+     "iphone": {
+      "light": 44,
+      "dark": 44
+     },
+     "mac": {
+      "light": 32,
+      "dark": 32
+     },
+     "web": {
+      "light": 32,
+      "dark": 32
+     }
+    },
+    "close.height": {
+     "iphone": {
+      "light": 44,
+      "dark": 44
+     },
+     "mac": {
+      "light": 32,
+      "dark": 32
+     },
+     "web": {
+      "light": 32,
+      "dark": 32
+     }
+    },
+    "actions.gap": {
+     "iphone": {
+      "light": 10,
+      "dark": 10
+     }
+    },
+    "actions.top-inset": {
+     "iphone": {
+      "light": 21,
+      "dark": 21
+     }
+    },
+    "actions.right-inset": {
+     "iphone": {
+      "light": 16,
+      "dark": 16
+     }
+    }
+   },
+   "additional_states": {
+    "open-narrow": {
+     "open.width": {
+      "mac": {
+       "light": 44,
+       "dark": 44
+      },
+      "web": {
+       "light": 44,
+       "dark": 44
+      }
+     },
+     "open.height": {
+      "mac": {
+       "light": 44,
+       "dark": 44
+      },
+      "web": {
+       "light": 44,
+       "dark": 44
+      }
+     },
+     "close.width": {
+      "mac": {
+       "light": 44,
+       "dark": 44
+      },
+      "web": {
+       "light": 44,
+       "dark": 44
+      }
+     },
+     "close.height": {
+      "mac": {
+       "light": 44,
+       "dark": 44
+      },
+      "web": {
+       "light": 44,
+       "dark": 44
+      }
+     },
+     "actions.gap": {
+      "mac": {
+       "light": 10,
+       "dark": 10
+      },
+      "web": {
+       "light": 10,
+       "dark": 10
+      }
+     },
+     "actions.top-inset": {
+      "mac": {
+       "light": 21,
+       "dark": 21
+      },
+      "web": {
+       "light": 21,
+       "dark": 21
+      }
+     },
+     "actions.right-inset": {
+      "mac": {
+       "light": 16,
+       "dark": 16
+      },
+      "web": {
+       "light": 16,
+       "dark": 16
+      }
      }
     }
    }
@@ -6976,28 +7144,28 @@
     "tasks-sheet": {
      "sheet.top": {
       "mac": {
-       "dark": 16,
-       "light": 16
+       "dark": 28,
+       "light": 28
       },
       "web": {
-       "dark": 16,
-       "light": 16
+       "dark": 50,
+       "light": 50
       }
      },
      "sheet.height": {
       "mac": {
-       "dark": 784,
-       "light": 784
+       "dark": 772,
+       "light": 772
       },
       "web": {
-       "dark": 784,
-       "light": 784
+       "dark": 750,
+       "light": 750
       }
      },
      "sheet.safe-area-offset": {
       "mac": {
-       "dark": 16,
-       "light": 16
+       "dark": 28,
+       "light": 28
       },
       "web": {
        "dark": 16,
@@ -7012,6 +7180,26 @@
       "web": {
        "dark": "auto",
        "light": "auto"
+      }
+     },
+     "sheet.scrim-top": {
+      "mac": {
+       "light": 0,
+       "dark": 0
+      },
+      "web": {
+       "light": 34,
+       "dark": 34
+      }
+     },
+     "sheet.grabber-visible": {
+      "mac": {
+       "light": false,
+       "dark": false
+      },
+      "web": {
+       "light": true,
+       "dark": true
       }
      }
     }
@@ -7049,28 +7237,28 @@
     "subagent-sheet": {
      "sheet.top": {
       "mac": {
-       "dark": 16,
-       "light": 16
+       "dark": 28,
+       "light": 28
       },
       "web": {
-       "dark": 16,
-       "light": 16
+       "dark": 50,
+       "light": 50
       }
      },
      "sheet.height": {
       "mac": {
-       "dark": 784,
-       "light": 784
+       "dark": 772,
+       "light": 772
       },
       "web": {
-       "dark": 784,
-       "light": 784
+       "dark": 750,
+       "light": 750
       }
      },
      "sheet.safe-area-offset": {
       "mac": {
-       "dark": 16,
-       "light": 16
+       "dark": 28,
+       "light": 28
       },
       "web": {
        "dark": 16,
@@ -7085,6 +7273,26 @@
       "web": {
        "dark": "auto",
        "light": "auto"
+      }
+     },
+     "sheet.scrim-top": {
+      "mac": {
+       "light": 0,
+       "dark": 0
+      },
+      "web": {
+       "light": 34,
+       "dark": 34
+      }
+     },
+     "sheet.grabber-visible": {
+      "mac": {
+       "light": false,
+       "dark": false
+      },
+      "web": {
+       "light": true,
+       "dark": true
       }
      }
     }
@@ -7120,6 +7328,34 @@
       "dark": 735,
       "light": 735
      }
+    },
+    "read.width": {
+     "iphone": {
+      "light": 362,
+      "dark": 362
+     },
+     "mac": {
+      "light": 735,
+      "dark": 735
+     },
+     "web": {
+      "light": 735,
+      "dark": 735
+     }
+    },
+    "read.details-height": {
+     "iphone": {
+      "light": 16.8,
+      "dark": 16.8
+     },
+     "mac": {
+      "light": 16.8,
+      "dark": 16.8
+     },
+     "web": {
+      "light": 16.8,
+      "dark": 16.8
+     }
     }
    },
    "additional_states": {
@@ -7136,6 +7372,50 @@
       "web": {
        "dark": 24,
        "light": 24
+      }
+     }
+    },
+    "permission-command": {
+     "command.width": {
+      "iphone": {
+       "light": 362,
+       "dark": 362
+      },
+      "mac": {
+       "light": 735,
+       "dark": 735
+      },
+      "web": {
+       "light": 735,
+       "dark": 735
+      }
+     },
+     "command.text-height": {
+      "iphone": {
+       "light": 151.17,
+       "dark": 151.17
+      },
+      "mac": {
+       "light": 83.98,
+       "dark": 83.98
+      },
+      "web": {
+       "light": 83.98,
+       "dark": 83.98
+      }
+     },
+     "command.text-lines": {
+      "iphone": {
+       "light": 9,
+       "dark": 9
+      },
+      "mac": {
+       "light": 5,
+       "dark": 5
+      },
+      "web": {
+       "light": 5,
+       "dark": 5
       }
      }
     }
@@ -7214,9 +7494,9 @@
  },
  "screen_builds": {
   "for-you": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-  "chat": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+  "chat": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
   "chats-list": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-  "item-panel": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+  "item-panel": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "projects-all": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "boxes": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",

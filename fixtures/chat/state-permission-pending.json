@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 12,
+ "spec_rev": 13,
  "state": "permission-pending",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -70,7 +70,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
-   "{\"file_path\": \"sample-notes.txt\", \"limit\": 20}",
+   "Details",
    "Allow",
    "Deny",
    "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure",
@@ -142,7 +142,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
-   "{\"file_path\": \"sample-notes.txt\", \"limit\": 20}",
+   "Details",
    "Allow",
    "Deny",
    "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure",
@@ -360,7 +360,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
-   "{\"file_path\": \"sample-notes.txt\", \"limit\": 20}",
+   "Details",
    "Allow",
    "Deny",
    "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure",
@@ -579,7 +579,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
-   "{\"file_path\": \"sample-notes.txt\", \"limit\": 20}",
+   "Details",
    "Allow",
    "Deny",
    "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure",
@@ -799,7 +799,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
-   "{\"file_path\": \"sample-notes.txt\", \"limit\": 20}",
+   "Details",
    "Allow",
    "Deny",
    "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure",
@@ -1019,7 +1019,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
-   "{\"file_path\": \"sample-notes.txt\", \"limit\": 20}",
+   "Details",
    "Allow",
    "Deny",
    "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure",
@@ -1074,6 +1074,13 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "Details",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
    }
   ],
   "mac": [
@@ -1118,6 +1125,13 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "Details",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
    }
   ],
   "web": [
@@ -1158,6 +1172,13 @@
    },
    {
     "text": "Allow Read?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Details",
     "status": "",
     "label": "",
     "answered": false,

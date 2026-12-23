@@ -1,7 +1,7 @@
 ---
 screen: chat
-rev: 12
-prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
+rev: 13
+prototype_build: f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control, reading-sheet, permission-card, item-row
 ---
@@ -42,7 +42,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | media-tall | state-media-tall.json | iphone, mac, web | light, dark | Caption width under tall single image |
 | media-wide | state-media-wide.json | iphone, mac, web | light, dark | Caption width under wide single image |
 | media-tiny | state-media-tiny.json | iphone, mac, web | light, dark | Caption width under tiny single image |
-| phone-header | state-phone-header.json | iphone | light, dark | Release desk chat header with a count on More |
+| phone-header | state-phone-header.json | iphone | light, dark | Release desk chat header with a count on ⋯ |
 | coordinator-header | state-coordinator-header.json | iphone, mac, web | light, dark | Coordinator header with Your requests |
 | coordinator-menu | state-coordinator-menu.json | iphone, mac, web | light, dark | Coordinator menu with Routines and display choices |
 | helpers-menu | state-helpers-menu.json | iphone, mac, web | light, dark | Rooms and one Helper sessions entry |
@@ -50,7 +50,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | message-actions-continuation | state-message-actions-continuation.json | mac, web | light, dark | Hover actions on a continuation bubble |
 | jump-sent | state-jump-sent.json | iphone, mac, web | light, dark | Send confirmation while reading above the latest message |
 | quiet-expanded | state-quiet-expanded.json | iphone, mac, web | light, dark | Expanded Quiet event group |
-| permission-pending | state-permission-pending.json | iphone, mac, web | light, dark | Connector Details and a built-in command awaiting permission |
+| permission-pending | state-permission-pending.json | iphone, mac, web | light, dark | Allow Read with collapsed Details |
+| permission-command | state-permission-command.json | iphone, mac, web | light, dark | A long built-in command wraps in full |
 | permission-answered | state-permission-answered.json | iphone, mac, web | light, dark | Allowed and denied permissions in expanded folded activity |
 | tasks-panel | state-tasks-panel.json | iphone, mac, web | light, dark | Tasks and decisions with reorderable rows |
 | tasks-sheet | state-tasks-sheet.json | mac, web | light, dark | Tasks and decisions below the reading-sheet breakpoint |
@@ -105,7 +106,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-8 Header fold
-- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars and show the state dot, box and model in the metadata line. Use the model label once. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
+- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars, show the state dot, box and model in the metadata line, and keep the inline usage meters when they fit. Use the model label once. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
 - states: phone-header, coordinator-header, header-fold
 - tokens: height.control, space.3, text.primary
 - measures: yes
@@ -248,7 +249,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 
 
 ### CH-12 Provider subagent chips
-- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. The pane remains read-only and uses the reading-sheet layout on iPhone and narrow windows.
+- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. See [CH-22](#ch-22-helper-reading-sheet) for the read-only helper pane.
 - states: subagents, subagent-open
 - tokens: text.secondary, text.tertiary, status.working, status.done, status.failed, surface.sunken, surface.raised, border.hair, height.glass, type.meta, type.label
 - measures: yes
@@ -260,7 +261,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-15 Chat menu
-- rule: Separate available actions into groups in this order. In this chat has Media, Usage and Tasks. Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. The Coordinator menu includes Routines and the Quiet and Everything choices when those controls fold out of the header. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
+- rule: Group the available ⋯ actions in this order. In this chat has Media, Usage and Tasks. Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. On Coordinator, show Routines in ⋯ only when it folds out of the header. Show Quiet and Everything together in ⋯ only when the pair folds out of the header. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
 - states: header-fold, coordinator-menu, helpers-menu
 - tokens: size.glyph, line.default, text.primary
 - measures: no
@@ -284,25 +285,25 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-19 Quiet permissions
-- rule: Keep a pending permission request as a standalone card with a plain “Allow …?” title and Allow and Deny actions. Connector requests show the action in the title and put the tool name and input under Details. For a built-in command, show the full command with wrapping. Once answered, fold the outcome into Quiet activity.
-- states: permission-pending, permission-answered
+- rule: Keep a pending permission request as a standalone card with a plain “Allow …?” title and Allow and Deny actions. Connector requests show the action in the title and put the tool name and input under Details. Built-in tools other than commands show the plain title, such as “Allow Read?”, with their raw input folded under Details. Show built-in commands in full with wrapping. Once answered, fold the outcome into Quiet activity.
+- states: permission-pending, permission-command, permission-answered
 - tokens: text.primary, text.secondary, surface.card, space.2, space.3
 - measures: yes
 
 ### CH-20 Tasks and decisions
-- rule: Use the page surface for the Tasks and decisions panel. Open it as a reading sheet on iPhone and at desktop widths below 1000px. Place the sheet 16px below the top safe area and end it at the bottom safe area. Scroll the body and keep any reply footer in flow. Use the For you row with a single-line title and time at right. Drag any non-interactive point of an open row to reorder it. Leave completed rows fixed.
+- rule: Use the page surface and the shared [panel layout](../item-panel/spec.md#ip-1-presentation) for Tasks and decisions, including the sheet surface and safe-area handling. Use the For you row with a single-line title and time at right. On touch, press and hold an open task row before dragging to reorder it. With a pointer, drag from any non-interactive point of an open task row. Leave Needs-you questions and completed rows fixed.
 - states: tasks-panel, tasks-sheet
 - tokens: surface.page, space.7, width.reading-sheet-breakpoint, radius.sheet, surface.reading-scrim
 - measures: yes
 
 ### CH-21 Coordinator header
-- rule: Give Coordinator its avatar, Find, Your requests and More on phones. On desktop omit usage meters and use a Routines icon button. Keep Quiet and Everything in the header when they fit and move both choices into More as a pair when folded.
+- rule: Give Coordinator its avatar, Find, Your requests and ⋯ on phones. On its desktop header omit usage meters, open Usage from ⋯ and show Routines as an icon button when it fits. Regular desktop chats keep their meters (CH-8). Keep Quiet and Everything in the header when they fit and follow [CH-15](#ch-15-chat-menu) when the controls fold.
 - states: coordinator-header, coordinator-menu
 - tokens: height.glass, height.control, space.3, space.4
 - measures: yes
 
 ### CH-22 Helper reading sheet
-- rule: Use the shared [reading-sheet layout](../item-panel/spec.md#ip-1-presentation) on iPhone and at desktop widths below 1000px. Keep the helper transcript read-only and scroll it below the helper header and sibling switcher.
+- rule: Use the shared [panel layout](../item-panel/spec.md#ip-1-presentation) for the helper pane. Keep the helper transcript read-only and scroll it below the helper header and sibling switcher.
 - states: subagent-open, subagent-sheet
 - tokens: space.7, width.reading-sheet-breakpoint, radius.sheet, surface.reading-scrim
 - measures: yes
@@ -322,4 +323,5 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 9 | 2026-12-22 | Match the chat row title and show the mission name beside the box on phones. |
 | 10 | 2026-12-23 | Restore helper-strip rules, align message actions, and identify the phone jump controls. |
 | 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |
-| 12 | 2026-12-23 | Use reading sheets at narrow widths, fold answered permissions, and align the desktop header, Stop control, Coordinator menu and Tasks rows. |
+| 12 | 2026-12-23 | Share panel placement and reading-sheet rules with IP-1. Fold non-command permission inputs into Details and answered permissions into Quiet. Omit usage meters on the desktop Coordinator header only, fold Coordinator controls when needed and use input-specific gestures to reorder open tasks. Align the Stop control and Tasks rows. |
+| 13 | 2026-12-23 | Show Allow Read with Details and reference a long wrapped command. Update the Tasks and helper reading sheet references. |

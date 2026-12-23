@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 12,
+ "spec_rev": 13,
  "states": [
   "conversation",
   "reply",
@@ -40,6 +40,7 @@
   "message-actions-continuation",
   "permission-answered",
   "permission-pending",
+  "permission-command",
   "subagent-sheet",
   "tasks-panel",
   "tasks-sheet"
@@ -3639,6 +3640,13 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "Details",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
    }
   ],
   "subagent-sheet": [],
@@ -3658,6 +3666,36 @@
     "parts": {}
    }
   ],
-  "tasks-sheet": []
+  "tasks-sheet": [],
+  "permission-command": [
+   {
+    "text": "Allow a command?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "printf \"%s\\n\" \"Preparing the weekly summary\" \"Checking the sample notes for completed work\" \"Grouping the open tasks by project\" \"Adding the outstanding decisions to the summary\" \"Writing the next steps for review\" \"Listing questions that still need a response\" \"Checking the report headings and links\" \"Adding a short note for each project\" \"Saving the report for the next team check-in\"",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allow",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Deny",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
  }
 }

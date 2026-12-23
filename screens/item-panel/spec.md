@@ -1,7 +1,7 @@
 ---
 screen: item-panel
-rev: 5
-prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
+rev: 6
+prototype_build: f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03
 platforms: iphone, mac, web
 uses: item-viewer, reply-card, reading-sheet
 ---
@@ -21,13 +21,13 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 ## Rules
 
 ### IP-1 Presentation
-- rule: Open an item link beside the originating chat on Mac and web. The desktop viewer is 470px wide by default and overlays the chat from 1000px up to 1100px. On iPhone and below 1000px, use a reading sheet that starts 16px below the top safe area and ends at the bottom safe area or keyboard. Keep the body scrollable and the reply footer in flow below it. Close returns to the originating scroll position.
+- rule: Keep the originating chat in place when opening an item, Tasks or a helper. On desktop, place all three panels beside the chat at 1100px and wider, overlay the chat from 1000px to under 1100px, and use reading sheets below 1000px. This replaces the split panes the Mac app keeps below 1000pt today. The desktop item viewer and Tasks share a default width of 380px and resize from 320px to 520px. Use a reading sheet on iPhone, where the native large detent is allowed. On Mac, start the sheet below the window buttons, about 28pt from the window top, or use a native window sheet. Dim the Mac window behind the sheet and keep the window buttons above the scrim. Omit the touch grabber on Mac. On web, start the sheet 16px below the page top. In the browser reference, the scrim starts below the simulated browser bar. Extend the sheet surface to the bottom edge. Keep the body scrollable and the reply footer in flow below it, with content and footer above the bottom safe area or keyboard. Closing an item returns to the originating scroll position.
 - states: open, open-narrow
 - tokens: width.item-panel, width.item-overlay-breakpoint, width.reading-sheet-breakpoint, space.7, radius.sheet, line.default, surface.page, surface.reading-scrim
 - measures: yes
 
 ### IP-2 Detail
-- rule: Show item title, shared detail metadata, thread and reply controls. Open in For you opens the item in For you with the shared [FY-17 detail header](../for-you/spec.md#fy-17-item-detail-header). Close returns to chat. Answering updates the originating reply card.
+- rule: Show item title, shared detail metadata, thread and reply controls. Open in For you opens the item in For you with the shared [FY-17 detail header](../for-you/spec.md#fy-17-item-detail-header). Close returns to chat. In a reading sheet, give Open in For you and Close 44 × 44px targets with a 10px gap and a 16px trailing inset. In the desktop panel, use 122 × 26px for Open in For you and 32 × 32px for Close. Answering updates the originating reply card.
 - states: open, open-narrow
 - tokens: type.body, type.label, text.primary, text.tertiary, accent.fill
 - pairs: text.primary/surface.card, text.tertiary/surface.card, accent.fill/surface.card
@@ -47,4 +47,5 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 2 | 2026-12-09 | Pinned new-look build and its design defaults |
 | 3 | 2026-12-22 | Shared item header gives the chat link the first ellipsis. |
 | 4 | 2026-12-23 | Clarify where Open in For you opens the item. |
-| 5 | 2026-12-23 | Use a safe-area reading sheet on iPhone and narrow windows, with an in-flow reply footer. |
+| 5 | 2026-12-23 | Share desktop panel placement across item links, Tasks and helpers. Match the item viewer and Tasks widths. Use platform-specific sheet tops, extend the surface to the bottom edge and keep the reply footer in flow above the safe area or keyboard. |
+| 6 | 2026-12-23 | Match the 380px desktop viewer and update the scrim, controls and insets for narrow reading sheets. |
