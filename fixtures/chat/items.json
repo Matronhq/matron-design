@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 10,
+ "spec_rev": 11,
  "states": [
   "conversation",
   "reply",
@@ -1571,6 +1571,15 @@
     "parts": {
      "author": "AAlex · 10:21"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "file-badges": [
@@ -2264,6 +2273,15 @@
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "events-expanded": [
@@ -2354,6 +2372,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "events-running": [
@@ -2410,6 +2437,15 @@
     "parts": {
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -2513,6 +2549,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "subagents": [
@@ -3381,6 +3426,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "coordinator-menu": [
@@ -3397,6 +3451,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "helpers-menu": [
@@ -3451,7 +3514,7 @@
   ],
   "phone-header": [
    {
-    "text": "Coordinator\nbuild-1\n#293 Ship 0.14 to the test group\n1",
+    "text": "Release desk\nbuild-1\n#293 Ship 0.14 to the test group\n1",
     "status": "",
     "label": "",
     "answered": false,

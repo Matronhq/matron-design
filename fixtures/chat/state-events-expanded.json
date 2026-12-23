@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 10,
+ "spec_rev": 11,
  "state": "events-expanded",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -9,18 +9,13 @@
  },
  "visible": {
   "iphone-light": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "Can you check build-2 as well?",
    "C",
    "Agent B · 11:01",
-   "",
    "I’m checking the release there now.",
-   "",
    "4 updates · Reading index.js · 6 min",
    "11:07",
    "Checked session health ×2",
@@ -31,34 +26,25 @@
    "11:07",
    "Ran 4 steps · 2 min",
    "11:07",
-   "",
    "The laptop is ready for the next check.",
-   "",
    "Updated a memory · Release checklist",
    "11:09",
-   "",
    "I’ll keep the checklist handy.",
-   "",
    "Review the release?",
    "Approve Decline",
    "Message not sent · try again",
    "11:12",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "iphone-dark": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "Can you check build-2 as well?",
    "C",
    "Agent B · 11:01",
-   "",
    "I’m checking the release there now.",
-   "",
    "4 updates · Reading index.js · 6 min",
    "11:07",
    "Checked session health ×2",
@@ -69,20 +55,16 @@
    "11:07",
    "Ran 4 steps · 2 min",
    "11:07",
-   "",
    "The laptop is ready for the next check.",
-   "",
    "Updated a memory · Release checklist",
    "11:09",
-   "",
    "I’ll keep the checklist handy.",
-   "",
    "Review the release?",
    "Approve Decline",
    "Message not sent · try again",
    "11:12",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "mac-light": [
    "2",
@@ -976,6 +958,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [

@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 10,
+ "spec_rev": 11,
  "state": "header-fold",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -9,7 +9,7 @@
  },
  "visible": {
   "iphone-light": [
-   "Coordinator",
+   "Release desk",
    "build-1",
    "#293 Ship 0.14 to the test group",
    "1",
@@ -116,7 +116,7 @@
    "Archive"
   ],
   "iphone-dark": [
-   "Coordinator",
+   "Release desk",
    "build-1",
    "#293 Ship 0.14 to the test group",
    "1",

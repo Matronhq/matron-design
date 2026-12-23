@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 10,
+ "spec_rev": 11,
  "state": "events-collapsed",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -9,44 +9,30 @@
  },
  "visible": {
   "iphone-light": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "C",
    "Agent B · 10:30",
-   "",
    "I’ll run the release checks on gpu-a.",
-   "",
    "3 updates",
    "10:43",
-   "",
    "The checks are back. I’ll review the results next.",
-   "",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "iphone-dark": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "C",
    "Agent B · 10:30",
-   "",
    "I’ll run the release checks on gpu-a.",
-   "",
    "3 updates",
    "10:43",
-   "",
    "The checks are back. I’ll review the results next.",
-   "",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "mac-light": [
    "2",
@@ -827,6 +813,15 @@
     "parts": {
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],

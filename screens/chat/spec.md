@@ -1,6 +1,6 @@
 ---
 screen: chat
-rev: 10
+rev: 11
 prototype_build: efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control
@@ -42,7 +42,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | media-tall | state-media-tall.json | iphone, mac, web | light, dark | Caption width under tall single image |
 | media-wide | state-media-wide.json | iphone, mac, web | light, dark | Caption width under wide single image |
 | media-tiny | state-media-tiny.json | iphone, mac, web | light, dark | Caption width under tiny single image |
-| phone-header | state-phone-header.json | iphone | light, dark | Phone chat header with a count on More |
+| phone-header | state-phone-header.json | iphone | light, dark | Release desk chat header with a count on More |
 | coordinator-header | state-coordinator-header.json | iphone | light, dark | Coordinator header with Your requests |
 | coordinator-menu | state-coordinator-menu.json | iphone, mac, web | light, dark | Coordinator menu with Routines and display choices |
 | helpers-menu | state-helpers-menu.json | iphone, mac, web | light, dark | Rooms and one Helper sessions entry |
@@ -261,8 +261,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: no
 
 ### CH-16 Message actions
-- rule: On hover or keyboard focus, show Reply and Copy side by side at the trailing end of the agent sender row. On continuation bubbles, float the pair in the bubble’s top-right corner without changing its height. User messages show Reply at the leading corner. On touch, keep Copy visible for the latest agent reply in the same trailing sender-row slot, with a minimum 44 × 44 target. Keep Reply in the long-press message menu and retain the iPhone right swipe to reply. Reply opens the quote composer and Copy confirms with “Copied”.
-- states: message-actions, message-actions-continuation
+- rule: On hover or keyboard focus, show Reply and Copy side by side at the trailing end of the agent sender row. On continuation bubbles, float the pair in the bubble’s top-right corner without changing its height. User messages show Reply at the leading corner. On touch, keep Copy visible for the latest agent reply in the same trailing sender-row slot, with a minimum 44 × 44 target. For a continuation, place touch Copy in the sender row for its run. Keep Reply in the long-press message menu and retain the iPhone right swipe to reply. Reply opens the quote composer and Copy confirms with “Copied”.
+- states: message-actions, message-actions-continuation, coordinator-header, coordinator-menu
 - tokens: radius.full, text.primary, height.glass
 - measures: yes
 
@@ -292,3 +292,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 8 | 2026-12-22 | Phone headers, grouped menus, bubble actions, jump confirmation and tighter expanded event rows. |
 | 9 | 2026-12-22 | Match the chat row title and show the mission name beside the box on phones. |
 | 10 | 2026-12-23 | Restore helper-strip rules, align message actions, and identify the phone jump controls. |
+| 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |

@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 10,
+ "spec_rev": 11,
  "state": "coordinator-header",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -71,6 +71,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [],

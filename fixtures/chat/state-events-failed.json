@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 10,
+ "spec_rev": 11,
  "state": "events-failed",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -9,27 +9,18 @@
  },
  "visible": {
   "iphone-light": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "C",
    "Agent B · 12:00",
-   "",
    "I’ll retry the release check.",
-   "",
    "3 updates · Editing release.md · 2 min",
    "12:03",
-   "",
    "The retry is in progress.",
-   "",
    "2 updates · 1 failed",
    "12:06",
-   "",
    "I’ll keep going.",
-   "",
    "2 updates · 1 failed",
    "12:09",
    "!",
@@ -37,31 +28,22 @@
    "12:08",
    "Sent 1 queued message",
    "12:09",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "iphone-dark": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "C",
    "Agent B · 12:00",
-   "",
    "I’ll retry the release check.",
-   "",
    "3 updates · Editing release.md · 2 min",
    "12:03",
-   "",
    "The retry is in progress.",
-   "",
    "2 updates · 1 failed",
    "12:06",
-   "",
    "I’ll keep going.",
-   "",
    "2 updates · 1 failed",
    "12:09",
    "!",
@@ -69,8 +51,8 @@
    "12:08",
    "Sent 1 queued message",
    "12:09",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "mac-light": [
    "2",
@@ -952,6 +934,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [
