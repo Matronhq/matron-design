@@ -1,0 +1,75 @@
+{
+ "kind": "screen-items",
+ "spec_rev": 5,
+ "states": [
+  "list"
+ ],
+ "items": {
+  "list": [
+   {
+    "text": "Parent chat\nbox-a\nReview the notes.\n1m\n3\n10",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "helpers": "10",
+     "helperState": "running",
+     "unread": "3"
+    }
+   },
+   {
+    "text": "Next chat\nbox-a\nReview the notes.\n2m\n1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "unread": "1"
+    }
+   },
+   {
+    "text": "Third chat\nbox-a\nReview the notes.\n3m",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Fourth chat\nbox-a\nReview the notes.\n4m",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Done helpers\nbox-a\nReview the notes.\n5m\n2",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "helpers": "2",
+     "helperState": "idle"
+    }
+   },
+   {
+    "text": "Long metadata\nbox-a-extraordinarily-long-build-and-review-workspace-with-a-very-long-name\nReview the notes and check the build results before preparing a detailed release checklist.\n6m\n1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "unread": "1"
+    }
+   },
+   {
+    "text": "Long metadata helpers\nbox-a-extraordinarily-long-build-and-review-workspace-with-a-very-long-name\nReview the notes and check the build results before preparing a detailed release checklist.\n7m\n1\n1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "helpers": "1",
+     "helperState": "idle",
+     "unread": "1"
+    }
+   }
+  ]
+ }
+}
