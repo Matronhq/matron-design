@@ -1,7 +1,7 @@
 ---
 screen: chats-list
-rev: 4
-prototype_build: 00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106
+rev: 5
+prototype_build: efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c
 platforms: iphone, mac, web
 uses: chat-list-row, count-badge
 ---
@@ -26,6 +26,12 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - pairs: status.working/surface.page, text.tertiary/surface.page, surface.page/badge.needs-you
 - measures: yes
 
+### CL-2 Box filters
+- rule: Show All followed by one entry per box. Use distinct box names in the sample filter row.
+- states: list
+- tokens: type.label
+- measures: no
+
 ## Rev log
 
 | rev | date | change |
@@ -34,3 +40,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 2 | 2026-12-09 | Pinned new-look build and its design defaults |
 | 3 | 2026-12-22 | Use the shared branch glyph for helper sessions. |
 | 4 | 2026-12-22 | Use avatar-free rows with one-line titles and inline status metadata. |
+| 5 | 2026-12-23 | Use unique sample labels in the Box filter. |

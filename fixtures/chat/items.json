@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 9,
+ "spec_rev": 10,
  "states": [
   "conversation",
   "reply",
@@ -36,7 +36,8 @@
   "jump-sent",
   "message-actions",
   "phone-header",
-  "quiet-expanded"
+  "quiet-expanded",
+  "message-actions-continuation"
  ],
  "items": {
   "conversation": [
@@ -3437,6 +3438,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "phone-header": [
@@ -3481,6 +3491,20 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Jump to my last message",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Send",
+    "answered": false,
+    "parts": {}
    }
   ],
   "quiet-expanded": [
@@ -3498,6 +3522,7 @@
     "answered": false,
     "parts": {}
    }
-  ]
+  ],
+  "message-actions-continuation": []
  }
 }

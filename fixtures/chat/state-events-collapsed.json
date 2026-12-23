@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 9,
+ "spec_rev": 10,
  "state": "events-collapsed",
  "clock": {
   "now": "2026-12-06T10:42:00Z",

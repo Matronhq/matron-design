@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 9,
+ "spec_rev": 10,
  "state": "phone-header",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -238,6 +238,20 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Jump to my last message",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Send",
     "answered": false,
     "parts": {}
    }

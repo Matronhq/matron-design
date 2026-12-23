@@ -2,9 +2,9 @@
  "format": 1,
  "spec_rev": {
   "for-you": 6,
-  "chat": 9,
-  "chats-list": 4,
-  "item-panel": 3,
+  "chat": 10,
+  "chats-list": 5,
+  "item-panel": 4,
   "usage": 2,
   "projects-all": 2,
   "boxes": 1,
@@ -6673,12 +6673,45 @@
      }
     }
    }
+  },
+  "CH-16": {
+   "state": "message-actions",
+   "measures": {
+    "copy.width": {
+     "iphone": {
+      "dark": 44,
+      "light": 44
+     },
+     "mac": {
+      "dark": 24,
+      "light": 24
+     },
+     "web": {
+      "dark": 24,
+      "light": 24
+     }
+    },
+    "copy.height": {
+     "iphone": {
+      "dark": 44,
+      "light": 44
+     },
+     "mac": {
+      "dark": 24,
+      "light": 24
+     },
+     "web": {
+      "dark": 24,
+      "light": 24
+     }
+    }
+   }
   }
  },
  "screen_builds": {
   "for-you": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
-  "chat": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
-  "chats-list": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
+  "chat": "efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c",
+  "chats-list": "efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c",
   "item-panel": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "projects-all": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",

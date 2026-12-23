@@ -1,6 +1,6 @@
 ---
 screen: item-panel
-rev: 3
+rev: 4
 prototype_build: 0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86
 platforms: iphone, mac, web
 uses: item-viewer, reply-card
@@ -26,7 +26,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### IP-2 Detail
-- rule: Show item title, shared detail metadata, thread and reply controls. Open in For you takes the item to the header in FY-17. Close returns to chat. Answering updates the originating reply card.
+- rule: Show item title, shared detail metadata, thread and reply controls. Open in For you opens the item in For you with the shared [FY-17 detail header](../for-you/spec.md#fy-17-item-detail-header). Close returns to chat. Answering updates the originating reply card.
 - states: open
 - tokens: type.body, type.label, text.primary, text.tertiary, accent.fill
 - pairs: text.primary/surface.card, text.tertiary/surface.card, accent.fill/surface.card
@@ -45,3 +45,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 1 | 2026-12-08 | Initial new-look reference |
 | 2 | 2026-12-09 | Pinned new-look build and its design defaults |
 | 3 | 2026-12-22 | Shared item header gives the chat link the first ellipsis. |
+| 4 | 2026-12-23 | Clarify where Open in For you opens the item. |

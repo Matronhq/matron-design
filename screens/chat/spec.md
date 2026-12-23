@@ -1,7 +1,7 @@
 ---
 screen: chat
-rev: 9
-prototype_build: 00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106
+rev: 10
+prototype_build: efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control
 ---
@@ -46,7 +46,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | coordinator-header | state-coordinator-header.json | iphone | light, dark | Coordinator header with Your requests |
 | coordinator-menu | state-coordinator-menu.json | iphone, mac, web | light, dark | Coordinator menu with Routines and display choices |
 | helpers-menu | state-helpers-menu.json | iphone, mac, web | light, dark | Rooms and one Helper sessions entry |
-| message-actions | state-message-actions.json | iphone, mac, web | light, dark | Hover controls and touch Copy |
+| message-actions | state-message-actions.json | iphone, mac, web | light, dark | Sender-row actions and touch Copy |
+| message-actions-continuation | state-message-actions-continuation.json | mac, web | light, dark | Hover actions on a continuation bubble |
 | jump-sent | state-jump-sent.json | iphone, mac, web | light, dark | Send confirmation while reading above the latest message |
 | quiet-expanded | state-quiet-expanded.json | iphone, mac, web | light, dark | Expanded Quiet event group |
 
@@ -242,7 +243,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 
 
 ### CH-12 Provider subagent chips
-- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon carries the total helper count and running or idle state. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. The strip uses a hairline and scrolls horizontally when helpers are present. The compact nudge follows Summary. The pane remains read-only.
+- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. The pane remains read-only.
 - states: subagents, subagent-open
 - tokens: text.secondary, text.tertiary, status.working, status.done, status.failed, surface.sunken, surface.raised, border.hair, height.glass, type.meta, type.label
 - measures: yes
@@ -260,14 +261,14 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: no
 
 ### CH-16 Message actions
-- rule: Hover reveals a round Reply button at the bubble’s top corner, trailing on agent messages and leading on user messages. Agent messages show Copy beside Reply. Touch keeps Copy visible at the trailing corner on the latest agent reply. Reply opens the quote composer and Copy confirms with “Copied”.
-- states: message-actions
-- tokens: radius.full, text.primary
-- measures: no
+- rule: On hover or keyboard focus, show Reply and Copy side by side at the trailing end of the agent sender row. On continuation bubbles, float the pair in the bubble’s top-right corner without changing its height. User messages show Reply at the leading corner. On touch, keep Copy visible for the latest agent reply in the same trailing sender-row slot, with a minimum 44 × 44 target. Keep Reply in the long-press message menu and retain the iPhone right swipe to reply. Reply opens the quote composer and Copy confirms with “Copied”.
+- states: message-actions, message-actions-continuation
+- tokens: radius.full, text.primary, height.glass
+- measures: yes
 
 ### CH-17 Jump to latest
-- rule: While reading above the latest message, the round down arrow expands in place after a send to “Sent ✓ · Jump to latest ↓”, then collapses to the arrow. Phones omit the check. Preserve the reading position on send and scroll to the end on tap. Jump, Send, Stop and the working pill are 36px high. Use the activity label type for the confirmation and leave room for descenders inside the working label’s ellipsis clip.
-- states: jump-sent
+- rule: While reading above the latest message, the round down arrow expands in place after a send to “Sent ✓ · Jump to latest ↓”, then collapses to the arrow. Phones omit the check. Preserve the reading position on send and scroll to the end on tap. Jump, Send, Stop and the working pill are 36px high. The floating up arrow shown in phone-header is “Jump to my last message”. It appears when your last message is more than a screen above the iPhone viewport. The filled up arrow inside the composer is Send. Use the activity label type for the confirmation and leave room for descenders inside the working label’s ellipsis clip.
+- states: jump-sent, phone-header
 - tokens: height.send, type.meta, line.meta, space.1
 - measures: yes
 
@@ -290,3 +291,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 7 | 2026-12-20 | CH-5 uses the shared recommendation style. CH-9 keeps Expand on narrow tiles. CH-13 gives width to the bubble and caption while preserving the image's intrinsic size and cap. |
 | 8 | 2026-12-22 | Phone headers, grouped menus, bubble actions, jump confirmation and tighter expanded event rows. |
 | 9 | 2026-12-22 | Match the chat row title and show the mission name beside the box on phones. |
+| 10 | 2026-12-23 | Restore helper-strip rules, align message actions, and identify the phone jump controls. |
