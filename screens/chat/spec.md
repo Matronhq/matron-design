@@ -1,9 +1,9 @@
 ---
 screen: chat
-rev: 11
-prototype_build: efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c
+rev: 12
+prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
 platforms: iphone, mac, web
-uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control
+uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control, reading-sheet, permission-card, item-row
 ---
 
 # Chat
@@ -43,13 +43,18 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | media-wide | state-media-wide.json | iphone, mac, web | light, dark | Caption width under wide single image |
 | media-tiny | state-media-tiny.json | iphone, mac, web | light, dark | Caption width under tiny single image |
 | phone-header | state-phone-header.json | iphone | light, dark | Release desk chat header with a count on More |
-| coordinator-header | state-coordinator-header.json | iphone | light, dark | Coordinator header with Your requests |
+| coordinator-header | state-coordinator-header.json | iphone, mac, web | light, dark | Coordinator header with Your requests |
 | coordinator-menu | state-coordinator-menu.json | iphone, mac, web | light, dark | Coordinator menu with Routines and display choices |
 | helpers-menu | state-helpers-menu.json | iphone, mac, web | light, dark | Rooms and one Helper sessions entry |
 | message-actions | state-message-actions.json | iphone, mac, web | light, dark | Sender-row actions and touch Copy |
 | message-actions-continuation | state-message-actions-continuation.json | mac, web | light, dark | Hover actions on a continuation bubble |
 | jump-sent | state-jump-sent.json | iphone, mac, web | light, dark | Send confirmation while reading above the latest message |
 | quiet-expanded | state-quiet-expanded.json | iphone, mac, web | light, dark | Expanded Quiet event group |
+| permission-pending | state-permission-pending.json | iphone, mac, web | light, dark | Connector Details and a built-in command awaiting permission |
+| permission-answered | state-permission-answered.json | iphone, mac, web | light, dark | Allowed and denied permissions in expanded folded activity |
+| tasks-panel | state-tasks-panel.json | iphone, mac, web | light, dark | Tasks and decisions with reorderable rows |
+| tasks-sheet | state-tasks-sheet.json | mac, web | light, dark | Tasks and decisions below the reading-sheet breakpoint |
+| subagent-sheet | state-subagent-sheet.json | mac, web | light, dark | Read-only helper transcript below the reading-sheet breakpoint |
 
 ## Rules
 
@@ -100,7 +105,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-8 Header fold
-- rule: Use the title of the selected chat row, including its pin label when opened from a pin. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission name share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Coordinator keeps Find, Your requests and ⋯. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
+- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars and show the state dot, box and model in the metadata line. Use the model label once. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
 - states: phone-header, coordinator-header, header-fold
 - tokens: height.control, space.3, text.primary
 - measures: yes
@@ -125,7 +130,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: no
 
 ### CH-14 Event rows
-- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Consecutive background events fold into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently.
+- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Answered permission requests join the background activity as one Allowed or Denied line. Consecutive background events fold into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently.
 - states: events-collapsed, events-expanded, events-running, events-failed, quiet-expanded
 - tokens: type.meta, type.label, space.1, space.2, space.3, space.4, space.5, border.hair, text.secondary, text.tertiary, status.failed, status.working, line.default
 - measures: yes
@@ -243,7 +248,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 
 
 ### CH-12 Provider subagent chips
-- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. The pane remains read-only.
+- rule: Show the helper’s own provider mark by actual model first, backend second; use the standalone status glyph when unknown. Anthropic and OpenAI marks are 13 × 13, secondary ink. Overlay an 8 × 8 status badge at right −3px and bottom −2px with a hairline sunken halo: working ring 1px, completed check, failed x, or tertiary dot for idle and stopped. Desktop chips paint at 23px, phone chips at 25px in the strip and 23px in the switcher, each within a 44 × 44 minimum phone target; strip height is 45px including its hairline. Desktop strip includes title, model and duration; phone strip and sibling switcher show title only. Use name and status in accessible button labels, current state on the open helper, and a named Switch subagent group. The chats-list branch icon retains its total helper count and running/idle state; do not duplicate that count in the strip. In Quiet, Helper sessions (N) opens the panel from ⋯. Place the strip immediately below the chat header (or Find when open), above Summary; leave an 8px gap before Summary. Keep the strip’s hairline and horizontal scrolling, with no reserved row when there are no helpers. The compact nudge follows Summary. The pane remains read-only and uses the reading-sheet layout on iPhone and narrow windows.
 - states: subagents, subagent-open
 - tokens: text.secondary, text.tertiary, status.working, status.done, status.failed, surface.sunken, surface.raised, border.hair, height.glass, type.meta, type.label
 - measures: yes
@@ -255,7 +260,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-15 Chat menu
-- rule: Separate available actions into groups in this order. In this chat has Media, Usage and Tasks. Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. Coordinator starts with Routines and includes Quiet and Everything in Session. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
+- rule: Separate available actions into groups in this order. In this chat has Media, Usage and Tasks. Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. The Coordinator menu includes Routines and the Quiet and Everything choices when those controls fold out of the header. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
 - states: header-fold, coordinator-menu, helpers-menu
 - tokens: size.glyph, line.default, text.primary
 - measures: no
@@ -267,7 +272,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-17 Jump to latest
-- rule: While reading above the latest message, the round down arrow expands in place after a send to “Sent ✓ · Jump to latest ↓”, then collapses to the arrow. Phones omit the check. Preserve the reading position on send and scroll to the end on tap. Jump, Send, Stop and the working pill are 36px high. The floating up arrow shown in phone-header is “Jump to my last message”. It appears when your last message is more than a screen above the iPhone viewport. The filled up arrow inside the composer is Send. Use the activity label type for the confirmation and leave room for descenders inside the working label’s ellipsis clip.
+- rule: While reading above the latest message, the round down arrow expands in place after a send to “Sent ✓ · Jump to latest ↓”, then collapses to the arrow. Phones omit the check. Preserve the reading position on send and scroll to the end on tap. Jump, Send, Stop and the working pill are 36px high. Draw the Stop track and moving arcs on the same centre and radius. The floating up arrow shown in phone-header is “Jump to my last message”. It appears when your last message is more than a screen above the iPhone viewport. The filled up arrow inside the composer is Send. Use the activity label type for the confirmation and leave room for descenders inside the working label’s ellipsis clip.
 - states: jump-sent, phone-header
 - tokens: height.send, type.meta, line.meta, space.1
 - measures: yes
@@ -276,6 +281,30 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - rule: Use a 2px gap between expanded background rows. Align the time, glyph and single-line preview in columns.
 - states: quiet-expanded
 - tokens: space.1, type.meta
+- measures: yes
+
+### CH-19 Quiet permissions
+- rule: Keep a pending permission request as a standalone card with a plain “Allow …?” title and Allow and Deny actions. Connector requests show the action in the title and put the tool name and input under Details. For a built-in command, show the full command with wrapping. Once answered, fold the outcome into Quiet activity.
+- states: permission-pending, permission-answered
+- tokens: text.primary, text.secondary, surface.card, space.2, space.3
+- measures: yes
+
+### CH-20 Tasks and decisions
+- rule: Use the page surface for the Tasks and decisions panel. Open it as a reading sheet on iPhone and at desktop widths below 1000px. Place the sheet 16px below the top safe area and end it at the bottom safe area. Scroll the body and keep any reply footer in flow. Use the For you row with a single-line title and time at right. Drag any non-interactive point of an open row to reorder it. Leave completed rows fixed.
+- states: tasks-panel, tasks-sheet
+- tokens: surface.page, space.7, width.reading-sheet-breakpoint, radius.sheet, surface.reading-scrim
+- measures: yes
+
+### CH-21 Coordinator header
+- rule: Give Coordinator its avatar, Find, Your requests and More on phones. On desktop omit usage meters and use a Routines icon button. Keep Quiet and Everything in the header when they fit and move both choices into More as a pair when folded.
+- states: coordinator-header, coordinator-menu
+- tokens: height.glass, height.control, space.3, space.4
+- measures: yes
+
+### CH-22 Helper reading sheet
+- rule: Use the shared [reading-sheet layout](../item-panel/spec.md#ip-1-presentation) on iPhone and at desktop widths below 1000px. Keep the helper transcript read-only and scroll it below the helper header and sibling switcher.
+- states: subagent-open, subagent-sheet
+- tokens: space.7, width.reading-sheet-breakpoint, radius.sheet, surface.reading-scrim
 - measures: yes
 
 ## Rev log
@@ -293,3 +322,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 9 | 2026-12-22 | Match the chat row title and show the mission name beside the box on phones. |
 | 10 | 2026-12-23 | Restore helper-strip rules, align message actions, and identify the phone jump controls. |
 | 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |
+| 12 | 2026-12-23 | Use reading sheets at narrow widths, fold answered permissions, and align the desktop header, Stop control, Coordinator menu and Tasks rows. |

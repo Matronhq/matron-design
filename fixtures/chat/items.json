@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 11,
+ "spec_rev": 12,
  "states": [
   "conversation",
   "reply",
@@ -37,7 +37,12 @@
   "message-actions",
   "phone-header",
   "quiet-expanded",
-  "message-actions-continuation"
+  "message-actions-continuation",
+  "permission-answered",
+  "permission-pending",
+  "subagent-sheet",
+  "tasks-panel",
+  "tasks-sheet"
  ],
  "items": {
   "conversation": [
@@ -3426,15 +3431,6 @@
     "label": "",
     "answered": false,
     "parts": {}
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
-    }
    }
   ],
   "coordinator-menu": [
@@ -3451,15 +3447,6 @@
     "label": "",
     "answered": false,
     "parts": {}
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
-    }
    }
   ],
   "helpers-menu": [
@@ -3586,6 +3573,91 @@
     "parts": {}
    }
   ],
-  "message-actions-continuation": []
+  "message-actions-continuation": [],
+  "permission-answered": [
+   {
+    "text": "2 background events: 2 permission requests",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allowed Google Calendar",
+    "status": "allowed",
+    "label": "",
+    "answered": true,
+    "parts": {}
+   },
+   {
+    "text": "Denied Google Calendar",
+    "status": "denied",
+    "label": "",
+    "answered": true,
+    "parts": {}
+   }
+  ],
+  "permission-pending": [
+   {
+    "text": "Allow Google Calendar (list calendars)?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Details",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "{\"limit\": 20}",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allow a command?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "printf \"%s\\n\" \"Sample output\"",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allow Read?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "subagent-sheet": [],
+  "tasks-panel": [
+   {
+    "text": "Tasks & decisions",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Start a session on box laptop",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "tasks-sheet": []
  }
 }

@@ -1,9 +1,9 @@
 ---
 screen: item-panel
-rev: 4
-prototype_build: 0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86
+rev: 5
+prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
 platforms: iphone, mac, web
-uses: item-viewer, reply-card
+uses: item-viewer, reply-card, reading-sheet
 ---
 
 # Item panel
@@ -15,19 +15,20 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | id | fixture | platforms | themes | shows |
 |---|---|---|---|---|
 | open | state-open.json | iphone, mac, web | light, dark | Item opened from chat, originating chat retained |
+| open-narrow | state-open-narrow.json | mac, web | light, dark | Item reading sheet in a narrow chat window |
 | lightbox | state-lightbox.json | iphone, mac, web | light, dark | Lightbox |
 
 ## Rules
 
 ### IP-1 Presentation
-- rule: Open an item link beside the originating chat on Mac/web; iPhone uses a partial sheet up to 78% of viewport or 529. The desktop viewer is 470 wide by default; at window widths below 1100 the web viewer overlays instead of squeezing the chat. Close returns to the same scroll position. The frames use the pinned prototype default.
-- states: open
-- tokens: width.item-panel, width.item-overlay-breakpoint, height.item-sheet, height.item-sheet-percent, radius.sheet, line.default, surface.card
+- rule: Open an item link beside the originating chat on Mac and web. The desktop viewer is 470px wide by default and overlays the chat from 1000px up to 1100px. On iPhone and below 1000px, use a reading sheet that starts 16px below the top safe area and ends at the bottom safe area or keyboard. Keep the body scrollable and the reply footer in flow below it. Close returns to the originating scroll position.
+- states: open, open-narrow
+- tokens: width.item-panel, width.item-overlay-breakpoint, width.reading-sheet-breakpoint, space.7, radius.sheet, line.default, surface.page, surface.reading-scrim
 - measures: yes
 
 ### IP-2 Detail
 - rule: Show item title, shared detail metadata, thread and reply controls. Open in For you opens the item in For you with the shared [FY-17 detail header](../for-you/spec.md#fy-17-item-detail-header). Close returns to chat. Answering updates the originating reply card.
-- states: open
+- states: open, open-narrow
 - tokens: type.body, type.label, text.primary, text.tertiary, accent.fill
 - pairs: text.primary/surface.card, text.tertiary/surface.card, accent.fill/surface.card
 - measures: yes
@@ -46,3 +47,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 2 | 2026-12-09 | Pinned new-look build and its design defaults |
 | 3 | 2026-12-22 | Shared item header gives the chat link the first ellipsis. |
 | 4 | 2026-12-23 | Clarify where Open in For you opens the item. |
+| 5 | 2026-12-23 | Use a safe-area reading sheet on iPhone and narrow windows, with an in-flow reply footer. |

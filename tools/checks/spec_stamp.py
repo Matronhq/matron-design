@@ -11,7 +11,7 @@
 Then, across all screens together:
  - every rule in metrics.json belongs to some spec, every frame in frames.json is asked for by some state row,
    every PNG under frames/ is listed in frames.json, and every listed frame has the right sha256 and size and matches
-   metrics.json frame_sizes."""
+   metrics.json frame_sizes or a state-specific reference size."""
 
 import hashlib, re, struct, sys
 from pathlib import Path
@@ -191,10 +191,12 @@ def main():
             rep.error(
                 f"{key}: size {w}x{h} differs from frames.json {f['width']}x{f['height']}"
             )
-        want = metrics["frame_sizes"].get(f["platform"])
+        state = f"{f['screen']}/{f['state']}"
+        state_sizes = metrics.get("state_frame_sizes", {}).get(state, {})
+        want = state_sizes.get(f["platform"], metrics["frame_sizes"].get(f["platform"]))
         if want != [f["width"], f["height"]]:
             rep.error(
-                f"{key}: frames.json size {f['width']}x{f['height']} differs from metrics.json frame_sizes {want}"
+                f"{key}: frames.json size {f['width']}x{f['height']} differs from metrics.json reference size {want}"
             )
     rep.note(f"{len(listed)} frames")
     return rep.finish()

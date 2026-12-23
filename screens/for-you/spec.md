@@ -1,7 +1,7 @@
 ---
 screen: for-you
-rev: 6
-prototype_build: 0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86
+rev: 7
+prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer
 ---
@@ -49,7 +49,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-4 Row skeleton
-- rule: A row is three lines with 2 between them: title and time, latest message, meta. Padding 6 top and bottom, 12 left and right. The row button sits in the right column across lines 2 and 3.
+- rule: A row is three lines with 2 between them: title and time, latest message, meta. Padding 6 top and bottom, 12 left and right. The row button sits in the right column across lines 2 and 3. For you, Tasks and mission rows omit image previews.
 - states: list, list-done, list-spare
 - tokens: space.1, space.3, space.6
 - measures: yes
@@ -161,3 +161,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 4 | 2026-12-14 | Image cards keep the format tag and size above the file name, like the CSV card ("PNG 84 KB"). The iPhone count badge is centred on the title (FY-1). Frames re-rendered from the new build. |
 | 5 | 2026-12-20 | FY-11 gives the unchosen answer named by the agent a tint, stronger outline and semibold accent label. With no recommendation, all unchosen answers use the standard outline. Only the chosen answer is solid. Approve and Seen keep their solid style on approval and notice cards. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |
 | 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
+| 7 | 2026-12-23 | Use the same text-only row for For you, Tasks and mission lists. |

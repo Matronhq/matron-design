@@ -1,10 +1,10 @@
 {
  "format": 1,
  "spec_rev": {
-  "for-you": 6,
-  "chat": 11,
-  "chats-list": 5,
-  "item-panel": 4,
+  "for-you": 7,
+  "chat": 12,
+  "chats-list": 6,
+  "item-panel": 5,
   "usage": 2,
   "projects-all": 2,
   "boxes": 1,
@@ -222,6 +222,11 @@
      "iphone": 2,
      "mac": 2,
      "web": 2
+    },
+    "row.image-previews": {
+     "mac": 0,
+     "web": 0,
+     "iphone": 0
     }
    }
   },
@@ -2127,12 +2132,12 @@
       "light": 16
      },
      "mac": {
-      "dark": 10,
-      "light": 10
+      "dark": 12,
+      "light": 12
      },
      "web": {
-      "dark": 10,
-      "light": 10
+      "dark": 12,
+      "light": 12
      }
     },
     "header.padding-top": {
@@ -2745,16 +2750,16 @@
     },
     "running-row.height": {
      "iphone": {
-      "light": 74.69,
-      "dark": 74.69
+      "dark": 73.89,
+      "light": 73.89
      },
      "mac": {
-      "light": 72.08,
-      "dark": 72.08
+      "dark": 71.28,
+      "light": 71.28
      },
      "web": {
-      "light": 72.08,
-      "dark": 72.08
+      "dark": 71.28,
+      "light": 71.28
      }
     },
     "running-row.font-size": {
@@ -2787,16 +2792,16 @@
     },
     "running-row.padding-top": {
      "iphone": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      },
      "mac": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      },
      "web": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      }
     },
     "running-row.radius": {
@@ -2843,16 +2848,16 @@
     },
     "idle-row.height": {
      "iphone": {
-      "light": 74.69,
-      "dark": 74.69
+      "dark": 73.89,
+      "light": 73.89
      },
      "mac": {
-      "light": 72.08,
-      "dark": 72.08
+      "dark": 71.28,
+      "light": 71.28
      },
      "web": {
-      "light": 72.08,
-      "dark": 72.08
+      "dark": 71.28,
+      "light": 71.28
      }
     },
     "idle-row.font-size": {
@@ -2885,16 +2890,16 @@
     },
     "idle-row.padding-top": {
      "iphone": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      },
      "mac": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      },
      "web": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      }
     },
     "idle-row.radius": {
@@ -2941,16 +2946,16 @@
     },
     "plain-row.height": {
      "iphone": {
-      "light": 74.69,
-      "dark": 74.69
+      "dark": 73.89,
+      "light": 73.89
      },
      "mac": {
-      "light": 72.08,
-      "dark": 72.08
+      "dark": 71.28,
+      "light": 71.28
      },
      "web": {
-      "light": 72.08,
-      "dark": 72.08
+      "dark": 71.28,
+      "light": 71.28
      }
     },
     "plain-row.font-size": {
@@ -2983,16 +2988,16 @@
     },
     "plain-row.padding-top": {
      "iphone": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      },
      "mac": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      },
      "web": {
-      "light": 10,
-      "dark": 10
+      "dark": 8,
+      "light": 8
      }
     },
     "plain-row.radius": {
@@ -3382,6 +3387,34 @@
       "light": "nowrap",
       "dark": "nowrap"
      }
+    },
+    "row.metadata-gap": {
+     "iphone": {
+      "dark": 3,
+      "light": 3
+     },
+     "mac": {
+      "dark": 3,
+      "light": 3
+     },
+     "web": {
+      "dark": 3,
+      "light": 3
+     }
+    },
+    "row.preview-gap": {
+     "iphone": {
+      "dark": 3,
+      "light": 3
+     },
+     "mac": {
+      "dark": 3,
+      "light": 3
+     },
+     "web": {
+      "dark": 3,
+      "light": 3
+     }
     }
    }
   },
@@ -3404,8 +3437,8 @@
     },
     "panel.height": {
      "iphone": {
-      "dark": 514,
-      "light": 514
+      "dark": 751,
+      "light": 751
      },
      "mac": {
       "dark": 800,
@@ -3607,6 +3640,98 @@
       "light": "surface.card|surface.raised|accent.on|text.media-on",
       "dark": "surface.card"
      }
+    },
+    "sheet.top": {
+     "iphone": {
+      "dark": 80,
+      "light": 80
+     }
+    },
+    "sheet.height": {
+     "iphone": {
+      "dark": 764,
+      "light": 764
+     }
+    },
+    "sheet.safe-area-offset": {
+     "iphone": {
+      "dark": 16,
+      "light": 16
+     }
+    },
+    "sheet.body-overflow": {
+     "iphone": {
+      "dark": "auto",
+      "light": "auto"
+     }
+    },
+    "title.font-size": {
+     "iphone": {
+      "dark": 16,
+      "light": 16
+     },
+     "mac": {
+      "dark": 13,
+      "light": 13
+     },
+     "web": {
+      "dark": 13,
+      "light": 13
+     }
+    }
+   },
+   "additional_states": {
+    "open-narrow": {
+     "sheet.top": {
+      "mac": {
+       "dark": 16,
+       "light": 16
+      },
+      "web": {
+       "dark": 16,
+       "light": 16
+      }
+     },
+     "sheet.height": {
+      "mac": {
+       "dark": 784,
+       "light": 784
+      },
+      "web": {
+       "dark": 784,
+       "light": 784
+      }
+     },
+     "sheet.safe-area-offset": {
+      "mac": {
+       "dark": 16,
+       "light": 16
+      },
+      "web": {
+       "dark": 16,
+       "light": 16
+      }
+     },
+     "sheet.body-overflow": {
+      "mac": {
+       "dark": "auto",
+       "light": "auto"
+      },
+      "web": {
+       "dark": "auto",
+       "light": "auto"
+      }
+     },
+     "sheet.footer-position": {
+      "mac": {
+       "dark": "relative",
+       "light": "relative"
+      },
+      "web": {
+       "dark": "relative",
+       "light": "relative"
+      }
+     }
     }
    }
   },
@@ -3629,8 +3754,8 @@
     },
     "title.height": {
      "iphone": {
-      "dark": 44,
-      "light": 44
+      "dark": 36,
+      "light": 36
      },
      "mac": {
       "dark": 36.38,
@@ -3643,8 +3768,8 @@
     },
     "title.font-size": {
      "iphone": {
-      "dark": 17,
-      "light": 17
+      "dark": 16,
+      "light": 16
      },
      "mac": {
       "dark": 13,
@@ -3727,8 +3852,8 @@
     },
     "detail.height": {
      "iphone": {
-      "dark": 368,
-      "light": 368
+      "dark": 597,
+      "light": 597
      },
      "mac": {
       "dark": 678.63,
@@ -6552,6 +6677,48 @@
       "dark": 16.8,
       "light": 16.8
      }
+    },
+    "stop.ring-width": {
+     "mac": {
+      "dark": 36,
+      "light": 36
+     },
+     "web": {
+      "dark": 36,
+      "light": 36
+     },
+     "iphone": {
+      "dark": 36,
+      "light": 36
+     }
+    },
+    "stop.track-radius": {
+     "mac": {
+      "dark": 17,
+      "light": 17
+     },
+     "web": {
+      "dark": 17,
+      "light": 17
+     },
+     "iphone": {
+      "dark": 17,
+      "light": 17
+     }
+    },
+    "stop.arc-radius": {
+     "mac": {
+      "dark": 17,
+      "light": 17
+     },
+     "web": {
+      "dark": 17,
+      "light": 17
+     },
+     "iphone": {
+      "dark": 17,
+      "light": 17
+     }
     }
    }
   },
@@ -6706,16 +6873,385 @@
      }
     }
    }
+  },
+  "CH-20": {
+   "state": "tasks-panel",
+   "measures": {
+    "sheet.top": {
+     "iphone": {
+      "dark": 80,
+      "light": 80
+     }
+    },
+    "sheet.height": {
+     "iphone": {
+      "dark": 764,
+      "light": 764
+     }
+    },
+    "sheet.safe-area-offset": {
+     "iphone": {
+      "dark": 16,
+      "light": 16
+     }
+    },
+    "sheet.body-overflow": {
+     "iphone": {
+      "dark": "auto",
+      "light": "auto"
+     }
+    },
+    "panel.width": {
+     "iphone": {
+      "dark": 390,
+      "light": 390
+     },
+     "mac": {
+      "dark": 380,
+      "light": 380
+     },
+     "web": {
+      "dark": 380,
+      "light": 380
+     }
+    },
+    "panel.fill": {
+     "iphone": {
+      "dark": "surface.page",
+      "light": "surface.page"
+     },
+     "mac": {
+      "dark": "surface.page",
+      "light": "surface.page"
+     },
+     "web": {
+      "dark": "surface.page",
+      "light": "surface.page"
+     }
+    },
+    "row.height": {
+     "iphone": {
+      "dark": 70.3,
+      "light": 70.3
+     },
+     "mac": {
+      "dark": 70.3,
+      "light": 70.3
+     },
+     "web": {
+      "dark": 70.3,
+      "light": 70.3
+     }
+    },
+    "row.drag-cursor": {
+     "iphone": {
+      "dark": "grab",
+      "light": "grab"
+     },
+     "mac": {
+      "dark": "grab",
+      "light": "grab"
+     },
+     "web": {
+      "dark": "grab",
+      "light": "grab"
+     }
+    },
+    "row.drag-handle": {
+     "iphone": {
+      "dark": false,
+      "light": false
+     },
+     "mac": {
+      "dark": false,
+      "light": false
+     },
+     "web": {
+      "dark": false,
+      "light": false
+     }
+    }
+   },
+   "additional_states": {
+    "tasks-sheet": {
+     "sheet.top": {
+      "mac": {
+       "dark": 16,
+       "light": 16
+      },
+      "web": {
+       "dark": 16,
+       "light": 16
+      }
+     },
+     "sheet.height": {
+      "mac": {
+       "dark": 784,
+       "light": 784
+      },
+      "web": {
+       "dark": 784,
+       "light": 784
+      }
+     },
+     "sheet.safe-area-offset": {
+      "mac": {
+       "dark": 16,
+       "light": 16
+      },
+      "web": {
+       "dark": 16,
+       "light": 16
+      }
+     },
+     "sheet.body-overflow": {
+      "mac": {
+       "dark": "auto",
+       "light": "auto"
+      },
+      "web": {
+       "dark": "auto",
+       "light": "auto"
+      }
+     }
+    }
+   }
+  },
+  "CH-22": {
+   "state": "subagent-open",
+   "measures": {
+    "sheet.top": {
+     "iphone": {
+      "dark": 80,
+      "light": 80
+     }
+    },
+    "sheet.height": {
+     "iphone": {
+      "dark": 764,
+      "light": 764
+     }
+    },
+    "sheet.safe-area-offset": {
+     "iphone": {
+      "dark": 16,
+      "light": 16
+     }
+    },
+    "sheet.body-overflow": {
+     "iphone": {
+      "dark": "auto",
+      "light": "auto"
+     }
+    }
+   },
+   "additional_states": {
+    "subagent-sheet": {
+     "sheet.top": {
+      "mac": {
+       "dark": 16,
+       "light": 16
+      },
+      "web": {
+       "dark": 16,
+       "light": 16
+      }
+     },
+     "sheet.height": {
+      "mac": {
+       "dark": 784,
+       "light": 784
+      },
+      "web": {
+       "dark": 784,
+       "light": 784
+      }
+     },
+     "sheet.safe-area-offset": {
+      "mac": {
+       "dark": 16,
+       "light": 16
+      },
+      "web": {
+       "dark": 16,
+       "light": 16
+      }
+     },
+     "sheet.body-overflow": {
+      "mac": {
+       "dark": "auto",
+       "light": "auto"
+      },
+      "web": {
+       "dark": "auto",
+       "light": "auto"
+      }
+     }
+    }
+   }
+  },
+  "CH-19": {
+   "state": "permission-pending",
+   "measures": {
+    "connector.width": {
+     "iphone": {
+      "dark": 362,
+      "light": 362
+     },
+     "mac": {
+      "dark": 735,
+      "light": 735
+     },
+     "web": {
+      "dark": 735,
+      "light": 735
+     }
+    },
+    "command.width": {
+     "iphone": {
+      "dark": 362,
+      "light": 362
+     },
+     "mac": {
+      "dark": 735,
+      "light": 735
+     },
+     "web": {
+      "dark": 735,
+      "light": 735
+     }
+    }
+   },
+   "additional_states": {
+    "permission-answered": {
+     "answer.line-height": {
+      "iphone": {
+       "dark": 24,
+       "light": 24
+      },
+      "mac": {
+       "dark": 24,
+       "light": 24
+      },
+      "web": {
+       "dark": 24,
+       "light": 24
+      }
+     }
+    }
+   }
+  },
+  "CH-21": {
+   "state": "coordinator-header",
+   "measures": {
+    "header.width": {
+     "iphone": {
+      "dark": 390,
+      "light": 390
+     },
+     "mac": {
+      "dark": 1198,
+      "light": 1198
+     },
+     "web": {
+      "dark": 1198,
+      "light": 1198
+     }
+    },
+    "header.height": {
+     "iphone": {
+      "dark": 58,
+      "light": 58
+     },
+     "mac": {
+      "dark": 68,
+      "light": 68
+     },
+     "web": {
+      "dark": 68,
+      "light": 68
+     }
+    }
+   },
+   "additional_states": {
+    "coordinator-menu": {
+     "menu.width": {
+      "iphone": {
+       "dark": 270,
+       "light": 270
+      },
+      "mac": {
+       "dark": 230,
+       "light": 230
+      },
+      "web": {
+       "dark": 230,
+       "light": 230
+      }
+     }
+    }
+   }
+  },
+  "CL-3": {
+   "state": "list",
+   "measures": {
+    "needs-you.count": {
+     "iphone": {
+      "dark": 3,
+      "light": 3
+     },
+     "mac": {
+      "dark": 3,
+      "light": 3
+     },
+     "web": {
+      "dark": 3,
+      "light": 3
+     }
+    }
+   }
   }
  },
  "screen_builds": {
-  "for-you": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
-  "chat": "efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c",
-  "chats-list": "efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c",
-  "item-panel": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
+  "for-you": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+  "chat": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+  "chats-list": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+  "item-panel": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "projects-all": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "boxes": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "settings": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+ },
+ "state_frame_sizes": {
+  "chat/subagent-sheet": {
+   "mac": [
+    900,
+    801
+   ],
+   "web": [
+    900,
+    801
+   ]
+  },
+  "chat/tasks-sheet": {
+   "mac": [
+    900,
+    801
+   ],
+   "web": [
+    900,
+    801
+   ]
+  },
+  "item-panel/open-narrow": {
+   "mac": [
+    900,
+    801
+   ],
+   "web": [
+    900,
+    801
+   ]
+  }
  }
 }
