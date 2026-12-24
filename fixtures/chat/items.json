@@ -1868,36 +1868,6 @@
     }
    },
    {
-    "text": "3 steps\n· Searched code, read 1 file, ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Searched code, read 1 file, ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "O\nAgent A · 10:34\n\nFound it: the test assumes a visible tab, so the background-tab path never runs. I will add a case for it.",
     "status": "",
     "label": "",
@@ -1927,50 +1897,6 @@
     }
    },
    {
-    "text": "3 steps\n· Read 1 file, changed 2 files, ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Read 1 file, changed 2 files, ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "Both changed: src/poll.ts and its test. The new test fails before the change and passes after.",
     "status": "",
     "label": "",
@@ -1990,22 +1916,6 @@
     }
    },
    {
-    "text": "1 step\n· Ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "O\nAgent A · 10:40\n\n214 passed, 0 failed. Archiving 0.14 next.",
     "status": "",
     "label": "",
@@ -2023,22 +1933,6 @@
     "parts": {
      "body": "Go."
     }
-   },
-   {
-    "text": "1 step\n· Ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
    },
    {
     "text": "O\nAgent A · 10:44\n\nArchived and uploaded: build 412. Internal testers have it.",
@@ -2090,29 +1984,6 @@
     }
    },
    {
-    "text": "2 steps\n· Read 1 file, ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Read 1 file, ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "One tester noted the settings icon looks cropped. I fixed it in a follow-up commit; the build screenshot and notes are attached.",
     "status": "",
     "label": "",
@@ -2124,13 +1995,6 @@
    },
    {
     "text": "MD\nrelease-\nnotes.md\n2.1 KB",
-    "status": "",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "Session restarted after an update",
     "status": "",
     "label": "",
     "answered": false,
@@ -2156,38 +2020,6 @@
     }
    },
    {
-    "text": "2 steps\n· Ran 2 commands",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Ran 2 commands"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply\nAgent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nAgent replied\n10:02\n#266\nLoad test is 31 of 50 restarts in, no lost turns\nClosed\n\nThe latest soak run is complete. No turns were lost during the restarts, and the queue recovered on every reconnect. I filed the detailed results with the release checklist. The next report will include the full timing comparison. I also checked the queued messages against the recorded sequence numbers, and the logs agree with the summary. No additional decisions are needed for this stage of the review.\n\nmore\nReplied\n#274\nNeeds you\nReplied\n#257\nNeeds you",
-    "status": "",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "status": "Needs you"
-    }
-   },
-   {
     "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
@@ -2197,7 +2029,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -2231,6 +2063,13 @@
     "parts": {
      "status": "Needs you"
     }
+   },
+   {
+    "text": "Media\nSession status\nTasks and decisions 1\nRooms · 2\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nEdit Pin…\nMove Pin…\nUnpin\nMark as read\nArchive",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
    }
   ],
   "events-collapsed": [
@@ -3454,7 +3293,7 @@
   ],
   "helpers-menu": [
    {
-    "text": "Background-tab trace\nbuild-1\n#214",
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
     "status": "",
     "label": "",
     "answered": false,
@@ -3562,7 +3401,7 @@
   ],
   "quiet-expanded": [
    {
-    "text": "Background-tab trace\nbuild-1\n#214",
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
     "status": "",
     "label": "",
     "answered": false,
