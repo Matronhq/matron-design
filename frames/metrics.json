@@ -2303,6 +2303,90 @@
     "header.metadata-gap": {
      "iphone": 6
     }
+   },
+   "additional_states": {
+    "header-meters": {
+     "header.width": {
+      "mac": {
+       "light": 1083,
+       "dark": 1083
+      },
+      "web": {
+       "light": 1083,
+       "dark": 1083
+      }
+     },
+     "header.height": {
+      "mac": {
+       "light": 69,
+       "dark": 69
+      },
+      "web": {
+       "light": 69,
+       "dark": 69
+      }
+     },
+     "gauge.width": {
+      "mac": {
+       "light": 32,
+       "dark": 32
+      },
+      "web": {
+       "light": 32,
+       "dark": 32
+      }
+     },
+     "gauge.height": {
+      "mac": {
+       "light": 32,
+       "dark": 32
+      },
+      "web": {
+       "light": 32,
+       "dark": 32
+      }
+     },
+     "meter1.width": {
+      "mac": {
+       "light": 119,
+       "dark": 119
+      },
+      "web": {
+       "light": 119,
+       "dark": 119
+      }
+     },
+     "meter1.height": {
+      "mac": {
+       "light": 27.28,
+       "dark": 27.28
+      },
+      "web": {
+       "light": 27.28,
+       "dark": 27.28
+      }
+     },
+     "meter2.width": {
+      "mac": {
+       "light": 106,
+       "dark": 106
+      },
+      "web": {
+       "light": 106,
+       "dark": 106
+      }
+     },
+     "meter2.height": {
+      "mac": {
+       "light": 27.28,
+       "dark": 27.28
+      },
+      "web": {
+       "light": 27.28,
+       "dark": 27.28
+      }
+     }
+    }
    }
   },
   "PA-1": {
@@ -7619,6 +7703,16 @@
       "dark": "auto",
       "light": "auto"
      }
+    },
+    "panel.width": {
+     "mac": {
+      "light": 380,
+      "dark": 380
+     },
+     "web": {
+      "light": 380,
+      "dark": 380
+     }
     }
    },
    "additional_states": {
@@ -8167,6 +8261,16 @@
    "web": [
     393,
     852
+   ]
+  },
+  "chat/header-meters": {
+   "mac": [
+    1600,
+    801
+   ],
+   "web": [
+    1600,
+    801
    ]
   }
  }

@@ -3328,7 +3328,9 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "57542a2d86305458ae4d817bf91b2efc31a60ca2f445812b4d130283bd6c3302"
+   "sha256": "57542a2d86305458ae4d817bf91b2efc31a60ca2f445812b4d130283bd6c3302",
+   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+   "build": "2026-12-23-websync"
   },
   "chat/subagent-open--iphone--dark.png": {
    "screen": "chat",
@@ -3337,7 +3339,9 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "76edaee2badf21e64894c151ca547b57480fdca294d676746b935ab48ae17750"
+   "sha256": "76edaee2badf21e64894c151ca547b57480fdca294d676746b935ab48ae17750",
+   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+   "build": "2026-12-23-websync"
   },
   "chat/subagent-open--mac--light.png": {
    "screen": "chat",
@@ -3346,8 +3350,8 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "c44033864c8a109122772859db7d06c9fdc4d1d4af8f1bc5b1879ed5ef580a21",
-   "baseline_sha256": "2ee825e7e2497ccc238276a714c6aa3fa963c84cd387e0a15b3336f28b415abd"
+   "sha256": "07ec366bfb33253f57008696e8794f3d785d85d3ec605694f99578d3c0bc1ee1",
+   "baseline_sha256": "c44033864c8a109122772859db7d06c9fdc4d1d4af8f1bc5b1879ed5ef580a21"
   },
   "chat/subagent-open--mac--dark.png": {
    "screen": "chat",
@@ -3356,8 +3360,8 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "77c6a47afa19f54e4919956dddc76bdafac1b92578d1356ee12e67b135362598",
-   "baseline_sha256": "4ce56d876fc305ca328dee0eba594003acafd80f0fc71017a28295dacde940b3"
+   "sha256": "e203e897763c29dfe0ee0ebfa6d92c9e0255c83736d518a1ffc510c132097174",
+   "baseline_sha256": "77c6a47afa19f54e4919956dddc76bdafac1b92578d1356ee12e67b135362598"
   },
   "chat/subagent-open--web--light.png": {
    "screen": "chat",
@@ -3366,8 +3370,8 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "45149b27aa6ab4166836eeced57fdd9738c115c479bd2223d74225c8c32cec4b",
-   "baseline_sha256": "c6c384d7707bf4dc8c67ab373788a1e20d9dfc2c632727932e5e4f595d6366b2"
+   "sha256": "188664a961389ae6d3ec92b87ccd7d6750fd09fdfe1424011cae8b756d5645f0",
+   "baseline_sha256": "45149b27aa6ab4166836eeced57fdd9738c115c479bd2223d74225c8c32cec4b"
   },
   "chat/subagent-open--web--dark.png": {
    "screen": "chat",
@@ -3376,8 +3380,8 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "abf0e491b47a197cda708c7fe66289a24ebb55461fe04a14e46ccecd4ff9d4bc",
-   "baseline_sha256": "2cd1ea94f85b4195a8095f4e5ba18f4559831737671321d22323d1ffd1645afe"
+   "sha256": "ee8336e04eda25fcc0fa9ec0fdf6527e5f41aab694b20f0c77af11734e011271",
+   "baseline_sha256": "abf0e491b47a197cda708c7fe66289a24ebb55461fe04a14e46ccecd4ff9d4bc"
   },
   "chat/media-tall--iphone--light.png": {
    "screen": "chat",
@@ -4994,6 +4998,42 @@
    "width": 1280,
    "height": 801,
    "sha256": "9e45bdb16e1306dc075b46b1020b6d01e0c6b3469c87cd6bd580a6ec8c4548f8"
+  },
+  "chat/header-meters--mac--light.png": {
+   "screen": "chat",
+   "state": "header-meters",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1600,
+   "height": 801,
+   "sha256": "d91debaab47151c62590c67dde6190df238511ebfbc6e5d7bf6bf203b13e9f59"
+  },
+  "chat/header-meters--mac--dark.png": {
+   "screen": "chat",
+   "state": "header-meters",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1600,
+   "height": 801,
+   "sha256": "6d6da9aca8a6fbd642db310bf4fb09d2ecf9830d4de4064535a746435d9b6fdb"
+  },
+  "chat/header-meters--web--light.png": {
+   "screen": "chat",
+   "state": "header-meters",
+   "platform": "web",
+   "theme": "light",
+   "width": 1600,
+   "height": 801,
+   "sha256": "a067baff4df91c19a641982263aad3cf0ca63d1a368a41828482338b5ba1fc9e"
+  },
+  "chat/header-meters--web--dark.png": {
+   "screen": "chat",
+   "state": "header-meters",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1600,
+   "height": 801,
+   "sha256": "62ff3f591d7035be8eb42593694912034d742f55578c67e7d9f7dd2dda807b1b"
   }
  },
  "screen_builds": {
@@ -5014,8 +5054,8 @@
    "rendered_from_sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "browser": "Playwright Chromium headless shell 159",
    "render": {
-    "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1",
-    "viewport": "390 × 845 on iPhone, 1280 × 801 at desktop default, 900 × 801 in narrow states",
+    "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1, mw=1600 in header-meters",
+    "viewport": "390 × 845 on iPhone, 1280 × 801 at desktop default, 900 × 801 in narrow states, 1600 × 801 in header-meters",
     "scale": 1,
     "animations": "disabled",
     "locale": "en-US",
@@ -5167,8 +5207,8 @@
      "description": "Read-only helper pane and sibling switcher",
      "action": "subagent-open",
      "flags": "screen=convos&pv=chat&chat=ch1&mode=standard",
-     "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-     "build": "2026-12-23-websync"
+     "rendered_from_sha256": "d2447c3e800e95bb08c2be28f12e1d3d183d964e95c299f97ab48162765c640a",
+     "build": "2026-12-24d-websync"
     },
     "subagents": {
      "description": "Mixed provider chips with done, running and failed badges",
@@ -5306,6 +5346,14 @@
      "description": "Session Usage with model, effort and folder",
      "flags": "screen=convos&chat=ch1&pv=chat&mode=developer",
      "action": "Open Usage for the selected chat"
+    },
+    "header-meters": {
+     "description": "Regular desktop chat with the Session status gauge and both inline meter columns",
+     "flags": "screen=convos&pv=chat&chat=ch7",
+     "action": "none",
+     "viewport_width": 1600,
+     "rendered_from_sha256": "d2447c3e800e95bb08c2be28f12e1d3d183d964e95c299f97ab48162765c640a",
+     "build": "2026-12-24d-websync"
     }
    }
   },
