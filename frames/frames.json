@@ -772,7 +772,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "2ca78beb171f63f09c6e5bb6f47a17ac78a6fc3865e4e7c6583a94b9bd3740c6"
+   "sha256": "a34967f24b4b5e04193612fb46ee8827ee895ea2b42171e275ceebc5721fdb3c"
   },
   "chat/answered--iphone--dark.png": {
    "screen": "chat",
@@ -781,7 +781,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "66c12282c8eacf5f8c5b7829cf4f132857606a789b5559eb535770a15483ef76"
+   "sha256": "d2d4cac4fc0a3d3cb06f3e9f7fdc6cbf4e0e3498d228b555572332d2f684534e"
   },
   "chat/answered--mac--light.png": {
    "screen": "chat",
