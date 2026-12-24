@@ -22,6 +22,7 @@
   "reply-media",
   "header-fold",
   "header-meters",
+  "header-meters-one",
   "events-collapsed",
   "events-expanded",
   "events-running",
@@ -3444,7 +3445,7 @@
     "parts": {}
    },
    {
-    "text": "Routines\nMedia\nUsage\nTasks and decisions 2\nHelper sessions (2)\nQuiet\nEverything\nModel and effort…\nMark as read",
+    "text": "Routines\nMedia\nSession status\nTasks and decisions 2\nHelper sessions (2)\nQuiet\nEverything\nModel and effort…\nMark as read",
     "status": "",
     "label": "",
     "answered": false,
@@ -3460,7 +3461,7 @@
     "parts": {}
    },
    {
-    "text": "Media\nUsage\nTasks and decisions\nRooms · 2\nHelper sessions (3)\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nPin to Sidebar…\nMark as unread\nArchive",
+    "text": "Media\nSession status\nTasks and decisions\nRooms · 2\nHelper sessions (3)\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nPin to Sidebar…\nMark as unread\nArchive",
     "status": "",
     "label": "",
     "answered": false,
@@ -3698,6 +3699,7 @@
     "parts": {}
    }
   ],
-  "header-meters": []
+  "header-meters": [],
+  "header-meters-one": []
  }
 }

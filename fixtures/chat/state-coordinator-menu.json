@@ -34,7 +34,7 @@
    "Can you run the checklist on laptop?",
    "Routines",
    "Media",
-   "Usage",
+   "Session status",
    "Tasks and decisions 2",
    "Helper sessions (2)",
    "Quiet",
@@ -68,7 +68,7 @@
    "Can you run the checklist on laptop?",
    "Routines",
    "Media",
-   "Usage",
+   "Session status",
    "Tasks and decisions 2",
    "Helper sessions (2)",
    "Quiet",
@@ -303,7 +303,7 @@
     "parts": {}
    },
    {
-    "text": "Routines\nMedia\nUsage\nTasks and decisions 2\nHelper sessions (2)\nQuiet\nEverything\nModel and effort…\nMark as read",
+    "text": "Routines\nMedia\nSession status\nTasks and decisions 2\nHelper sessions (2)\nQuiet\nEverything\nModel and effort…\nMark as read",
     "status": "",
     "label": "",
     "answered": false,

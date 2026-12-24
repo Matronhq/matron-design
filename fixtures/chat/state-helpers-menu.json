@@ -64,7 +64,7 @@
    "Working",
    "· 0s",
    "Media",
-   "Usage",
+   "Session status",
    "Tasks and decisions",
    "Rooms · 2",
    "Helper sessions (3)",
@@ -134,7 +134,7 @@
    "Working",
    "· 0s",
    "Media",
-   "Usage",
+   "Session status",
    "Tasks and decisions",
    "Rooms · 2",
    "Helper sessions (3)",
@@ -1025,7 +1025,7 @@
     "parts": {}
    },
    {
-    "text": "Media\nUsage\nTasks and decisions\nRooms · 2\nHelper sessions (3)\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nPin to Sidebar…\nMark as unread\nArchive",
+    "text": "Media\nSession status\nTasks and decisions\nRooms · 2\nHelper sessions (3)\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nPin to Sidebar…\nMark as unread\nArchive",
     "status": "",
     "label": "",
     "answered": false,
