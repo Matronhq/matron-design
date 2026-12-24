@@ -1,0 +1,71 @@
+{
+ "kind": "screen-state",
+ "state": "quiet-nudge-reply",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "1 background event: 1 reply",
+   "10:41",
+   "I already reviewed the unread items."
+  ],
+  "iphone-dark": [
+   "1 background event: 1 reply",
+   "10:41",
+   "I already reviewed the unread items."
+  ],
+  "mac-light": [
+   "1 background event: 1 reply",
+   "10:41",
+   "I already reviewed the unread items."
+  ],
+  "mac-dark": [
+   "1 background event: 1 reply",
+   "10:41",
+   "I already reviewed the unread items."
+  ],
+  "web-light": [
+   "1 background event: 1 reply",
+   "10:41",
+   "I already reviewed the unread items."
+  ],
+  "web-dark": [
+   "1 background event: 1 reply",
+   "10:41",
+   "I already reviewed the unread items."
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "1 background event: 1 reply\n10:41\n10:41\nI already reviewed the unread items.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "1 background event: 1 reply\n10:41\n10:41\nI already reviewed the unread items.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "1 background event: 1 reply\n10:41\n10:41\nI already reviewed the unread items.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

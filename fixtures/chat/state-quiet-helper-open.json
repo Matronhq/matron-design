@@ -1,0 +1,92 @@
+{
+ "kind": "screen-state",
+ "state": "quiet-helper-open",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "10:46",
+   "Started a helper session: Code reviewer",
+   "Open"
+  ],
+  "iphone-dark": [
+   "10:46",
+   "Started a helper session: Code reviewer",
+   "Open"
+  ],
+  "mac-light": [
+   "10:46",
+   "Started a helper session: Code reviewer",
+   "Open"
+  ],
+  "mac-dark": [
+   "10:46",
+   "Started a helper session: Code reviewer",
+   "Open"
+  ],
+  "web-light": [
+   "10:46",
+   "Started a helper session: Code reviewer",
+   "Open"
+  ],
+  "web-dark": [
+   "10:46",
+   "Started a helper session: Code reviewer",
+   "Open"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "10:46\nStarted a helper session: Code reviewer\nOpen",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "10:46\nStarted a helper session: Code reviewer\nOpen",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "10:46\nStarted a helper session: Code reviewer\nOpen",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

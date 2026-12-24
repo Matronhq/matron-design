@@ -1,0 +1,125 @@
+{
+ "kind": "screen-state",
+ "state": "reminder-pending",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "Question",
+   "10:46",
+   " The agent set a reminder for 10 minutes from now: “Check the release”.",
+   "Send now",
+   "Cancel timer"
+  ],
+  "iphone-dark": [
+   "Question",
+   "10:46",
+   " The agent set a reminder for 10 minutes from now: “Check the release”.",
+   "Send now",
+   "Cancel timer"
+  ],
+  "mac-light": [
+   "Question",
+   "10:46",
+   " The agent set a reminder for 10 minutes from now: “Check the release”.",
+   "Send now",
+   "Cancel timer"
+  ],
+  "mac-dark": [
+   "Question",
+   "10:46",
+   " The agent set a reminder for 10 minutes from now: “Check the release”.",
+   "Send now",
+   "Cancel timer"
+  ],
+  "web-light": [
+   "Question",
+   "10:46",
+   " The agent set a reminder for 10 minutes from now: “Check the release”.",
+   "Send now",
+   "Cancel timer"
+  ],
+  "web-dark": [
+   "Question",
+   "10:46",
+   " The agent set a reminder for 10 minutes from now: “Check the release”.",
+   "Send now",
+   "Cancel timer"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "Question\n10:46\n The agent set a reminder for 10 minutes from now: “Check the release”.\nSend now\nCancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Send now",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Cancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "Question\n10:46\n The agent set a reminder for 10 minutes from now: “Check the release”.\nSend now\nCancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Send now",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Cancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "Question\n10:46\n The agent set a reminder for 10 minutes from now: “Check the release”.\nSend now\nCancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Send now",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Cancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

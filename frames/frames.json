@@ -1,14 +1,14 @@
 {
  "format": 1,
  "spec_rev": {
-  "for-you": 7,
-  "chat": 13,
-  "chats-list": 6,
+  "for-you": 8,
+  "chat": 14,
+  "chats-list": 7,
   "item-panel": 6,
   "usage": 2,
   "projects-all": 2,
   "boxes": 1,
-  "settings": 1
+  "settings": 2
  },
  "source_build": {
   "prototype": "matron-ui-proposal-v3",
@@ -1858,9 +1858,8 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "1a0edd0f8eb000cbeea6b02ee557059e309852c4e91f928b344a7dc7dcb8eba8",
-   "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
-   "build": "2026-12-22-rows"
+   "sha256": "54cd1de6ac1f15613b270ddcd54ac70f4357a9aa9822d1a60cfa50e60a8e6a57",
+   "baseline_sha256": "1a0edd0f8eb000cbeea6b02ee557059e309852c4e91f928b344a7dc7dcb8eba8"
   },
   "chat/audio--iphone--dark.png": {
    "screen": "chat",
@@ -1869,9 +1868,8 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "1eaa0e1c0e38d8775e08dccd9ad7afb1b66ba950408250e45fdcd4656729d0aa",
-   "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
-   "build": "2026-12-22-rows"
+   "sha256": "6eb08dc9ccea7fb38df0b6296981749379c1a0a2833cbf25c85c7ae6bc06189c",
+   "baseline_sha256": "1eaa0e1c0e38d8775e08dccd9ad7afb1b66ba950408250e45fdcd4656729d0aa"
   },
   "chat/audio--mac--light.png": {
    "screen": "chat",
@@ -2160,7 +2158,8 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "acb3560426f46a65e77736dbf7396e36110ffdc3b1c7ed479d9202300bde6c40"
+   "sha256": "fba03d427250f41489ba483bc42b4d942c583d80aa779981fd8c91fc179cd45c",
+   "baseline_sha256": "acb3560426f46a65e77736dbf7396e36110ffdc3b1c7ed479d9202300bde6c40"
   },
   "settings/coordinator--iphone--dark.png": {
    "screen": "settings",
@@ -2169,7 +2168,8 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "3aa1882eb31969197222a7b6c707a7f00dd97838468a1333827447ab511c0521"
+   "sha256": "0fd26360f9d1c12893ac299e6b9dcf0894cee7ee523f9537ff8484c8ef4ff8fd",
+   "baseline_sha256": "3aa1882eb31969197222a7b6c707a7f00dd97838468a1333827447ab511c0521"
   },
   "settings/coordinator--mac--light.png": {
    "screen": "settings",
@@ -2178,7 +2178,8 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "c351c28c2f9b7438607d888cf6380aa2932516bacc441d2e9405d08dab2e63f9"
+   "sha256": "e9d8a96559c83ba2e452b90f9d3bd607ba887a866a47e0b4799bc93a28a9460c",
+   "baseline_sha256": "c351c28c2f9b7438607d888cf6380aa2932516bacc441d2e9405d08dab2e63f9"
   },
   "settings/coordinator--mac--dark.png": {
    "screen": "settings",
@@ -2187,7 +2188,8 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "2b3d76a89dedb22e87cde3a9fecadbd6548f6d590f1e623a51333ec5fdd26195"
+   "sha256": "3ad2e9133e8251b830d8f1baa411c163bdda2437a6ce4ee96d7000f3511256b9",
+   "baseline_sha256": "2b3d76a89dedb22e87cde3a9fecadbd6548f6d590f1e623a51333ec5fdd26195"
   },
   "settings/coordinator--web--light.png": {
    "screen": "settings",
@@ -2196,7 +2198,8 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "9e9922d803bcfe69aafedd3d9015f821821177a3ca442f28b800f91ec271ec53"
+   "sha256": "ba974e81480d8e5fe87550b88632637ba657447559b6efe2d4a624a3b5124772",
+   "baseline_sha256": "9e9922d803bcfe69aafedd3d9015f821821177a3ca442f28b800f91ec271ec53"
   },
   "settings/coordinator--web--dark.png": {
    "screen": "settings",
@@ -2205,7 +2208,8 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "83a4fc12c97a8ca769a90fc27e6d5166a6d819f76e3d61c8e6ad0ac2808dc41e"
+   "sha256": "48f038444200f499a94e09bd8d5e4735cb692d0b143109084cfd626c1ca25feb",
+   "baseline_sha256": "83a4fc12c97a8ca769a90fc27e6d5166a6d819f76e3d61c8e6ad0ac2808dc41e"
   },
   "chat/file-excerpts--iphone--light.png": {
    "screen": "chat",
@@ -4342,24 +4346,672 @@
    "width": 1280,
    "height": 801,
    "sha256": "74c6b377b18094ef5a68471a625878d26ebf7baf07cd620843e473c44a18cac3"
+  },
+  "chat/reminder-pending--iphone--light.png": {
+   "screen": "chat",
+   "state": "reminder-pending",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "cb238e770ece4a144da537526af423068d3c322567722eaeda78a52e1020a118"
+  },
+  "chat/reminder-pending--iphone--dark.png": {
+   "screen": "chat",
+   "state": "reminder-pending",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "c8e04d738d79e734c105f5af836840a6a74b192066a29eb6ae6f8ba7b70afb55"
+  },
+  "chat/reminder-pending--mac--light.png": {
+   "screen": "chat",
+   "state": "reminder-pending",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "b0fd7e6a1063d4a1337782016531fa6e30b3136046bf42706a5a963148d70343"
+  },
+  "chat/reminder-pending--mac--dark.png": {
+   "screen": "chat",
+   "state": "reminder-pending",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "440c9a1b20e76b5f74c8e4d779af0b50a3ca3920089653dfd952d27da799fe60"
+  },
+  "chat/reminder-pending--web--light.png": {
+   "screen": "chat",
+   "state": "reminder-pending",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "b81ab78da828392aaba4735b64c0e7a3e3661e7e24981dbc07c3f416f1478e78"
+  },
+  "chat/reminder-pending--web--dark.png": {
+   "screen": "chat",
+   "state": "reminder-pending",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "418edf4cdc40a82d9a0bd40020d97c6b68c869c6ab74005bc851d0269b7fdf60"
+  },
+  "chat/quiet-helper-open--iphone--light.png": {
+   "screen": "chat",
+   "state": "quiet-helper-open",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "fa9d8b99c8b17dc8ea51c742ebc2483b81284f2ea0e4b564cf51e1fce7bcfa73"
+  },
+  "chat/quiet-helper-open--iphone--dark.png": {
+   "screen": "chat",
+   "state": "quiet-helper-open",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "78819c654577094e1b8fb07b06cc6e3877b2a45184480cbaa048fe41b5e0358d"
+  },
+  "chat/quiet-helper-open--mac--light.png": {
+   "screen": "chat",
+   "state": "quiet-helper-open",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ab228d6c248938a563a853148061d99913823e3a8678011a4a61fbe087b73f51"
+  },
+  "chat/quiet-helper-open--mac--dark.png": {
+   "screen": "chat",
+   "state": "quiet-helper-open",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "57fb0b73b51d7a3be78f9ecbe7eb38a37dab6885595215477cb166c906df5d88"
+  },
+  "chat/quiet-helper-open--web--light.png": {
+   "screen": "chat",
+   "state": "quiet-helper-open",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ac53e7bf534b9a4572321c98e724ea8660c13131fd575ef83dc48cf6930cbad2"
+  },
+  "chat/quiet-helper-open--web--dark.png": {
+   "screen": "chat",
+   "state": "quiet-helper-open",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "37d1b20de001fafed0079fab12622ba961758ff2d1b168340cb1dfad0bc75802"
+  },
+  "chat/quiet-working--iphone--light.png": {
+   "screen": "chat",
+   "state": "quiet-working",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "c5b2d499060d8839311310cd2326ebd269bb12e629a78918e6fc570ebf357b4e"
+  },
+  "chat/quiet-working--iphone--dark.png": {
+   "screen": "chat",
+   "state": "quiet-working",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "443169ced2745d586a2e286673a702fe1844d03392f2b7d79e7ff2b105baf30c"
+  },
+  "chat/quiet-working--mac--light.png": {
+   "screen": "chat",
+   "state": "quiet-working",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ddb63d9818da39abae77fa94ee85fa0465f4656b4de91d161549651cb1e7834f"
+  },
+  "chat/quiet-working--mac--dark.png": {
+   "screen": "chat",
+   "state": "quiet-working",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "c9bdf6b2aaadba1aef3e1e4ebe8682b4cfb5ff5e6dfd16d926c7855472985d46"
+  },
+  "chat/quiet-working--web--light.png": {
+   "screen": "chat",
+   "state": "quiet-working",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "1598584194abd1e4943a9b4de803ebc10fff4cca643a6394b8f1772116b986e5"
+  },
+  "chat/quiet-working--web--dark.png": {
+   "screen": "chat",
+   "state": "quiet-working",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "7f945c1f3a4b78bd5beba32bb6b7cf34abced723b78f3920e2e1ebb6845b5f76"
+  },
+  "chat/quiet-compacting--iphone--light.png": {
+   "screen": "chat",
+   "state": "quiet-compacting",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "e9765ec7ba1984618690676f7de2675dbeffecee1686a9fe79a6421d70c7cce4"
+  },
+  "chat/quiet-compacting--iphone--dark.png": {
+   "screen": "chat",
+   "state": "quiet-compacting",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "2fc5003955cfa9ce209e202c5efd50db49337e75dfb8f09a240ffe4a35e488a0"
+  },
+  "chat/quiet-compacting--mac--light.png": {
+   "screen": "chat",
+   "state": "quiet-compacting",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "1971ceb3f0fa79fcf47ada1b6fa9f038be38dcb0d07f96623c72f45ef52a6b4d"
+  },
+  "chat/quiet-compacting--mac--dark.png": {
+   "screen": "chat",
+   "state": "quiet-compacting",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "8c60fb839a1011edb7dc7bd1fcd3d39132fc8d3569b5611361bf9c9d960e2396"
+  },
+  "chat/quiet-compacting--web--light.png": {
+   "screen": "chat",
+   "state": "quiet-compacting",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ee19d9ba1bd2eb2b8a1c0690be1dd31320f3eb7ed36d11f034b402ae95162abf"
+  },
+  "chat/quiet-compacting--web--dark.png": {
+   "screen": "chat",
+   "state": "quiet-compacting",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "9727cb67c700979120c69a684b30b662afd965c95562a2de8c8989dd2b2a2bbd"
+  },
+  "chat/quiet-outcomes--iphone--light.png": {
+   "screen": "chat",
+   "state": "quiet-outcomes",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "57ed95decf4e91a3b89f91dbbe422dd4d0fcfd54057fece83d7a7125e35f4113"
+  },
+  "chat/quiet-outcomes--iphone--dark.png": {
+   "screen": "chat",
+   "state": "quiet-outcomes",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "92477c071f240d4a37a68f04f2561a517a5ff99dcfba887c749db6479028ac8c"
+  },
+  "chat/quiet-outcomes--mac--light.png": {
+   "screen": "chat",
+   "state": "quiet-outcomes",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "014a9502aa5ef87e3167b9b4dd570164202361efa4f972033f657a233328a466"
+  },
+  "chat/quiet-outcomes--mac--dark.png": {
+   "screen": "chat",
+   "state": "quiet-outcomes",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "0f45c0d9d5a6d50c3fbf8310d68b6c4e24b5c7096ea2748865a1344eff63bd75"
+  },
+  "chat/quiet-outcomes--web--light.png": {
+   "screen": "chat",
+   "state": "quiet-outcomes",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "2ce7643b0cb33d97bd146e7f2829202770245d9748b3a2c11201e33572e9f1f1"
+  },
+  "chat/quiet-outcomes--web--dark.png": {
+   "screen": "chat",
+   "state": "quiet-outcomes",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "0d0b628d4a4841afa6838b16ccd3b620699d66302f173f23372edc9044b33086"
+  },
+  "chat/quiet-nudge-reply--iphone--light.png": {
+   "screen": "chat",
+   "state": "quiet-nudge-reply",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "c6745d46a4fa5027ee0a7c5cba1f2549e8dd79e0f2726e57757bec3e37060aa5"
+  },
+  "chat/quiet-nudge-reply--iphone--dark.png": {
+   "screen": "chat",
+   "state": "quiet-nudge-reply",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "f8ac59ac6c3fc09278ebd22f0488af01b225f20280eb62e5a41c35c91ec1dd15"
+  },
+  "chat/quiet-nudge-reply--mac--light.png": {
+   "screen": "chat",
+   "state": "quiet-nudge-reply",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "f792ce467d19919f72be4526ed39cc6b401977a3c20543956f22691892b285fe"
+  },
+  "chat/quiet-nudge-reply--mac--dark.png": {
+   "screen": "chat",
+   "state": "quiet-nudge-reply",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "5ed4addf8343baebc36405b1240ed30bc20e6aaaee3c3d6d1f0f22ad7c7cce5c"
+  },
+  "chat/quiet-nudge-reply--web--light.png": {
+   "screen": "chat",
+   "state": "quiet-nudge-reply",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "503fc5f8c6991a56da777733a9248b0cccefae96ab69705b864aa20856280c88"
+  },
+  "chat/quiet-nudge-reply--web--dark.png": {
+   "screen": "chat",
+   "state": "quiet-nudge-reply",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "f8da4774a3543e59a3d0054a25c6876e29e1be2546856bd589272da7c252cd55"
+  },
+  "chat/select-text--iphone--light.png": {
+   "screen": "chat",
+   "state": "select-text",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 844,
+   "sha256": "85654cf4ee801ad1734902b85a6f8dbf4962ca37cd8d8daf451b4e48649b1056"
+  },
+  "chat/select-text--iphone--dark.png": {
+   "screen": "chat",
+   "state": "select-text",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 844,
+   "sha256": "ed46a927676517a862689a70edcdf89512c33f692f7a1ce53ef31c9ead199f08"
+  },
+  "chat/select-text--web--light.png": {
+   "screen": "chat",
+   "state": "select-text",
+   "platform": "web",
+   "theme": "light",
+   "width": 393,
+   "height": 852,
+   "sha256": "482018ab0e566adcd5a1946cf0aecb957797ab745aea4537bb5378a51157c529"
+  },
+  "chat/select-text--web--dark.png": {
+   "screen": "chat",
+   "state": "select-text",
+   "platform": "web",
+   "theme": "dark",
+   "width": 393,
+   "height": 852,
+   "sha256": "50b67e496bd9bd7f4154b8dcaf51cf1c4c970f49c03de2a6d7d836e59f7a4b95"
+  },
+  "chat/staged-attachment--iphone--light.png": {
+   "screen": "chat",
+   "state": "staged-attachment",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "8ef0f6b932d5bd06f794edca182b48ced1bbc070bcfe21f643f24a216b1d9d34"
+  },
+  "chat/staged-attachment--iphone--dark.png": {
+   "screen": "chat",
+   "state": "staged-attachment",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "c1222558abf2e71a091b6aad4ca9357f423b4dab358fa1a612356571e917dbaf"
+  },
+  "chat/staged-attachment--mac--light.png": {
+   "screen": "chat",
+   "state": "staged-attachment",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "3b8cc1fe925aea5c32d1eed971971cc102f8f6d6d40a3ff4c169e8bc8d9f9aca"
+  },
+  "chat/staged-attachment--mac--dark.png": {
+   "screen": "chat",
+   "state": "staged-attachment",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "8f85a524f8e6b4f864474e1ce277996f84f6497232bfc23af5b4fdf9d94ae0c9"
+  },
+  "chat/staged-attachment--web--light.png": {
+   "screen": "chat",
+   "state": "staged-attachment",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "6c41459c3a8df62af25f9be75505d4a21644dd273d29f6233535fe6ea6a990d3"
+  },
+  "chat/staged-attachment--web--dark.png": {
+   "screen": "chat",
+   "state": "staged-attachment",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "7d98d78a898cdd1284816c47e04b1fa6c5625f5bfd8b5a5e9f7ac1e01c93c2b2"
+  },
+  "chat/staged-attachment-viewer--iphone--light.png": {
+   "screen": "chat",
+   "state": "staged-attachment-viewer",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "4e0fc6fef91db7fe6ccdb0aa3f0e4e4889fb340a359189fb78f93beb4b41aa31"
+  },
+  "chat/staged-attachment-viewer--iphone--dark.png": {
+   "screen": "chat",
+   "state": "staged-attachment-viewer",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "703af3ed0a947dcbf6fdc1669b20b6e3eb0ed79c3937818fdb29552edd276172"
+  },
+  "chat/staged-attachment-viewer--mac--light.png": {
+   "screen": "chat",
+   "state": "staged-attachment-viewer",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "d76f62e8dec2766df53279ab44b28278c022cd097cfd65cbcc796d77d988c4cd"
+  },
+  "chat/staged-attachment-viewer--mac--dark.png": {
+   "screen": "chat",
+   "state": "staged-attachment-viewer",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "051572dbf88c05b09bdeb730e349f8cd69ade91d8943ba6d7fd16b7f6b3f8ab8"
+  },
+  "chat/staged-attachment-viewer--web--light.png": {
+   "screen": "chat",
+   "state": "staged-attachment-viewer",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "d76f62e8dec2766df53279ab44b28278c022cd097cfd65cbcc796d77d988c4cd"
+  },
+  "chat/staged-attachment-viewer--web--dark.png": {
+   "screen": "chat",
+   "state": "staged-attachment-viewer",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "051572dbf88c05b09bdeb730e349f8cd69ade91d8943ba6d7fd16b7f6b3f8ab8"
+  },
+  "chat/usage-footer--mac--light.png": {
+   "screen": "chat",
+   "state": "usage-footer",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "74b1b747906f30683925dd062842d846ba3238879e528a99f7457740b88a03ec"
+  },
+  "chat/usage-footer--mac--dark.png": {
+   "screen": "chat",
+   "state": "usage-footer",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "239c8c526cc5c506203f59fd61ba805ba73b708ec3dac9be34be8372a02c66ed"
+  },
+  "chat/usage-footer--web--light.png": {
+   "screen": "chat",
+   "state": "usage-footer",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "13bd82a332d0f703ddb7c422ba55b7092a0964f1936024127b005c8e47d62e9d"
+  },
+  "chat/usage-footer--web--dark.png": {
+   "screen": "chat",
+   "state": "usage-footer",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ec7e13ef9d66403bba5860b341dbcf90c32f9afe757a0d2332dfa7abac8e5fb5"
+  },
+  "settings/account-passkey-entry--web--light.png": {
+   "screen": "settings",
+   "state": "account-passkey-entry",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "61cbec52cdd8087f49905ee465ed19a995a7a4ded700fe2f7242347c8e0f4119"
+  },
+  "settings/account-passkey-entry--web--dark.png": {
+   "screen": "settings",
+   "state": "account-passkey-entry",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "ab821167e66f4ca5c89a881325bc848ea5bd0775fcf5f7b253fcf251c82ed2bb"
+  },
+  "settings/account-passkey--web--light.png": {
+   "screen": "settings",
+   "state": "account-passkey",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "a0f75114925f2886f65b479c97f1a6c517b028977f73e82e5e944829e4df3c94"
+  },
+  "settings/account-passkey--web--dark.png": {
+   "screen": "settings",
+   "state": "account-passkey",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "6cd1ece695f9eaec7ea50d6d9a124fd63daae75116d030f0801a80623439c88a"
+  },
+  "settings/account-passkey-awaiting--web--light.png": {
+   "screen": "settings",
+   "state": "account-passkey-awaiting",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "0d32e8cd2cdfa1c0dbf070f1c701ae1a03236f31835a3449953e741fb66844d0"
+  },
+  "settings/account-passkey-awaiting--web--dark.png": {
+   "screen": "settings",
+   "state": "account-passkey-awaiting",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "178b9d9dd1fcc2a896bee5328103b8aca45f27ba1031c65d20df608379dfeb64"
+  },
+  "for-you/passkey-ready--web--light.png": {
+   "screen": "for-you",
+   "state": "passkey-ready",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "41edd0c30376e45ab9433f5f9c45d86f3feecea55e42b2dba7ce5861e7142b00"
+  },
+  "for-you/passkey-ready--web--dark.png": {
+   "screen": "for-you",
+   "state": "passkey-ready",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "4e69384777c4bd2c99edb8d1147c24d180b6ba51a8e7e291d3104cf272a53361"
+  },
+  "for-you/passkey-failed--web--light.png": {
+   "screen": "for-you",
+   "state": "passkey-failed",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "9be27fb073a30526777b853e97cd8608e4d49028f5a681f43a21619beb692b13"
+  },
+  "for-you/passkey-failed--web--dark.png": {
+   "screen": "for-you",
+   "state": "passkey-failed",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "7ece211077ad454933261bbb155991ac7c37c4cef6594071d6525054d3b5fb2f"
+  },
+  "chats-list/unread-overflow--iphone--light.png": {
+   "screen": "chats-list",
+   "state": "unread-overflow",
+   "platform": "iphone",
+   "theme": "light",
+   "width": 390,
+   "height": 845,
+   "sha256": "9082f6a39d54c8662efd0fb4acd16e03b4c3a8c59e3c0184308f2fbe1446463f"
+  },
+  "chats-list/unread-overflow--iphone--dark.png": {
+   "screen": "chats-list",
+   "state": "unread-overflow",
+   "platform": "iphone",
+   "theme": "dark",
+   "width": 390,
+   "height": 845,
+   "sha256": "7df04ef876edf1b8f1166ec99fb84135d5def304bf23a3b335058d6a9a2c2c38"
+  },
+  "chats-list/unread-overflow--mac--light.png": {
+   "screen": "chats-list",
+   "state": "unread-overflow",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "62069af1c0e444b29e40c472a57d38eb76502bcd455922a07b3550993d576c03"
+  },
+  "chats-list/unread-overflow--mac--dark.png": {
+   "screen": "chats-list",
+   "state": "unread-overflow",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "03780ef354e0ccfae9a7efb56078217c1f22cdd6618032bf953ea7f82307a844"
+  },
+  "chats-list/unread-overflow--web--light.png": {
+   "screen": "chats-list",
+   "state": "unread-overflow",
+   "platform": "web",
+   "theme": "light",
+   "width": 1280,
+   "height": 801,
+   "sha256": "f2ff344d0f32014501227513946f6880af8d9646ee62941239ad85b166a34396"
+  },
+  "chats-list/unread-overflow--web--dark.png": {
+   "screen": "chats-list",
+   "state": "unread-overflow",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1280,
+   "height": 801,
+   "sha256": "9e45bdb16e1306dc075b46b1020b6d01e0c6b3469c87cd6bd580a6ec8c4548f8"
   }
  },
  "screen_builds": {
-  "for-you": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-  "chat": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
-  "chats-list": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+  "for-you": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
+  "chat": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
+  "chats-list": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
   "item-panel": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "projects-all": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
   "boxes": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
-  "settings": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+  "settings": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc"
  },
  "screen_render": {
   "chat": {
-   "sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+   "sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "build": "2026-12-24c-websync",
    "mock_content": "Sample fixtures and generic text substitutions on rendered DOM",
-   "rendered_from_sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+   "rendered_from_sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "browser": "Playwright Chromium headless shell 159",
    "render": {
     "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1",
@@ -4368,7 +5020,7 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Unchanged references retain their previous build provenance. Some frames retain pixels from the previous reference outside the updated regions."
+    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
    },
    "states": {
     "answered": {
@@ -4377,9 +5029,9 @@
      "flags": "syschat=1"
     },
     "audio": {
-     "description": "Audio",
-     "action": "scroll:.r37h-a-row",
-     "flags": "screen=convos&pv=chat&media=1"
+     "description": "Audio caption and inline audio player",
+     "flags": "screen=convos&pv=chat&media=1&chat=ch7",
+     "action": "scroll:.r37h-a-row"
     },
     "conversation": {
      "description": "Rich conversation with author runs, user and agent bubbles and lists",
@@ -4570,12 +5222,16 @@
     "permission-pending": {
      "description": "Quiet permission cards, including Allow Read with input folded under Details",
      "flags": "screen=convos&pv=chat&chat=ch1&quietdemo=1",
-     "action": "permission-pending"
+     "action": "permission-pending",
+     "rendered_from_sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+     "build": "2026-12-24c-websync"
     },
     "subagent-sheet": {
      "description": "Read-only helper reading sheet at 900px",
      "flags": "screen=convos&pv=chat&chat=ch1&mode=standard",
-     "action": "subagent-open"
+     "action": "subagent-open",
+     "rendered_from_sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+     "build": "2026-12-24c-websync"
     },
     "tasks-panel": {
      "description": "Tasks and decisions with reorderable rows",
@@ -4587,20 +5243,77 @@
     "tasks-sheet": {
      "description": "Tasks and decisions reading sheet at 900px",
      "flags": "screen=convos&pv=chat&chat=ch7",
-     "action": "tasks"
+     "action": "tasks",
+     "rendered_from_sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+     "build": "2026-12-24c-websync"
     },
     "permission-command": {
      "description": "Quiet permission card with a long wrapped command",
      "flags": "screen=convos&pv=chat&chat=ch1&quietdemo=command",
-     "action": "permission-command"
+     "action": "permission-command",
+     "rendered_from_sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+     "build": "2026-12-24c-websync"
+    },
+    "reminder-pending": {
+     "description": "Pending reminder with Send now and Cancel timer",
+     "flags": "screen=convos&chat=ch1&pv=chat&quietdemo=1",
+     "action": "Scroll to pending reminder"
+    },
+    "quiet-helper-open": {
+     "description": "Expanded Quiet helper row with Open",
+     "flags": "screen=convos&chat=ch1&pv=chat&quietdemo=1",
+     "action": "Expand Quiet activity with the helper row"
+    },
+    "quiet-working": {
+     "description": "Wake notice for a direct message",
+     "flags": "screen=convos&chat=ch1&pv=chat&bridgenotices=waking",
+     "action": "Scroll to direct-message wake notice"
+    },
+    "quiet-compacting": {
+     "description": "Compaction in progress remains visible",
+     "flags": "screen=convos&chat=ch1&pv=chat&bridgenotices=compacting",
+     "action": "Scroll to active compaction notice"
+    },
+    "quiet-outcomes": {
+     "description": "Folded compaction, restart, recovery and spawn outcomes",
+     "flags": "screen=convos&chat=ch1&pv=chat&bridgenotices=completed",
+     "action": "Expand Quiet activity with completed and failed events"
+    },
+    "quiet-nudge-reply": {
+     "description": "Reply to an unseen-items nudge folded in Quiet",
+     "flags": "screen=coordwin&quietreq=unseen",
+     "action": "Expand the folded reply in Coordinator"
+    },
+    "select-text": {
+     "description": "Select text in the touch message menu",
+     "flags": "screen=convos&chat=ch1&pv=chat",
+     "action": "Long-press a visible text message",
+     "platform_flags": {
+      "web": "dev=msafari&mw=390 with touch input"
+     }
+    },
+    "staged-attachment": {
+     "description": "Composer with image preview and inline removal",
+     "flags": "screen=convos&chat=ch1&pv=chat",
+     "action": "Stage a sample image in the chat composer"
+    },
+    "staged-attachment-viewer": {
+     "description": "Staged image viewer with Remove",
+     "flags": "screen=convos&chat=ch1&pv=chat",
+     "action": "Stage a sample image and pick Preview"
+    },
+    "usage-footer": {
+     "description": "Session Usage with model, effort and folder",
+     "flags": "screen=convos&chat=ch1&pv=chat&mode=developer",
+     "action": "Open Usage for the selected chat"
     }
    }
   },
   "chats-list": {
-   "sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync",
+   "sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
+   "build": "2026-12-24c-websync",
    "mock_content": "Sample fixtures and generic text substitutions on rendered DOM",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+   "rendered_from_sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "browser": "Playwright Chromium headless shell 159",
    "render": {
     "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1",
@@ -4609,13 +5322,20 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Frames can retain pixels from the previous reference outside the updated regions."
+    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
    },
    "states": {
     "list": {
      "description": "Running and idle subagents; unread counts",
      "action": "idle",
-     "flags": "screen=convos&pv=list&sidesub=1&sidesubfix=1"
+     "flags": "screen=convos&pv=list&sidesub=1&sidesubfix=1",
+     "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+     "build": "2026-12-23-websync"
+    },
+    "unread-overflow": {
+     "description": "Unread badge overflow",
+     "flags": "screen=convos&pv=list&sidesub=1&sidesubfix=1",
+     "action": "Set a sample chat to 12 unread in Quiet"
     }
    }
   },
@@ -4779,65 +5499,90 @@
    }
   },
   "settings": {
-   "sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
-   "build": "matron-ui-proposal-v3",
+   "sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
+   "build": "2026-12-24c-websync",
    "mock_content": "generic text substitutions on rendered DOM",
-   "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+   "rendered_from_sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "states": {
     "account": {
      "flags": "screen=settings&setg=Account",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "new-chats": {
      "flags": "screen=settings",
      "action": "Set settings group; on phone push detail or scroll to New chats switch",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "appearance": {
      "flags": "screen=settings&setg=Appearance&setsub=Appearance",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "devices": {
      "flags": "screen=settings&setg=Devices&setsub=Devices",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "boxes": {
      "flags": "screen=settings&setg=Boxes&setsub=Boxes",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "for-you": {
      "flags": "screen=settings",
      "action": "Set settings group; on phone push detail or scroll to New chats switch",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "archive": {
      "flags": "screen=settings&setg=Archive&setsub=Archive",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "coordinator": {
+     "description": "Independent own-box transfer switch",
      "flags": "screen=settings&setg=Coordinator&setsub=Coordinator",
-     "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "Show Coordinator with its account approval key enrolled"
     },
     "people": {
      "flags": "screen=settings&setg=People&setsub=People",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "notifications": {
      "flags": "screen=settings&setg=Notifications&setsub=Notifications",
      "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
     },
     "users": {
      "flags": "screen=settings",
      "action": "Set settings group; on phone push detail or scroll to New chats switch",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
+     "build": "matron-ui-proposal-v3"
+    },
+    "account-passkey-entry": {
+     "description": "Account settings entry to add a browser passkey",
+     "flags": "screen=settings&setg=Account&passkey=none",
+     "action": "Show Add Passkey in Account"
+    },
+    "account-passkey": {
+     "description": "Browser passkey setup form",
+     "flags": "screen=settings&setg=Account&passkey=setup",
+     "action": "Open the name form from Account"
+    },
+    "account-passkey-awaiting": {
+     "description": "Browser passkey awaiting device approval",
+     "flags": "screen=settings&setg=Account&passkey=awaiting-enrol",
+     "action": "Show device approval pending in Account"
     }
    },
    "render": {
@@ -4846,7 +5591,8 @@
     "scale": 1,
     "animations": "disabled",
     "locale": "en-US",
-    "time_zone": "UTC"
+    "time_zone": "UTC",
+    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
    },
    "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
    "web_address_render": {
@@ -4867,13 +5613,14 @@
      "users"
     ],
     "scope": "Browser address bar in light and dark web frames"
-   }
+   },
+   "browser": "Playwright Chromium headless shell 159"
   },
   "for-you": {
-   "sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync",
+   "sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
+   "build": "2026-12-24c-websync",
    "mock_content": "Sample fixtures and generic text substitutions on rendered DOM",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+   "rendered_from_sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "browser": "Playwright Chromium headless shell 159",
    "render": {
     "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1",
@@ -4882,7 +5629,7 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Frames can retain pixels from the previous reference outside the updated regions."
+    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
    },
    "states": {
     "detail-question": {
@@ -4934,6 +5681,16 @@
      "action": "tabs-more",
      "rendered_from_sha256": "0458bacbb6ad0287a2cc8f376b38ba9ed7037c26149a1e21fe616d604feebe86",
      "build": "2026-12-22-sync"
+    },
+    "passkey-ready": {
+     "description": "Answer a protected question with a browser passkey",
+     "flags": "screen=foryou&passkey=ready",
+     "action": "Open a protected question with a browser passkey enrolled"
+    },
+    "passkey-failed": {
+     "description": "Retry after a browser passkey prompt closes",
+     "flags": "screen=foryou&passkey=failed",
+     "action": "Show retry after closing the passkey prompt"
     }
    }
   }

@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 13,
+ "spec_rev": 14,
  "states": [
   "conversation",
   "reply",
@@ -43,7 +43,17 @@
   "permission-command",
   "subagent-sheet",
   "tasks-panel",
-  "tasks-sheet"
+  "tasks-sheet",
+  "reminder-pending",
+  "quiet-helper-open",
+  "quiet-working",
+  "quiet-compacting",
+  "quiet-outcomes",
+  "quiet-nudge-reply",
+  "select-text",
+  "staged-attachment",
+  "staged-attachment-viewer",
+  "usage-footer"
  ],
  "items": {
   "conversation": [
@@ -3696,6 +3706,137 @@
     "answered": false,
     "parts": {}
    }
-  ]
+  ],
+  "reminder-pending": [
+   {
+    "text": "Question\n10:46\n The agent set a reminder for 10 minutes from now: “Check the release”.\nSend now\nCancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Send now",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Cancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-helper-open": [
+   {
+    "text": "10:46\nStarted a helper session: Code reviewer\nOpen",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-working": [
+   {
+    "text": "Waking up for your message",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-compacting": [
+   {
+    "text": "Shortening the conversation",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-outcomes": [
+   {
+    "text": "7 background events: 4 notices, 1 helper request, 2 failures\n11:01\n11:01\nShortening the conversation\n11:02\nCompacted the conversation\n11:03\nPicking back up\n11:04\nThe session recovered after an error. The sample check can now continue.\n11:05\n Spawn started: Fix the two failed checks\n11:06\n Spawn failed: Review the sample\n11:07\n Spawn declined: Review the sample",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-nudge-reply": [
+   {
+    "text": "1 background event: 1 reply\n10:41\n10:41\nI already reviewed the unread items.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "select-text": [
+   {
+    "text": "Reply\nCopy\nCopy as Markdown\nSelect text\nView source",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Select text",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "staged-attachment": [
+   {
+    "text": "sample-chart.png\n3.9 KB",
+    "status": "",
+    "label": "Image attachment, sample-chart.png, 3.9 KB",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Preview sample-chart.png",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Remove sample-chart.png",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "staged-attachment-viewer": [
+   {
+    "text": "sample-chart.png\nPNG · 3.9 KB\nRemove",
+    "status": "",
+    "label": "Media viewer",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Remove",
+    "status": "",
+    "label": "Remove sample-chart.png from the message",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "usage-footer": []
  }
 }

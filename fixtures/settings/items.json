@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 1,
+ "spec_rev": 2,
  "states": [
   "account",
   "new-chats",
@@ -12,7 +12,10 @@
   "coordinator",
   "people",
   "notifications",
-  "users"
+  "users",
+  "account-passkey-entry",
+  "account-passkey",
+  "account-passkey-awaiting"
  ],
  "items": {
   "account": [
@@ -274,6 +277,22 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "Let the Coordinator approve file transfers between my own boxes\nFiles between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Let the Coordinator approve file transfers between my own boxes",
+    "answered": false,
+    "parts": {
+     "checked": "false"
+    }
    }
   ],
   "people": [
@@ -344,6 +363,9 @@
     "answered": false,
     "parts": {}
    }
-  ]
+  ],
+  "account-passkey-entry": [],
+  "account-passkey": [],
+  "account-passkey-awaiting": []
  }
 }

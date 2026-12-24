@@ -1,9 +1,9 @@
 ---
 screen: for-you
-rev: 7
-prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
+rev: 8
+prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
 platforms: iphone, mac, web
-uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer
+uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer, browser-passkey
 ---
 
 # For you
@@ -25,6 +25,8 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | row-menu | state-row-menu.json | mac, web | light, dark | context menu on a row |
 | no-recommendation | state-no-recommendation.json | iphone, mac, web | light, dark | a question with no recommended option |
 | tabs-more | state-tabs-more.json | mac, web | light, dark | More menu on a narrowed list pane |
+| passkey-ready | state-passkey-ready.json | web | light, dark | Answer a protected question with a browser passkey |
+| passkey-failed | state-passkey-failed.json | web | light, dark | Retry after a browser passkey prompt closes |
 
 ## Rules
 
@@ -151,6 +153,18 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - tokens: height.list-tab, height.list-tab-phone
 - measures: yes
 
+### FY-19 Item replies
+- rule: Save unsent reply text per item across navigation and reload for up to 14 days after the last edit. Clear it when the user empties the field or sends the reply successfully. On opening or reopening an item with replies, start at the latest activity. Keep the user’s reading position while that item stays open.
+- states: detail-question
+- tokens: type.body
+- measures: no
+
+### FY-20 Approval key
+- rule: Open protected answers in item detail. On web, an enrolled browser passkey can confirm an answer when every option requires the approval key. Disable the answer buttons while the passkey prompt is open. If confirmation fails or is cancelled, keep the item open and the choices available, and explain that no answer was sent. After success, show the chosen answer and keep the item open. Without an enrolled passkey, direct the user to iPhone or Mac and point to Account settings for setup. Approve-only consent still uses device approval and permits Decline in the browser. iPhone and Mac confirm with their device approval keys.
+- states: passkey-ready, passkey-failed
+- tokens: type.meta, text.secondary, status.failed, accent.fill
+- measures: yes
+
 ## Rev log
 
 | rev | date | change |
@@ -162,3 +176,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 5 | 2026-12-20 | FY-11 gives the unchosen answer named by the agent a tint, stronger outline and semibold accent label. With no recommendation, all unchosen answers use the standard outline. Only the chosen answer is solid. Approve and Seen keep their solid style on approval and notice cards. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |
 | 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
 | 7 | 2026-12-23 | Use the same text-only row for For you, Tasks and mission lists. |
+| 8 | 2026-12-24 | Keep drafts with their items, return to the latest activity on reopen and support browser passkey confirmation. |

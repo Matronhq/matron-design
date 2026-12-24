@@ -1,9 +1,9 @@
 ---
 screen: chat
-rev: 13
-prototype_build: f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03
+rev: 14
+prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
 platforms: iphone, mac, web
-uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control, reading-sheet, permission-card, item-row
+uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control, reading-sheet, permission-card, item-row, staged-attachment, session-usage, quiet-activity
 ---
 
 # Chat
@@ -56,6 +56,16 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | tasks-panel | state-tasks-panel.json | iphone, mac, web | light, dark | Tasks and decisions with reorderable rows |
 | tasks-sheet | state-tasks-sheet.json | mac, web | light, dark | Tasks and decisions below the reading-sheet breakpoint |
 | subagent-sheet | state-subagent-sheet.json | mac, web | light, dark | Read-only helper transcript below the reading-sheet breakpoint |
+| reminder-pending | state-reminder-pending.json | iphone, mac, web | light, dark | Pending reminder with Send now and Cancel timer |
+| quiet-helper-open | state-quiet-helper-open.json | iphone, mac, web | light, dark | Expanded Quiet helper row with Open |
+| quiet-working | state-quiet-working.json | iphone, mac, web | light, dark | Wake notice for a direct message |
+| quiet-compacting | state-quiet-compacting.json | iphone, mac, web | light, dark | Compaction in progress remains visible |
+| quiet-outcomes | state-quiet-outcomes.json | iphone, mac, web | light, dark | Folded compaction, restart, recovery and spawn outcomes |
+| quiet-nudge-reply | state-quiet-nudge-reply.json | iphone, mac, web | light, dark | Reply to an unseen-items nudge folded in Quiet |
+| select-text | state-select-text.json | iphone, web | light, dark | Select text in the touch message menu on iPhone and narrow web |
+| staged-attachment | state-staged-attachment.json | iphone, mac, web | light, dark | Composer with image preview and inline removal |
+| staged-attachment-viewer | state-staged-attachment-viewer.json | iphone, mac, web | light, dark | Staged image viewer with Remove |
+| usage-footer | state-usage-footer.json | mac, web | light, dark | Session Usage with model, effort and folder |
 
 ## Rules
 
@@ -66,9 +76,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-2 Bubbles
-- rule: Agent prose has the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane.
+- rule: Agent prose uses the shared chat leading and the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane.
 - states: conversation
-- tokens: surface.card, line.default, border.hair, radius.card, shadow.glass, space.4, space.5, surface.own-bubble, width.chat-bubble-phone, width.bubble-share
+- tokens: surface.card, line.default, border.hair, radius.card, shadow.glass, space.4, space.5, surface.own-bubble, width.chat-bubble-phone, width.bubble-share, line.chat
 - pairs: text.primary/surface.card, text.primary/surface.own-bubble
 - measures: yes
 
@@ -94,7 +104,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-6 Media
-- rule: 320 desktop / 240 phone maximum media height. Preserve single-image aspect ratio; grids use crops, a shared gap and outer radius. Captions live on the bubble surface. Several images or videos in a row from one sender, at most 2 minutes apart, form one card. A captioned item closes the card and gives it its caption. Grid: 2 side by side; 3 as one large plus two small; 4 or more as 2×2 with +N from the fifth. Video loads its first frame only near view and when it's at most 8 MB on a laptop or 2 MB on a phone; otherwise it shows its size and downloads on play. No new client library, nothing in the initial bundle. Load media on demand; native playback and existing viewer.
+- rule: 320 desktop / 240 phone maximum media height. Preserve single-image aspect ratio; grids use crops, a shared gap and outer radius. Captions live on the bubble surface. Several images or videos in a row from one sender, at most 2 minutes apart, form one card. A captioned item closes the card and gives it its caption. Grid: 2 side by side; 3 as one large plus two small; 4 or more as 2×2 with +N from the fifth. Video loads its first frame only near view and when it's at most 8 MB on a laptop or 2 MB on a phone; otherwise it shows its size and downloads on play. No new client library, nothing in the initial bundle. Load media on demand; native playback and existing viewer. For audio files, show Play or Pause, a seek bar, the filename, duration and size in each track row. Load the track when playback or seeking starts. Label Play, Pause and Seek with the track name. Use 13px caption type with 20.8px leading and 6px top padding.
 - states: media, media-three, media-more, video, video-large, audio, reply-media
 - tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone
 - measures: yes
@@ -131,8 +141,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: no
 
 ### CH-14 Event rows
-- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Answered permission requests join the background activity as one Allowed or Denied line. Consecutive background events fold into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently.
-- states: events-collapsed, events-expanded, events-running, events-failed, quiet-expanded
+- rule: Agent and user messages, cards that ask for something (approvals, consent, questions, reply cards), and errors that need the user stand alone. Answered permission requests join the background activity as one Allowed or Denied line. Consecutive background events fold into one collapsed “N updates” row, with the latest time at right. Tap to expand. One event uses the same quiet one-line style. In Quiet, keep direct-message wake and compaction notices visible while active. Drop the wake notice once resumed and suppress successful wakes for room messages or chat requests. Fold both ends of a finished compaction, successful restarts, recovered errors and spawn outcomes. Recovered errors count as updates. Failed and declined spawns count as failures. Keep the Coordinator nudge about unseen items hidden in both Quiet and Everything. Fold replies to it in Quiet and show them inline in Everything. Steps-only work cards fold in as one line, e.g. “Ran 4 steps · 2 min”. A still-running tool appears once with its latest duration; identical events collapse with ×N; superseded renames keep only the last. When a tool is running, name it in the summary: “3 updates · Running a command · 10 min”. The running dot and duration update live; when done, show “N updates”. Show seconds only under 1 minute (45 s); from 1 minute, whole minutes only (6 min); from 1 hour, hours and whole minutes (1 h 5 min). Errors needing nothing from the user fold in: append “· 1 failed” in danger colour and mark the expanded row. Group header 28px desktop, 44px phone; child rows 28px; label 12px, time 11px; 10px left inset, 1px guide line, 6px gap, 4px vertical padding; summary has 10px horizontal padding, child 8px; › rotates when expanded; running dot 4px. Secondary text, tertiary time, failed status colour, working status colour, default line. A nonempty description takes priority over the file label. For Read, Edit, Write, MultiEdit, NotebookEdit, apply_patch and file_change, show only the final path component (split on either slash style), replace line-break runs with a space, trim, then cap at 80 characters without an ellipsis. Missing or invalid basenames use the fallback below. Folded reminders retain the most recent valid basename and description independently. A pending reminder stays on its own with 32px Send now and Cancel timer controls. In Quiet, fold the reminder with its prompt and Sent or Cancelled outcome after either action. In Everything, show the outcome on the original card.
+- states: events-collapsed, events-expanded, events-running, events-failed, quiet-expanded, reminder-pending, quiet-working, quiet-compacting, quiet-outcomes, quiet-nudge-reply
 - tokens: type.meta, type.label, space.1, space.2, space.3, space.4, space.5, border.hair, text.secondary, text.tertiary, status.failed, status.working, line.default
 - measures: yes
 
@@ -267,8 +277,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: no
 
 ### CH-16 Message actions
-- rule: On hover or keyboard focus, show Reply and Copy side by side at the trailing end of the agent sender row. On continuation bubbles, float the pair in the bubble’s top-right corner without changing its height. User messages show Reply at the leading corner. On touch, keep Copy visible for the latest agent reply in the same trailing sender-row slot, with a minimum 44 × 44 target. For a continuation, place touch Copy in the sender row for its run. Keep Reply in the long-press message menu and retain the iPhone right swipe to reply. Reply opens the quote composer and Copy confirms with “Copied”.
-- states: message-actions, message-actions-continuation, coordinator-header, coordinator-menu
+- rule: On hover or keyboard focus, show Reply and Copy side by side at the trailing end of the agent sender row. On continuation bubbles, float the pair in the bubble’s top-right corner without changing its height. User messages show Reply at the leading corner. On touch, keep Copy visible for the latest agent reply in the same trailing sender-row slot, with a minimum 44 × 44 target. For a continuation, place touch Copy in the sender row for its run. Keep Reply in the long-press message menu and retain the iPhone right swipe to reply. Reply opens the quote composer and Copy confirms with “Copied”. On touch, offer Select text in the long-press menu for visible text messages. Close the menu and start with the message body selected so the user can adjust the selection. Clear the selection when it is dismissed or moves out of the message.
+- states: message-actions, message-actions-continuation, coordinator-header, coordinator-menu, select-text
 - tokens: radius.full, text.primary, height.glass
 - measures: yes
 
@@ -279,8 +289,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-18 Expanded Quiet rows
-- rule: Use a 2px gap between expanded background rows. Align the time, glyph and single-line preview in columns.
-- states: quiet-expanded
+- rule: Use a 2px gap between expanded background rows. Align the time, glyph and single-line preview in columns. Give a folded helper-session row a trailing Open button that opens that helper’s read-only transcript.
+- states: quiet-expanded, quiet-helper-open
 - tokens: space.1, type.meta
 - measures: yes
 
@@ -308,6 +318,18 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - tokens: space.7, width.reading-sheet-breakpoint, radius.sheet, surface.reading-scrim
 - measures: yes
 
+### CH-23 Staged images
+- rule: In the chat composer, show each staged image as a compact chip with a 28 × 28px Preview thumbnail and a 20px inline Remove control. Preview opens the staged images in the media viewer. Remove in the viewer removes the current attachment from the draft and closes the viewer. Closing the viewer on its own keeps the attachments.
+- states: staged-attachment, staged-attachment-viewer
+- tokens: space.2, radius.button, type.label
+- measures: yes
+
+### CH-24 Session Usage footer
+- rule: In the desktop session Usage popover, place the full model name and explicit effort on one muted line below the usage and box vitals. Set the line in 12px type. Omit the effort suffix when the box supplies the default. Show the working folder, when present, on its own muted line beneath the model.
+- states: usage-footer
+- tokens: type.meta, text.tertiary
+- measures: yes
+
 ## Rev log
 
 | rev | date | change |
@@ -325,3 +347,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |
 | 12 | 2026-12-23 | Share panel placement and reading-sheet rules with IP-1. Fold non-command permission inputs into Details and answered permissions into Quiet. Omit usage meters on the desktop Coordinator header only, fold Coordinator controls when needed and use input-specific gestures to reorder open tasks. Align the Stop control and Tasks rows. |
 | 13 | 2026-12-23 | Show Allow Read with Details and reference a long wrapped command. Update the Tasks and helper reading sheet references. |
+| 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the session Usage footer. Specify inline audio playback and caption leading. |

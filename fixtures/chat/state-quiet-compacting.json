@@ -1,0 +1,59 @@
+{
+ "kind": "screen-state",
+ "state": "quiet-compacting",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "Shortening the conversation"
+  ],
+  "iphone-dark": [
+   "Shortening the conversation"
+  ],
+  "mac-light": [
+   "Shortening the conversation"
+  ],
+  "mac-dark": [
+   "Shortening the conversation"
+  ],
+  "web-light": [
+   "Shortening the conversation"
+  ],
+  "web-dark": [
+   "Shortening the conversation"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "Shortening the conversation",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "Shortening the conversation",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "Shortening the conversation",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

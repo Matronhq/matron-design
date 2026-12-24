@@ -1,8 +1,9 @@
 {
  "kind": "screen-items",
- "spec_rev": 6,
+ "spec_rev": 7,
  "states": [
-  "list"
+  "list",
+  "unread-overflow"
  ],
  "items": {
   "list": [
@@ -68,6 +69,18 @@
      "helpers": "1",
      "helperState": "idle",
      "unread": "1"
+    }
+   }
+  ],
+  "unread-overflow": [
+   {
+    "text": "9+",
+    "status": "",
+    "label": "12 unread",
+    "answered": false,
+    "parts": {
+     "unread": "12",
+     "display": "9+"
     }
    }
   ]
