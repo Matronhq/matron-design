@@ -326,10 +326,10 @@
    "Opus 5.6",
    "SUB-AGENTS",
    "Code reviewer",
-   "Opus",
+   "Agent A",
    "2m 10s",
    "Test runner",
-   "Codex",
+   "Agent B",
    "1m 48s",
    "Explorer",
    "Sonnet",
@@ -340,56 +340,56 @@
    "Today",
    "Before the trace: which timers do we expect to see?",
    "O",
-   "Opus · 10:02",
+   "Agent A · 10:02",
    "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
    "And what does the visible tab do today?",
    "O",
-   "Opus · 10:04",
+   "Agent A · 10:04",
    "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
    "Good baseline. Check the animation frame loop too.",
    "O",
-   "Opus · 10:06",
+   "Agent A · 10:06",
    "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
    "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "O",
-   "Opus · 10:20",
+   "Agent A · 10:20",
    "Recording started. I will profile the tab and compare with the visible baseline.",
    "Keep it to the web app, not the journal.",
    "O",
-   "Opus · 10:21",
+   "Agent A · 10:21",
    "Understood. Web only.",
    "4 steps",
    "· Read 1 file, ran 3 commands",
    "Thirty minutes done. 41 wakeups a minute while hidden.",
    "That is a lot. Where from?",
    "O",
-   "Opus · 10:36",
+   "Agent A · 10:36",
    "Three sources: the heartbeat timer, a polling loop and one animation frame loop.",
    "2 steps",
    "· Read 1 file, ran a command",
    "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5.",
    "What does that save on a phone?",
    "O",
-   "Opus · 10:38",
+   "Agent A · 10:38",
    "Roughly 2 percent of battery an hour in the background, from the poll loop alone.",
    "Fix the polling first.",
    "O",
-   "Opus · 10:39",
+   "Agent A · 10:39",
    "Backing off to one request a minute while the tab is hidden.",
    "5 steps",
    "· Read 2 files, ran 3 commands, started 1 helper",
    "Where are we on background-tab trace?",
    "O",
-   "Opus · 10:42",
+   "Agent A · 10:42",
    "Wakeups are down to 12 a minute. One animation still fires.",
    "1 step",
    "· Ran a command",
    "Reading bridge.ts",
    "· 12 s",
    "Test runner",
-   "Codex · Running · 1m 48s Read-only",
+   "Agent B · Running · 1m 48s Read-only",
    "126k/200k · 63%",
    "Test runner",
    "Code reviewer",
@@ -398,7 +398,7 @@
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "C",
-   "Codex · 10:41",
+   "Agent B · 10:41",
    "214 tests passed so far. The journal tests are still running.",
    "Reading bridge.ts",
    "· 12 s",
@@ -558,10 +558,10 @@
    "Opus 5.6",
    "SUB-AGENTS",
    "Code reviewer",
-   "Opus",
+   "Agent A",
    "2m 10s",
    "Test runner",
-   "Codex",
+   "Agent B",
    "1m 48s",
    "Explorer",
    "Sonnet",
@@ -572,56 +572,56 @@
    "Today",
    "Before the trace: which timers do we expect to see?",
    "O",
-   "Opus · 10:02",
+   "Agent A · 10:02",
    "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
    "And what does the visible tab do today?",
    "O",
-   "Opus · 10:04",
+   "Agent A · 10:04",
    "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
    "Good baseline. Check the animation frame loop too.",
    "O",
-   "Opus · 10:06",
+   "Agent A · 10:06",
    "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
    "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "O",
-   "Opus · 10:20",
+   "Agent A · 10:20",
    "Recording started. I will profile the tab and compare with the visible baseline.",
    "Keep it to the web app, not the journal.",
    "O",
-   "Opus · 10:21",
+   "Agent A · 10:21",
    "Understood. Web only.",
    "4 steps",
    "· Read 1 file, ran 3 commands",
    "Thirty minutes done. 41 wakeups a minute while hidden.",
    "That is a lot. Where from?",
    "O",
-   "Opus · 10:36",
+   "Agent A · 10:36",
    "Three sources: the heartbeat timer, a polling loop and one animation frame loop.",
    "2 steps",
    "· Read 1 file, ran a command",
    "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5.",
    "What does that save on a phone?",
    "O",
-   "Opus · 10:38",
+   "Agent A · 10:38",
    "Roughly 2 percent of battery an hour in the background, from the poll loop alone.",
    "Fix the polling first.",
    "O",
-   "Opus · 10:39",
+   "Agent A · 10:39",
    "Backing off to one request a minute while the tab is hidden.",
    "5 steps",
    "· Read 2 files, ran 3 commands, started 1 helper",
    "Where are we on background-tab trace?",
    "O",
-   "Opus · 10:42",
+   "Agent A · 10:42",
    "Wakeups are down to 12 a minute. One animation still fires.",
    "1 step",
    "· Ran a command",
    "Reading bridge.ts",
    "· 12 s",
    "Test runner",
-   "Codex · Running · 1m 48s Read-only",
+   "Agent B · Running · 1m 48s Read-only",
    "126k/200k · 63%",
    "Test runner",
    "Code reviewer",
@@ -630,7 +630,7 @@
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "C",
-   "Codex · 10:41",
+   "Agent B · 10:41",
    "214 tests passed so far. The journal tests are still running.",
    "Reading bridge.ts",
    "· 12 s",
@@ -791,10 +791,10 @@
    "Opus 5.6",
    "SUB-AGENTS",
    "Code reviewer",
-   "Opus",
+   "Agent A",
    "2m 10s",
    "Test runner",
-   "Codex",
+   "Agent B",
    "1m 48s",
    "Explorer",
    "Sonnet",
@@ -805,56 +805,56 @@
    "Today",
    "Before the trace: which timers do we expect to see?",
    "O",
-   "Opus · 10:02",
+   "Agent A · 10:02",
    "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
    "And what does the visible tab do today?",
    "O",
-   "Opus · 10:04",
+   "Agent A · 10:04",
    "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
    "Good baseline. Check the animation frame loop too.",
    "O",
-   "Opus · 10:06",
+   "Agent A · 10:06",
    "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
    "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "O",
-   "Opus · 10:20",
+   "Agent A · 10:20",
    "Recording started. I will profile the tab and compare with the visible baseline.",
    "Keep it to the web app, not the journal.",
    "O",
-   "Opus · 10:21",
+   "Agent A · 10:21",
    "Understood. Web only.",
    "4 steps",
    "· Read 1 file, ran 3 commands",
    "Thirty minutes done. 41 wakeups a minute while hidden.",
    "That is a lot. Where from?",
    "O",
-   "Opus · 10:36",
+   "Agent A · 10:36",
    "Three sources: the heartbeat timer, a polling loop and one animation frame loop.",
    "2 steps",
    "· Read 1 file, ran a command",
    "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5.",
    "What does that save on a phone?",
    "O",
-   "Opus · 10:38",
+   "Agent A · 10:38",
    "Roughly 2 percent of battery an hour in the background, from the poll loop alone.",
    "Fix the polling first.",
    "O",
-   "Opus · 10:39",
+   "Agent A · 10:39",
    "Backing off to one request a minute while the tab is hidden.",
    "5 steps",
    "· Read 2 files, ran 3 commands, started 1 helper",
    "Where are we on background-tab trace?",
    "O",
-   "Opus · 10:42",
+   "Agent A · 10:42",
    "Wakeups are down to 12 a minute. One animation still fires.",
    "1 step",
    "· Ran a command",
    "Reading bridge.ts",
    "· 12 s",
    "Test runner",
-   "Codex · Running · 1m 48s Read-only",
+   "Agent B · Running · 1m 48s Read-only",
    "126k/200k · 63%",
    "Test runner",
    "Code reviewer",
@@ -863,7 +863,7 @@
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "C",
-   "Codex · 10:41",
+   "Agent B · 10:41",
    "214 tests passed so far. The journal tests are still running.",
    "Reading bridge.ts",
    "· 12 s",
@@ -1024,10 +1024,10 @@
    "Opus 5.6",
    "SUB-AGENTS",
    "Code reviewer",
-   "Opus",
+   "Agent A",
    "2m 10s",
    "Test runner",
-   "Codex",
+   "Agent B",
    "1m 48s",
    "Explorer",
    "Sonnet",
@@ -1038,56 +1038,56 @@
    "Today",
    "Before the trace: which timers do we expect to see?",
    "O",
-   "Opus · 10:02",
+   "Agent A · 10:02",
    "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
    "And what does the visible tab do today?",
    "O",
-   "Opus · 10:04",
+   "Agent A · 10:04",
    "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
    "Good baseline. Check the animation frame loop too.",
    "O",
-   "Opus · 10:06",
+   "Agent A · 10:06",
    "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
    "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "O",
-   "Opus · 10:20",
+   "Agent A · 10:20",
    "Recording started. I will profile the tab and compare with the visible baseline.",
    "Keep it to the web app, not the journal.",
    "O",
-   "Opus · 10:21",
+   "Agent A · 10:21",
    "Understood. Web only.",
    "4 steps",
    "· Read 1 file, ran 3 commands",
    "Thirty minutes done. 41 wakeups a minute while hidden.",
    "That is a lot. Where from?",
    "O",
-   "Opus · 10:36",
+   "Agent A · 10:36",
    "Three sources: the heartbeat timer, a polling loop and one animation frame loop.",
    "2 steps",
    "· Read 1 file, ran a command",
    "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5.",
    "What does that save on a phone?",
    "O",
-   "Opus · 10:38",
+   "Agent A · 10:38",
    "Roughly 2 percent of battery an hour in the background, from the poll loop alone.",
    "Fix the polling first.",
    "O",
-   "Opus · 10:39",
+   "Agent A · 10:39",
    "Backing off to one request a minute while the tab is hidden.",
    "5 steps",
    "· Read 2 files, ran 3 commands, started 1 helper",
    "Where are we on background-tab trace?",
    "O",
-   "Opus · 10:42",
+   "Agent A · 10:42",
    "Wakeups are down to 12 a minute. One animation still fires.",
    "1 step",
    "· Ran a command",
    "Reading bridge.ts",
    "· 12 s",
    "Test runner",
-   "Codex · Running · 1m 48s Read-only",
+   "Agent B · Running · 1m 48s Read-only",
    "126k/200k · 63%",
    "Test runner",
    "Code reviewer",
@@ -1096,7 +1096,7 @@
    "3 steps",
    "· Searched code, read 1 file, ran a command",
    "C",
-   "Codex · 10:41",
+   "Agent B · 10:41",
    "214 tests passed so far. The journal tests are still running.",
    "Reading bridge.ts",
    "· 12 s",
@@ -1561,14 +1561,14 @@
   ],
   "mac": [
    {
-    "text": "Code reviewer\nOpus\n2m 10s",
+    "text": "Code reviewer\nAgent A\n2m 10s",
     "status": "",
     "label": "Open subagent Code reviewer, completed",
     "answered": false,
     "parts": {}
    },
    {
-    "text": "Test runner\nCodex\n1m 48s",
+    "text": "Test runner\nAgent B\n1m 48s",
     "status": "",
     "label": "Open subagent Test runner, running",
     "answered": false,
@@ -1591,12 +1591,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
+    "text": "O\nAgent A · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:02",
+     "author": "O\nAgent A · 10:02",
      "body": "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise."
     }
    },
@@ -1610,12 +1610,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
+    "text": "O\nAgent A · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:04",
+     "author": "O\nAgent A · 10:04",
      "body": "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed."
     }
    },
@@ -1629,12 +1629,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
+    "text": "O\nAgent A · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:06",
+     "author": "O\nAgent A · 10:06",
      "body": "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden."
     }
    },
@@ -1678,12 +1678,12 @@
     "parts": {}
    },
    {
-    "text": "O\nOpus · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
+    "text": "O\nAgent A · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:20",
+     "author": "O\nAgent A · 10:20",
      "body": "Recording started. I will profile the tab and compare with the visible baseline."
     }
    },
@@ -1697,12 +1697,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:21\n\nUnderstood. Web only.",
+    "text": "O\nAgent A · 10:21\n\nUnderstood. Web only.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:21",
+     "author": "O\nAgent A · 10:21",
      "body": "Understood. Web only."
     }
    },
@@ -1749,7 +1749,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:34",
+     "author": "OAgent A · 10:34",
      "body": "Thirty minutes done. 41 wakeups a minute while hidden."
     }
    },
@@ -1763,12 +1763,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
+    "text": "O\nAgent A · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:36",
+     "author": "O\nAgent A · 10:36",
      "body": "Three sources: the heartbeat timer, a polling loop and one animation frame loop."
     }
    },
@@ -1801,7 +1801,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:38",
+     "author": "OAgent A · 10:38",
      "body": "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5."
     }
    },
@@ -1815,12 +1815,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
+    "text": "O\nAgent A · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:38",
+     "author": "O\nAgent A · 10:38",
      "body": "Roughly 2 percent of battery an hour in the background, from the poll loop alone."
     }
    },
@@ -1834,12 +1834,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
+    "text": "O\nAgent A · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:39",
+     "author": "O\nAgent A · 10:39",
      "body": "Backing off to one request a minute while the tab is hidden."
     }
    },
@@ -1911,12 +1911,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
+    "text": "O\nAgent A · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:42",
+     "author": "O\nAgent A · 10:42",
      "body": "Wakeups are down to 12 a minute. One animation still fires."
     }
    },
@@ -1997,26 +1997,26 @@
     "parts": {}
    },
    {
-    "text": "C\nCodex · 10:41\n214 tests passed so far. The journal tests are still running.",
+    "text": "C\nAgent B · 10:41\n214 tests passed so far. The journal tests are still running.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "Codex · 10:41",
+     "author": "Agent B · 10:41",
      "body": "214 tests passed so far. The journal tests are still running."
     }
    }
   ],
   "web": [
    {
-    "text": "Code reviewer\nOpus\n2m 10s",
+    "text": "Code reviewer\nAgent A\n2m 10s",
     "status": "",
     "label": "Open subagent Code reviewer, completed",
     "answered": false,
     "parts": {}
    },
    {
-    "text": "Test runner\nCodex\n1m 48s",
+    "text": "Test runner\nAgent B\n1m 48s",
     "status": "",
     "label": "Open subagent Test runner, running",
     "answered": false,
@@ -2039,12 +2039,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
+    "text": "O\nAgent A · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:02",
+     "author": "O\nAgent A · 10:02",
      "body": "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise."
     }
    },
@@ -2058,12 +2058,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
+    "text": "O\nAgent A · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:04",
+     "author": "O\nAgent A · 10:04",
      "body": "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed."
     }
    },
@@ -2077,12 +2077,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
+    "text": "O\nAgent A · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:06",
+     "author": "O\nAgent A · 10:06",
      "body": "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden."
     }
    },
@@ -2126,12 +2126,12 @@
     "parts": {}
    },
    {
-    "text": "O\nOpus · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
+    "text": "O\nAgent A · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:20",
+     "author": "O\nAgent A · 10:20",
      "body": "Recording started. I will profile the tab and compare with the visible baseline."
     }
    },
@@ -2145,12 +2145,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:21\n\nUnderstood. Web only.",
+    "text": "O\nAgent A · 10:21\n\nUnderstood. Web only.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:21",
+     "author": "O\nAgent A · 10:21",
      "body": "Understood. Web only."
     }
    },
@@ -2197,7 +2197,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:34",
+     "author": "OAgent A · 10:34",
      "body": "Thirty minutes done. 41 wakeups a minute while hidden."
     }
    },
@@ -2211,12 +2211,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
+    "text": "O\nAgent A · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:36",
+     "author": "O\nAgent A · 10:36",
      "body": "Three sources: the heartbeat timer, a polling loop and one animation frame loop."
     }
    },
@@ -2249,7 +2249,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:38",
+     "author": "OAgent A · 10:38",
      "body": "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5."
     }
    },
@@ -2263,12 +2263,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
+    "text": "O\nAgent A · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:38",
+     "author": "O\nAgent A · 10:38",
      "body": "Roughly 2 percent of battery an hour in the background, from the poll loop alone."
     }
    },
@@ -2282,12 +2282,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
+    "text": "O\nAgent A · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:39",
+     "author": "O\nAgent A · 10:39",
      "body": "Backing off to one request a minute while the tab is hidden."
     }
    },
@@ -2359,12 +2359,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
+    "text": "O\nAgent A · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:42",
+     "author": "O\nAgent A · 10:42",
      "body": "Wakeups are down to 12 a minute. One animation still fires."
     }
    },
@@ -2445,12 +2445,12 @@
     "parts": {}
    },
    {
-    "text": "C\nCodex · 10:41\n214 tests passed so far. The journal tests are still running.",
+    "text": "C\nAgent B · 10:41\n214 tests passed so far. The journal tests are still running.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "Codex · 10:41",
+     "author": "Agent B · 10:41",
      "body": "214 tests passed so far. The journal tests are still running."
     }
    }
