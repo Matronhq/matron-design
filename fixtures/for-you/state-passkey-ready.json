@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 8,
+ "spec_rev": 9,
  "state": "passkey-ready",
  "clock": {
   "now": "2026-12-03T09:41:00Z",

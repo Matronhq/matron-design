@@ -1,6 +1,6 @@
 ---
 screen: for-you
-rev: 8
+rev: 9
 prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer, browser-passkey
@@ -142,9 +142,9 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - OP-6 The row time is the age since the item was filed, as the prototype shows. An item with replies has a more recent last message (item 106 was filed 14 min ago and last answered 6 min ago); confirm whether the app should show the filing age or the latest-activity age.
 
 ### FY-17 Item detail header
-- rule: Keep “#N · Kind” together on one line. The originating chat link ellipsizes first. On iPhone and in narrow desktop panes, collapse the kind word to its icon and keep the number. Use equal padding above and below the header, 6px on iPhone and 14px on desktop.
+- rule: Keep “#N · Kind” together on one line. The originating chat link ellipsizes first. On iPhone and in narrow desktop panes, collapse the kind word to its icon and keep the number. Use equal padding above and below the header, 6px on iPhone and 14px on desktop. Use line.message (1.6) for the item description and thread comments below the header.
 - states: detail-question
-- tokens: space.1, space.3, space.6, type.meta
+- tokens: space.1, space.3, space.6, type.meta, line.message
 - measures: yes
 
 ### FY-18 Tab overflow
@@ -154,9 +154,9 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-19 Item replies
-- rule: Save unsent reply text per item across navigation and reload for up to 14 days after the last edit. Clear it when the user empties the field or sends the reply successfully. On opening or reopening an item with replies, start at the latest activity. Keep the user’s reading position while that item stays open.
+- rule: Save unsent reply text per item across navigation and reload for up to 14 days after the last edit. Clear it when the user empties the field or sends the reply successfully. On opening or reopening an item with replies, start at the latest activity. Keep the user’s reading position while that item stays open. Use line.message for posted comments.
 - states: detail-question
-- tokens: type.body
+- tokens: type.body, line.message
 - measures: no
 
 ### FY-20 Approval key
@@ -177,3 +177,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
 | 7 | 2026-12-23 | Use the same text-only row for For you, Tasks and mission lists. |
 | 8 | 2026-12-24 | Keep drafts with their items, return to the latest activity on reopen and support browser passkey confirmation. |
+| 9 | 2026-12-24 | Specify the 1.6 line spacing already shown in item detail descriptions and comments. |

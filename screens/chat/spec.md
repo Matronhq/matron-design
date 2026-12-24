@@ -1,6 +1,6 @@
 ---
 screen: chat
-rev: 14
+rev: 15
 prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control, reading-sheet, permission-card, item-row, staged-attachment, session-usage, quiet-activity
@@ -78,9 +78,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-2 Bubbles
-- rule: Agent prose uses the shared chat leading and the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane.
+- rule: Agent prose has the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane. Agent prose and user bubbles use line.message (1.6), giving 20.8px lines on a 13px body and 24px lines on the iPhone’s 15px body. Give inline item, path and code reference pills border.hair (1px) vertical padding and space.2 (4px) horizontal padding inside the existing line box, leaving about 3px between pills on consecutive lines.
 - states: conversation
-- tokens: surface.card, line.default, border.hair, radius.card, shadow.glass, space.4, space.5, surface.own-bubble, width.chat-bubble-phone, width.bubble-share, line.chat
+- tokens: surface.card, line.default, border.hair, radius.card, shadow.glass, space.4, space.5, surface.own-bubble, width.chat-bubble-phone, width.bubble-share, line.message, space.2
 - pairs: text.primary/surface.card, text.primary/surface.own-bubble
 - measures: yes
 
@@ -106,9 +106,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-6 Media
-- rule: 320 desktop / 240 phone maximum media height. Preserve single-image aspect ratio; grids use crops, a shared gap and outer radius. Captions live on the bubble surface. Several images or videos in a row from one sender, at most 2 minutes apart, form one card. A captioned item closes the card and gives it its caption. Grid: 2 side by side; 3 as one large plus two small; 4 or more as 2×2 with +N from the fifth. Video loads its first frame only near view and when it's at most 8 MB on a laptop or 2 MB on a phone; otherwise it shows its size and downloads on play. No new client library, nothing in the initial bundle. Load media on demand; native playback and existing viewer. For audio files, show Play or Pause, a seek bar, the filename, duration and size in each track row. Load the track when playback or seeking starts. Label Play, Pause and Seek with the track name. Use 13px caption type with 20.8px leading and 6px top padding.
+- rule: 320 desktop / 240 phone maximum media height. Preserve single-image aspect ratio; grids use crops, a shared gap and outer radius. Captions live on the bubble surface. Several images or videos in a row from one sender, at most 2 minutes apart, form one card. A captioned item closes the card and gives it its caption. Grid: 2 side by side; 3 as one large plus two small; 4 or more as 2×2 with +N from the fifth. Video loads its first frame only near view and when it's at most 8 MB on a laptop or 2 MB on a phone; otherwise it shows its size and downloads on play. No new client library, nothing in the initial bundle. Load media on demand; native playback and existing viewer. For audio files, show Play or Pause, a seek bar, the filename, duration and size in each track row. Load the track when playback or seeking starts. Label Play, Pause and Seek with the track name. Use line.message for captions. Audio captions use 13px type with 20.8px leading and 6px top padding.
 - states: media, media-three, media-more, video, video-large, audio, reply-media
-- tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone
+- tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone, line.message
 - measures: yes
 
 ### CH-7 Cost and file cards
@@ -118,9 +118,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-8 Header fold
-- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars, show the state dot, box and model in the metadata line, and use the model label once. Both regular and Coordinator desktop headers keep a gauge button that opens Session status. It folds into ⋯ when the header runs out of room. Regular chats can also show inline usage meters when they fit. The first column is eligible at a chat-pane width of 860px and the second at 1000px. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Session status and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
+- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars, show the state dot, box and model in the metadata line, and use the model label once. Both regular and Coordinator desktop headers keep a gauge button that opens Session status. It folds into ⋯ when the header runs out of room. Regular chats can also show inline usage meters when they fit. The first column is eligible at a chat-pane width of 860px and the second at 1000px. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Session status and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place. The iPhone header is 58px tall, including space.3 (6px) above and space.4 (8px) below the content.
 - states: phone-header, coordinator-header, header-fold, header-meters, header-meters-one
-- tokens: height.control, space.3, text.primary
+- tokens: height.control, space.3, text.primary, space.4
 - measures: yes
 
 ### CH-9 Media actions
@@ -267,9 +267,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-13 Captioned single images
-- rule: For a captioned single image, use the available width for the bubble and wrap the caption across the bubble's inner width. Draw the image at its intrinsic size, scaling down as needed to fit the available width and height cap while preserving aspect ratio. Align the image and caption at the leading edge and keep the caption outside the image hit target. An uncaptioned image bubble may shrink to the intrinsic or capped image width. Keep a minimum 44px image target on touch screens without drawing a placeholder behind small images.
+- rule: For a captioned single image, use the available width for the bubble and wrap the caption across the bubble's inner width. Draw the image at its intrinsic size, scaling down as needed to fit the available width and height cap while preserving aspect ratio. Align the image and caption at the leading edge and keep the caption outside the image hit target. An uncaptioned image bubble may shrink to the intrinsic or capped image width. Keep a minimum 44px image target on touch screens without drawing a placeholder behind small images. Use line.message for the caption.
 - states: media-tall, media-wide, media-tiny
-- tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone, height.glass
+- tokens: radius.card, surface.card, size.media-cap, size.media-cap-phone, height.glass, line.message
 - measures: yes
 
 ### CH-15 Chat menu
@@ -350,3 +350,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 12 | 2026-12-23 | Use reading sheets at narrow widths, fold answered permissions, and align the desktop header, Stop control, Coordinator menu and Tasks rows. |
 | 13 | 2026-12-23 | Share desktop panel placement and widths across item viewer, Tasks and helpers. Update the Tasks and helper references and specify how to reorder open tasks. Fold non-command permission input into Details and show a long command wrapping in full. Call the phone menu entry and desktop gauge Session status. Show regular desktop chats with one and two meter columns and fold Coordinator controls when needed. |
 | 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the Session status footer. Specify inline audio playback and caption leading. |
+| 15 | 2026-12-24 | Message line spacing changed from 1.42 to 1.6. The frames already showed 1.6. Specify inline pill padding and the 58px iPhone header, including its 6px top and 8px bottom padding. |
