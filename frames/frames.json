@@ -1814,8 +1814,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "54cd1de6ac1f15613b270ddcd54ac70f4357a9aa9822d1a60cfa50e60a8e6a57",
-   "baseline_sha256": "1a0edd0f8eb000cbeea6b02ee557059e309852c4e91f928b344a7dc7dcb8eba8"
+   "sha256": "a1a41ae363fbcd8f07651d96d8e60710e81b13777d43f28975f4397087d44094"
   },
   "chat/audio--iphone--dark.png": {
    "screen": "chat",
@@ -1824,8 +1823,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "6eb08dc9ccea7fb38df0b6296981749379c1a0a2833cbf25c85c7ae6bc06189c",
-   "baseline_sha256": "1eaa0e1c0e38d8775e08dccd9ad7afb1b66ba950408250e45fdcd4656729d0aa"
+   "sha256": "a2efc4e9f5576a9dece6f69d7863cb71e115a25bb3d0dac9e48f2cc62f6e60eb"
   },
   "chat/audio--mac--light.png": {
    "screen": "chat",
@@ -2106,8 +2104,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "fba03d427250f41489ba483bc42b4d942c583d80aa779981fd8c91fc179cd45c",
-   "baseline_sha256": "acb3560426f46a65e77736dbf7396e36110ffdc3b1c7ed479d9202300bde6c40"
+   "sha256": "06496b9b8fd57c25afa7564e65c125f762015d129cc6c755e15bfaa22624d843"
   },
   "settings/coordinator--iphone--dark.png": {
    "screen": "settings",
@@ -2116,8 +2113,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "0fd26360f9d1c12893ac299e6b9dcf0894cee7ee523f9537ff8484c8ef4ff8fd",
-   "baseline_sha256": "3aa1882eb31969197222a7b6c707a7f00dd97838468a1333827447ab511c0521"
+   "sha256": "6c360da040f3397c100db3b30e5cc789b2109c1023f5f12147598540aa245102"
   },
   "settings/coordinator--mac--light.png": {
    "screen": "settings",
@@ -2126,8 +2122,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e9d8a96559c83ba2e452b90f9d3bd607ba887a866a47e0b4799bc93a28a9460c",
-   "baseline_sha256": "c351c28c2f9b7438607d888cf6380aa2932516bacc441d2e9405d08dab2e63f9"
+   "sha256": "ef7424d1f8bebbe6d20e8c700183d58a9390c4d85fe3dce72c89c5f4c3aac64d"
   },
   "settings/coordinator--mac--dark.png": {
    "screen": "settings",
@@ -2136,8 +2131,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "3ad2e9133e8251b830d8f1baa411c163bdda2437a6ce4ee96d7000f3511256b9",
-   "baseline_sha256": "2b3d76a89dedb22e87cde3a9fecadbd6548f6d590f1e623a51333ec5fdd26195"
+   "sha256": "530879813d7f62108860a33e6660dd8d94a7c015616806f511f95d21d677ed65"
   },
   "settings/coordinator--web--light.png": {
    "screen": "settings",
@@ -2146,8 +2140,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "ba974e81480d8e5fe87550b88632637ba657447559b6efe2d4a624a3b5124772",
-   "baseline_sha256": "9e9922d803bcfe69aafedd3d9015f821821177a3ca442f28b800f91ec271ec53"
+   "sha256": "6c506bf0a4a3ec19260df8b2a4830de4fffb99e4a7105a82d1ee0304f13f6ca0"
   },
   "settings/coordinator--web--dark.png": {
    "screen": "settings",
@@ -2156,8 +2149,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "48f038444200f499a94e09bd8d5e4735cb692d0b143109084cfd626c1ca25feb",
-   "baseline_sha256": "83a4fc12c97a8ca769a90fc27e6d5166a6d819f76e3d61c8e6ad0ac2808dc41e"
+   "sha256": "d4a780a0527d74ab2ac4a032072d186cb9541a20e9e7aae88591acb1cb3158ad"
   },
   "chat/file-excerpts--iphone--light.png": {
    "screen": "chat",

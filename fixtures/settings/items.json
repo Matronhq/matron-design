@@ -258,7 +258,7 @@
   ],
   "coordinator": [
    {
-    "text": "Coordinator conversation\nRelease desk\nChange…\nClear\nLet the Coordinator approve chats and spawns\nEach request it answers says so on its card, with the reason.\nLet the Coordinator approve file transfers\nFiles it had another session send. Flagged files, user-only boxes and its own sends stay yours.\nAuto-approve spawns and chat invites I ask for\nA sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
+    "text": "Coordinator conversation\nRelease desk\nChange…\nClear\nLet the Coordinator approve chats and spawns\nEach request it answers says so on its card, with the reason.\nLet the Coordinator approve file transfers\nFiles it had another session send. Flagged files, user-only boxes and its own sends stay yours.\nLet the Coordinator approve file transfers between my own boxes\nFiles between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.\nAuto-approve spawns and chat invites I ask for\nA sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
     "status": "",
     "label": "",
     "answered": false,
@@ -273,6 +273,13 @@
    },
    {
     "text": "Routines\nRoutines…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Picture\nChoose…",
     "status": "",
     "label": "",
     "answered": false,
