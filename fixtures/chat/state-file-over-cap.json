@@ -1194,7 +1194,7 @@
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
@@ -1203,12 +1203,13 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1284,7 +1285,7 @@
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
@@ -1304,7 +1305,7 @@
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
@@ -1313,12 +1314,13 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1394,7 +1396,7 @@
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
