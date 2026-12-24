@@ -9,21 +9,16 @@
  },
  "visible": {
   "iphone-light": [
-   "9:41",
-   "5G 87%",
    "Release desk",
    "build-1",
-   "Agent A · high",
-   "#293",
+   "#293 Ship 0.14 to the test group",
    "1",
    "SUMMARY",
    "0.14 is archived and with the internal testers: 6 of 6 installed, no crashes in 2 hours.",
    "Today",
    "C",
    "Coordinator · 10:40",
-   "",
    "Send the two music options when ready.",
-   "",
    "track-",
    "a.mp3",
    "0:12 · 96 KB",
@@ -47,7 +42,7 @@
    "+1",
    "Five views",
    "▶",
-   "0:04",
+   "212 KB",
    "Motion study · four seconds.",
    "▶",
    "9 MB",
@@ -72,24 +67,20 @@
    "212 KB",
    "▶",
    "motion-full.mp4",
-   "9 MB"
+   "9 MB",
+   "Sent · Jump to latest"
   ],
   "iphone-dark": [
-   "9:41",
-   "5G 87%",
    "Release desk",
    "build-1",
-   "Agent A · high",
-   "#293",
+   "#293 Ship 0.14 to the test group",
    "1",
    "SUMMARY",
    "0.14 is archived and with the internal testers: 6 of 6 installed, no crashes in 2 hours.",
    "Today",
    "C",
    "Coordinator · 10:40",
-   "",
    "Send the two music options when ready.",
-   "",
    "track-",
    "a.mp3",
    "0:12 · 96 KB",
@@ -113,7 +104,7 @@
    "+1",
    "Five views",
    "▶",
-   "0:04",
+   "212 KB",
    "Motion study · four seconds.",
    "▶",
    "9 MB",
@@ -138,7 +129,8 @@
    "212 KB",
    "▶",
    "motion-full.mp4",
-   "9 MB"
+   "9 MB",
+   "Sent · Jump to latest"
   ],
   "mac-light": [
    "2",
@@ -1048,7 +1040,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1075,7 +1067,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1084,7 +1076,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n212 KB\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1093,7 +1085,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,

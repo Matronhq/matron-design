@@ -69,13 +69,13 @@
     }
    },
    {
-    "text": "O\nAgent A · 10:42\nRelease readiness\n\nThe build is ready for verification. The remaining work is documented in #274 and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide.",
+    "text": "O\nAgent A · 10:42\nRelease readiness\n\nThe build is ready for verification. The remaining work is documented in \n#274 Send 0.14 to the external… and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
      "author": "O\nAgent A · 10:42",
-     "body": "Release readiness\n\nThe build is ready for verification. The remaining work is documented in #274 and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide."
+     "body": "Release readiness\n\nThe build is ready for verification. The remaining work is documented in \n#274 Send 0.14 to the external… and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide."
     }
    },
    {
@@ -190,7 +190,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -211,7 +211,7 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Needs you"
     }
@@ -220,7 +220,7 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Needs you"
     }
@@ -679,16 +679,16 @@
     "parts": {}
    },
    {
-    "text": "Replied\n#109\nClosed",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nClosed\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Closed"
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -709,7 +709,7 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Needs you"
     }
@@ -718,7 +718,7 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Needs you"
     }
@@ -807,7 +807,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -834,7 +834,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -843,7 +843,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n0:04\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -852,7 +852,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -909,7 +909,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -936,7 +936,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -945,7 +945,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n212 KB\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -954,7 +954,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1011,7 +1011,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1038,7 +1038,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1047,7 +1047,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n0:04\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1056,7 +1056,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1113,7 +1113,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1140,7 +1140,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1149,7 +1149,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n0:04\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1158,7 +1158,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1215,7 +1215,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1242,7 +1242,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1251,7 +1251,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n0:04\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1260,7 +1260,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1317,7 +1317,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1344,7 +1344,7 @@
     }
    },
    {
-    "text": "+1\nFive views",
+    "text": "+1\n\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1353,7 +1353,7 @@
     }
    },
    {
-    "text": "▶\n212 KB\nMotion study · four seconds.",
+    "text": "▶\n212 KB\n\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1362,7 +1362,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\nMotion and matching still.",
+    "text": "▶\n9 MB\n\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1373,30 +1373,31 @@
   ],
   "files": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPROJECT REPORT\nProject overview\n\nQuarterly review · Draft\n\nSummary\n\nMilestones and budget remain on track.\n\n1",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPROJECT REPORT\nProject overview\n\nQuarterly review · Draft\n\nSummary\n\nMilestones and budget remain on track.\n\n1",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1405,7 +1406,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1414,7 +1415,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1423,7 +1424,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1432,7 +1433,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1441,7 +1442,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1450,7 +1451,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1459,7 +1460,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1468,45 +1469,46 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
     }
    }
   ],
   "file-excerpts": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1515,7 +1517,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1524,7 +1526,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1533,7 +1535,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1542,7 +1544,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1551,7 +1553,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1560,7 +1562,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1569,7 +1571,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1578,16 +1580,16 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
     }
    },
    {
@@ -1602,30 +1604,31 @@
   ],
   "file-badges": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1634,7 +1637,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1643,7 +1646,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1652,7 +1655,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1661,7 +1664,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1670,7 +1673,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1679,7 +1682,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1688,7 +1691,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1697,45 +1700,46 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
     }
    }
   ],
   "file-over-cap": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1744,7 +1748,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1753,7 +1757,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1762,7 +1766,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1771,7 +1775,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1780,7 +1784,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1789,7 +1793,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1798,7 +1802,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1807,16 +1811,16 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
     }
    }
   ],
@@ -1831,7 +1835,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1852,7 +1856,7 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Needs you"
     }
@@ -1861,7 +1865,7 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": true,
+    "answered": false,
     "parts": {
      "status": "Needs you"
     }
@@ -2449,12 +2453,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
+    "text": "O\nAgent A · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:02",
+     "author": "O\nAgent A · 10:02",
      "body": "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise."
     }
    },
@@ -2468,12 +2472,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
+    "text": "O\nAgent A · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:04",
+     "author": "O\nAgent A · 10:04",
      "body": "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed."
     }
    },
@@ -2487,22 +2491,22 @@
     }
    },
    {
-    "text": "O\nOpus · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
+    "text": "O\nAgent A · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:06",
+     "author": "O\nAgent A · 10:06",
      "body": "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden."
     }
    },
    {
-    "text": "Open the app in a background tab for 30 minutes and list every timer that still fires.",
+    "text": "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "body": "Open the app in a background tab for 30 minutes and list every timer that still fires."
+     "body": "Open the app in a hidden tab for 30 minutes and list every timer that still fires."
     }
    },
    {
@@ -2536,12 +2540,12 @@
     "parts": {}
    },
    {
-    "text": "O\nOpus · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
+    "text": "O\nAgent A · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:20",
+     "author": "O\nAgent A · 10:20",
      "body": "Recording started. I will profile the tab and compare with the visible baseline."
     }
    },
@@ -2555,12 +2559,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:21\n\nUnderstood. Web only.",
+    "text": "O\nAgent A · 10:21\n\nUnderstood. Web only.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:21",
+     "author": "O\nAgent A · 10:21",
      "body": "Understood. Web only."
     }
    },
@@ -2607,7 +2611,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:34",
+     "author": "OAgent A · 10:34",
      "body": "Thirty minutes done. 41 wakeups a minute while hidden."
     }
    },
@@ -2621,12 +2625,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
+    "text": "O\nAgent A · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:36",
+     "author": "O\nAgent A · 10:36",
      "body": "Three sources: the heartbeat timer, a polling loop and one animation frame loop."
     }
    },
@@ -2659,7 +2663,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:38",
+     "author": "OAgent A · 10:38",
      "body": "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5."
     }
    },
@@ -2673,12 +2677,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
+    "text": "O\nAgent A · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:38",
+     "author": "O\nAgent A · 10:38",
      "body": "Roughly 2 percent of battery an hour in the background, from the poll loop alone."
     }
    },
@@ -2692,12 +2696,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
+    "text": "O\nAgent A · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:39",
+     "author": "O\nAgent A · 10:39",
      "body": "Backing off to one request a minute while the tab is hidden."
     }
    },
@@ -2760,6 +2764,13 @@
     "parts": {}
    },
    {
+    "text": "MD\nrelease-\nnotes.md\n2.1 KB · 4 lines\n# Release notes 0.14\nHidden tabs now poll once a minute, and restarts keep queued turns.\n- Settings icon no longer cropped\n- Faster reconnect after sleep",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
     "text": "Where are we on background-tab trace?",
     "status": "",
     "label": "",
@@ -2769,12 +2780,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
+    "text": "O\nAgent A · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:42",
+     "author": "O\nAgent A · 10:42",
      "body": "Wakeups are down to 12 a minute. One animation still fires."
     }
    },
@@ -2827,12 +2838,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
+    "text": "O\nAgent A · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:02",
+     "author": "O\nAgent A · 10:02",
      "body": "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise."
     }
    },
@@ -2846,12 +2857,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
+    "text": "O\nAgent A · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:04",
+     "author": "O\nAgent A · 10:04",
      "body": "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed."
     }
    },
@@ -2865,22 +2876,22 @@
     }
    },
    {
-    "text": "O\nOpus · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
+    "text": "O\nAgent A · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:06",
+     "author": "O\nAgent A · 10:06",
      "body": "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden."
     }
    },
    {
-    "text": "Open the app in a background tab for 30 minutes and list every timer that still fires.",
+    "text": "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "body": "Open the app in a background tab for 30 minutes and list every timer that still fires."
+     "body": "Open the app in a hidden tab for 30 minutes and list every timer that still fires."
     }
    },
    {
@@ -2914,12 +2925,12 @@
     "parts": {}
    },
    {
-    "text": "O\nOpus · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
+    "text": "O\nAgent A · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:20",
+     "author": "O\nAgent A · 10:20",
      "body": "Recording started. I will profile the tab and compare with the visible baseline."
     }
    },
@@ -2933,12 +2944,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:21\n\nUnderstood. Web only.",
+    "text": "O\nAgent A · 10:21\n\nUnderstood. Web only.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:21",
+     "author": "O\nAgent A · 10:21",
      "body": "Understood. Web only."
     }
    },
@@ -2985,7 +2996,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:34",
+     "author": "OAgent A · 10:34",
      "body": "Thirty minutes done. 41 wakeups a minute while hidden."
     }
    },
@@ -2999,12 +3010,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
+    "text": "O\nAgent A · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:36",
+     "author": "O\nAgent A · 10:36",
      "body": "Three sources: the heartbeat timer, a polling loop and one animation frame loop."
     }
    },
@@ -3037,7 +3048,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:38",
+     "author": "OAgent A · 10:38",
      "body": "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5."
     }
    },
@@ -3051,12 +3062,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
+    "text": "O\nAgent A · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:38",
+     "author": "O\nAgent A · 10:38",
      "body": "Roughly 2 percent of battery an hour in the background, from the poll loop alone."
     }
    },
@@ -3070,12 +3081,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
+    "text": "O\nAgent A · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:39",
+     "author": "O\nAgent A · 10:39",
      "body": "Backing off to one request a minute while the tab is hidden."
     }
    },
@@ -3138,6 +3149,13 @@
     "parts": {}
    },
    {
+    "text": "MD\nrelease-\nnotes.md\n2.1 KB · 4 lines\n# Release notes 0.14\nHidden tabs now poll once a minute, and restarts keep queued turns.\n- Settings icon no longer cropped\n- Faster reconnect after sleep",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
     "text": "Where are we on background-tab trace?",
     "status": "",
     "label": "",
@@ -3147,12 +3165,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
+    "text": "O\nAgent A · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:42",
+     "author": "O\nAgent A · 10:42",
      "body": "Wakeups are down to 12 a minute. One animation still fires."
     }
    },
@@ -3194,12 +3212,12 @@
     "parts": {}
    },
    {
-    "text": "Run the full suite on dev1 and report failures.",
+    "text": "Run the full suite on build-2 and report failures.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "body": "Run the full suite on dev1 and report failures."
+     "body": "Run the full suite on build-2 and report failures."
     }
    },
    {
@@ -3233,12 +3251,12 @@
     "parts": {}
    },
    {
-    "text": "C\nCodex · 10:41\n214 tests passed so far. The journal tests are still running.",
+    "text": "C\nAgent B · 10:41\n214 tests passed so far. The journal tests are still running.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "Codex · 10:41",
+     "author": "Agent B · 10:41",
      "body": "214 tests passed so far. The journal tests are still running."
     }
    }
@@ -3319,7 +3337,7 @@
   ],
   "jump-sent": [
    {
-    "text": "Background-tab trace\nbuild-1\n#214",
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
     "status": "",
     "label": "",
     "answered": false,
@@ -3335,7 +3353,7 @@
   ],
   "message-actions": [
    {
-    "text": "Background-tab trace\nbuild-1\n#214",
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
     "status": "",
     "label": "",
     "answered": false,

@@ -9,7 +9,7 @@
  },
  "visible": {
   "iphone-light": [
-   "Release",
+   "Release desk",
    "build-1",
    "#293 Ship 0.14 to the test group",
    "1",
@@ -179,7 +179,7 @@
    "build-1"
   ],
   "iphone-dark": [
-   "Release",
+   "Release desk",
    "build-1",
    "#293 Ship 0.14 to the test group",
    "1",

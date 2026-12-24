@@ -11,7 +11,7 @@
   "iphone-light": [
    "Background-tab trace",
    "build-1",
-   "#214",
+   "#214 Fix background-tab battery drain",
    "SUMMARY",
    "Tracing every timer that still fires in a hidden tab; web only.",
    "Today",
@@ -67,7 +67,7 @@
   "iphone-dark": [
    "Background-tab trace",
    "build-1",
-   "#214",
+   "#214 Fix background-tab battery drain",
    "SUMMARY",
    "Tracing every timer that still fires in a hidden tab; web only.",
    "Today",
@@ -922,7 +922,7 @@
  "elements": {
   "iphone": [
    {
-    "text": "Background-tab trace\nbuild-1\n#214",
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
     "status": "",
     "label": "",
     "answered": false,
