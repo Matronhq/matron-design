@@ -107,6 +107,15 @@
      "author": "OAgent A · 10:42",
      "body": "Quick summary\nStatus\tCount\nPassed\t12\nPending\t2\nDevice matrix\nDevice\tBuild\tLaunch\tSync\tQueue\tTheme\tNotes\tResult\nMac\t412\tPass\tPass\tPass\tLight\tStable\tReady\niPhone\t412\tPass\tPass\tPass\tDark\tStable\tReady\nWeb\t412\tPass\tPending\tPass\tLight\tRetest\tPending\n\nThe matrix can be scrolled horizontally without moving the conversation."
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "reply": [
@@ -859,6 +868,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "media-three": [
@@ -960,6 +978,15 @@
     "answered": false,
     "parts": {
      "author": "CCoordinator · 11:02"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -1063,6 +1090,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "video": [
@@ -1164,6 +1200,15 @@
     "answered": false,
     "parts": {
      "author": "CCoordinator · 11:02"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -1267,6 +1312,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "audio": [
@@ -1369,6 +1423,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "files": [
@@ -1391,12 +1454,12 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12",
+     "author": "A\nReviewer · 10:12",
      "body": "Random pick: docs/notes.md"
     }
    },
@@ -1480,6 +1543,15 @@
     "parts": {
      "author": "AReviewer · 10:21"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "file-excerpts": [
@@ -1502,12 +1574,12 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12",
+     "author": "A\nReviewer · 10:12",
      "body": "Random pick: docs/notes.md"
     }
    },
@@ -1591,6 +1663,15 @@
     "parts": {
      "author": "AReviewer · 10:21"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "file-badges": [
@@ -1613,12 +1694,12 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12",
+     "author": "A\nReviewer · 10:12",
      "body": "Random pick: docs/notes.md"
     }
    },
@@ -1702,6 +1783,15 @@
     "parts": {
      "author": "AReviewer · 10:21"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "file-over-cap": [
@@ -1724,12 +1814,12 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12",
+     "author": "A\nReviewer · 10:12",
      "body": "Random pick: docs/notes.md"
     }
    },
@@ -1812,6 +1902,15 @@
     "answered": false,
     "parts": {
      "author": "AReviewer · 10:21"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -2125,6 +2224,15 @@
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "events-expanded": [
@@ -2215,6 +2323,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "events-running": [
@@ -2271,6 +2388,15 @@
     "parts": {
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -2374,6 +2500,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "subagents": [
@@ -3256,6 +3391,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "coordinator-menu": [
@@ -3272,6 +3416,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "helpers-menu": [

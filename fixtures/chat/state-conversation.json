@@ -1031,6 +1031,15 @@
      "author": "OAgent A · 10:42",
      "body": "Quick summary\nStatus\tCount\nPassed\t12\nPending\t2\nDevice matrix\nDevice\tBuild\tLaunch\tSync\tQueue\tTheme\tNotes\tResult\nMac\t412\tPass\tPass\tPass\tLight\tStable\tReady\niPhone\t412\tPass\tPass\tPass\tDark\tStable\tReady\nWeb\t412\tPass\tPending\tPass\tLight\tRetest\tPending\n\nThe matrix can be scrolled horizontally without moving the conversation."
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [
