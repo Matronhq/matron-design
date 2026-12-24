@@ -1984,7 +1984,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "06496b9b8fd57c25afa7564e65c125f762015d129cc6c755e15bfaa22624d843"
+   "sha256": "faaf5279604ec8ba38856b57d0836b479cf444714a856939a51cb54faef527f2"
   },
   "settings/coordinator--iphone--dark.png": {
    "screen": "settings",
@@ -1993,7 +1993,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "6c360da040f3397c100db3b30e5cc789b2109c1023f5f12147598540aa245102"
+   "sha256": "1008d44dc4d215f012046b6b7bc5024ccad97f1db2ce31eb4fbdf8939ae7975c"
   },
   "settings/coordinator--mac--light.png": {
    "screen": "settings",
@@ -5253,7 +5253,7 @@
     "coordinator": {
      "description": "Independent own-box transfer switch",
      "flags": "screen=settings&setg=Coordinator&setsub=Coordinator",
-     "action": "Show Coordinator with its account approval key enrolled"
+     "action": "Show Coordinator with its account approval key enrolled. On iPhone use the standard Settings phone shell with chrome on, scroll 40 px and wait for the scroll indicator to fade."
     },
     "people": {
      "flags": "screen=settings&setg=People&setsub=People",
