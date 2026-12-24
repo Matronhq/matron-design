@@ -1,14 +1,14 @@
 ---
 screen: for-you
-rev: 2
-prototype_build: 500e361a89bf983bec2cec1a71faf5a666b0134b3688ac0723a2404e44b21500
+rev: 8
+prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
 platforms: iphone, mac, web
-uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu
+uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer, browser-passkey
 ---
 
 # For you
 
-The list of items that need the user, with a quick action on each row. On iPhone a row opens the item as a pushed page. On Mac and web the list is a column and the selected row's item shows in the pane beside it. The item detail has its own spec later; here only the list, its header, tabs, search, empty state and row menu are specified.
+The list of items that need the user, with a quick action on each row. On iPhone a row opens the item as a pushed page. On Mac and web the list is a column and the selected row's item shows in the pane beside it. The list and detail share the item fixtures.
 
 Lengths are px on web and points on Apple. Colours are role names from `tokens/tokens.json`. Every measurable number below is also in `frames/metrics.json` under the same rule id.
 
@@ -24,11 +24,14 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | detail-question | state-detail-question.json | iphone, mac, web | light, dark | a question item opened |
 | row-menu | state-row-menu.json | mac, web | light, dark | context menu on a row |
 | no-recommendation | state-no-recommendation.json | iphone, mac, web | light, dark | a question with no recommended option |
+| tabs-more | state-tabs-more.json | mac, web | light, dark | More menu on a narrowed list pane |
+| passkey-ready | state-passkey-ready.json | web | light, dark | Answer a protected question with a browser passkey |
+| passkey-failed | state-passkey-failed.json | web | light, dark | Retry after a browser passkey prompt closes |
 
 ## Rules
 
 ### FY-1 Header
-- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone title is fixed at 28 bold and never collapses; Mac and web use 20 semibold.
+- rule: The title reads "For you". A round count badge follows it, 8 after the title, showing how many items need the user. No words next to the count. iPhone uses a fixed 28 bold title and centres the badge vertically against the title. Mac and web use a 20 semibold title and align the badge to the title's text baseline. The Mac and web Back and Forward arrows stay fixed at the right of the list header.
 - states: list, list-done, list-spare
 - tokens: type.root-title, type.page, badge.needs-you, badge.header-width, badge.header-height, surface.page, text.primary, space.4
 - pairs: text.primary/surface.page, surface.page/badge.needs-you
@@ -48,7 +51,7 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-4 Row skeleton
-- rule: A row is three lines with 2 between them: title and time, latest message, meta. Padding 6 top and bottom, 12 left and right. The row button sits in the right column across lines 2 and 3.
+- rule: A row is three lines with 2 between them: title and time, latest message, meta. Padding 6 top and bottom, 12 left and right. The row button sits in the right column across lines 2 and 3. For you, Tasks and mission rows omit image previews.
 - states: list, list-done, list-spare
 - tokens: space.1, space.3, space.6
 - measures: yes
@@ -86,15 +89,15 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - measures: yes
 
 ### FY-10 Row button
-- rule: One 24 high button with 12 text, medium weight, 10 side padding. Its label is the recommended option for a question, "Approve" for an approval, "Seen" for a notice. Tasks and decisions without listed options show no row button. Closed and spare rows show none. Never two buttons in a row.
+- rule: A question or decision row shows its title, latest message and meta line, without a recommended-option button. A weighty choice like Merge is decided from the opened question, not in one tap on the row. Approvals and notices retain at most one 24-high button (Approve or Seen), with 12 text, medium weight and 10 side padding. Tasks, closed and spare rows show none.
 - states: list, list-done, list-spare
 - tokens: height.pill, radius.button, type.meta, space.5, space.6
 - measures: yes
 
 ### FY-11 Button emphasis
-- rule: The recommended action is the one filled button (accent fill, on-accent text). The recommendation is the `recommended_index` of an item that carries a list of options (questions and decisions); the default is the first option. A null `recommended_index` on such an item means no recommendation, so every button on it is an outline, and a row then shows its first option as an outline: surface fill, accent text, 1 accent border. Approvals and notices carry no option list and no recommendation: their single button (Approve, Seen) is always filled. Nothing else in a row is ever filled.
-- states: list, no-recommendation
-- tokens: accent.fill, accent.on, surface.card, border.hair
+- rule: Approve on approval cards and Seen on notice cards use solid `accent.fill` with `accent.on` text. Questions and decisions show options in the opened detail. Only the chosen answer uses the solid accent style. The agent can name one label from `actions` as `recommended_action` and supply an optional `recommended_reason`, shown as one line under the buttons. The reason line is not drawn in these reference frames. While unchosen, the recommended option uses `color-mix(in srgb, <accent> 14%, transparent)` with `text.action.accent` as the accent. The border is 1px in the same accent with `box-shadow: inset 0 0 0 1px <accent>`. The label uses the same accent at weight 600. Hover raises the tint to 22%. All other unchosen options use the standard outline. With no recommendation, every available answer option uses the standard outline. Fixtures record the named option's zero-based index as `recommended_index`, or null when the agent names none.
+- states: list, detail-question, no-recommendation
+- tokens: accent.fill, accent.on, text.action.accent, surface.card, border.hair, weight.semibold
 - pairs: accent.on/accent.fill, accent.fill/surface.card
 - measures: yes
 
@@ -134,9 +137,33 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - OP-1 In the empty state the prototype header badge still reads 13 while the tab counts read 0. The rule says the badge equals the Needs you count, so native shows 0 or hides it.
 - OP-2 Closed: the values that had no token now do: size.glyph (18), radius.button (8), radius.field (11), badge.header-width and badge.header-height (27 by 22), height.list-tab-phone (40) and height.list-tab (37.2 on Mac and web), and opacity.disabled (0.45).
 - OP-3 iPhone latest message uses text.secondary; Mac and web use text.tertiary. Confirm the split is intended.
-- OP-4 The alert edge and the recommended-action field are small open tweaks, signed off when seen (see protocol/needs.md).
+- OP-4 The alert edge is open (see protocol/needs.md).
 - OP-5 In light, text.secondary and text.tertiary have the same value; they differ in dark. Decide whether light gets two values; until then native may use either in light.
 - OP-6 The row time is the age since the item was filed, as the prototype shows. An item with replies has a more recent last message (item 106 was filed 14 min ago and last answered 6 min ago); confirm whether the app should show the filing age or the latest-activity age.
+
+### FY-17 Item detail header
+- rule: Keep “#N · Kind” together on one line. The originating chat link ellipsizes first. On iPhone and in narrow desktop panes, collapse the kind word to its icon and keep the number. Use equal padding above and below the header, 6px on iPhone and 14px on desktop.
+- states: detail-question
+- tokens: space.1, space.3, space.6, type.meta
+- measures: yes
+
+### FY-18 Tab overflow
+- rule: Move tabs that do not fit into More. Keep the selected tab visible after a switch, including when selected from More.
+- states: tabs-more
+- tokens: height.list-tab, height.list-tab-phone
+- measures: yes
+
+### FY-19 Item replies
+- rule: Save unsent reply text per item across navigation and reload for up to 14 days after the last edit. Clear it when the user empties the field or sends the reply successfully. On opening or reopening an item with replies, start at the latest activity. Keep the user’s reading position while that item stays open.
+- states: detail-question
+- tokens: type.body
+- measures: no
+
+### FY-20 Approval key
+- rule: Open protected answers in item detail. On web, an enrolled browser passkey can confirm an answer when every option requires the approval key. Disable the answer buttons while the passkey prompt is open. If confirmation fails or is cancelled, keep the item open and the choices available, and explain that no answer was sent. After success, show the chosen answer and keep the item open. Without an enrolled passkey, direct the user to iPhone or Mac and point to Account settings for setup. Approve-only consent still uses device approval and permits Decline in the browser. iPhone and Mac confirm with their device approval keys.
+- states: passkey-ready, passkey-failed
+- tokens: type.meta, text.secondary, status.failed, accent.fill
+- measures: yes
 
 ## Rev log
 
@@ -144,3 +171,9 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 |---|---|---|
 | 1 | 2026-12-03 | First cut from the prototype build named above |
 | 2 | 2026-12-04 | New build: the mission chip joins the meta line (FY-9, four new measures); OP-2 closed with the new tokens; the row menu leaves approvals open (FY-15); the box palette. Frames re-rendered; rows and other measures unchanged apart from the chip; iPhone: question detail is a pushed page, so the tab bar hides there, as on other pushed pages today. This does not settle the open app-shell question about the tab bar on pushed pages. |
+| 3 | 2026-12-09 | Removed OWNER from the detail panel (our new-look build: origin and sessions identify the context); Chats badge 90 → 7 (updated mock unread count); question rows no longer show recommended-option buttons (FY-10: weighty choices are made in detail), freeing text width; detail CSV table previews restored to match CH-11. Release remains R (mock identity, not a layout requirement); For you arrows remain in the list header at a fixed position. Three design choices of our new-look build, not upstream behaviour, for the repo owner to decide at merge: (1) Attach uses + because a plain plus reads as “add” for files and media, one glyph for all attachment kinds; (2) browser address shows journal.example/u/you/N because numbered item routes make items linkable and match tracker links (matron.app was a placeholder host; the real link form is `<web host>/u/<name>/N` on each journal's own web host, under the web app's mount path if it is not served at the root); (3) the second agent message is labelled “Load test runner” to show which conversation the comment came from. Wider shell rail (our new-look build: 82px rail); phone tab badges include More, title inset and detail typography follow our new-look shell; approval target stays desktop to match its title, origin and chip. |
+| 4 | 2026-12-14 | Image cards keep the format tag and size above the file name, like the CSV card ("PNG 84 KB"). The iPhone count badge is centred on the title (FY-1). Frames re-rendered from the new build. |
+| 5 | 2026-12-20 | FY-11 gives the unchosen answer named by the agent a tint, stronger outline and semibold accent label. With no recommendation, all unchosen answers use the standard outline. Only the chosen answer is solid. Approve and Seen keep their solid style on approval and notice cards. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |
+| 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
+| 7 | 2026-12-23 | Use the same text-only row for For you, Tasks and mission lists. |
+| 8 | 2026-12-24 | Keep drafts with their items, return to the latest activity on reopen and support browser passkey confirmation. |

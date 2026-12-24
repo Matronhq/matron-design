@@ -1,0 +1,68 @@
+{
+ "kind": "screen-state",
+ "state": "unread-overflow",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "9+"
+  ],
+  "iphone-dark": [
+   "9+"
+  ],
+  "mac-light": [
+   "9+"
+  ],
+  "mac-dark": [
+   "9+"
+  ],
+  "web-light": [
+   "9+"
+  ],
+  "web-dark": [
+   "9+"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "9+",
+    "status": "",
+    "label": "12 unread",
+    "answered": false,
+    "parts": {
+     "unread": "12",
+     "display": "9+"
+    }
+   }
+  ],
+  "mac": [
+   {
+    "text": "9+",
+    "status": "",
+    "label": "12 unread",
+    "answered": false,
+    "parts": {
+     "unread": "12",
+     "display": "9+"
+    }
+   }
+  ],
+  "web": [
+   {
+    "text": "9+",
+    "status": "",
+    "label": "12 unread",
+    "answered": false,
+    "parts": {
+     "unread": "12",
+     "display": "9+"
+    }
+   }
+  ]
+ },
+ "spec_rev": 7
+}

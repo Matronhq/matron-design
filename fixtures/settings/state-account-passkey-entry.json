@@ -1,0 +1,46 @@
+{
+ "kind": "screen-state",
+ "state": "account-passkey-entry",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [],
+  "iphone-dark": [],
+  "mac-light": [],
+  "mac-dark": [],
+  "web-light": [
+   "Approve with a passkey",
+   "Answer questions that need your approval key from this browser, with a passkey. Your iPhone or Mac approves it first.",
+   "Add Passkey…"
+  ],
+  "web-dark": [
+   "Approve with a passkey",
+   "Answer questions that need your approval key from this browser, with a passkey. Your iPhone or Mac approves it first.",
+   "Add Passkey…"
+  ]
+ },
+ "elements": {
+  "iphone": [],
+  "mac": [],
+  "web": [
+   {
+    "text": "Approve with a passkey\nAnswer questions that need your approval key from this browser, with a passkey. Your iPhone or Mac approves it first.\nAdd Passkey…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Add Passkey…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 2
+}

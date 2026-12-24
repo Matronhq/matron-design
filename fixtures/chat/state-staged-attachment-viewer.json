@@ -1,0 +1,92 @@
+{
+ "kind": "screen-state",
+ "state": "staged-attachment-viewer",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "sample-chart.png",
+   "PNG · 3.9 KB",
+   "Remove"
+  ],
+  "iphone-dark": [
+   "sample-chart.png",
+   "PNG · 3.9 KB",
+   "Remove"
+  ],
+  "mac-light": [
+   "sample-chart.png",
+   "PNG · 3.9 KB",
+   "Remove"
+  ],
+  "mac-dark": [
+   "sample-chart.png",
+   "PNG · 3.9 KB",
+   "Remove"
+  ],
+  "web-light": [
+   "sample-chart.png",
+   "PNG · 3.9 KB",
+   "Remove"
+  ],
+  "web-dark": [
+   "sample-chart.png",
+   "PNG · 3.9 KB",
+   "Remove"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "sample-chart.png\nPNG · 3.9 KB\nRemove",
+    "status": "",
+    "label": "Media viewer",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Remove",
+    "status": "",
+    "label": "Remove sample-chart.png from the message",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "sample-chart.png\nPNG · 3.9 KB\nRemove",
+    "status": "",
+    "label": "Media viewer",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Remove",
+    "status": "",
+    "label": "Remove sample-chart.png from the message",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "sample-chart.png\nPNG · 3.9 KB\nRemove",
+    "status": "",
+    "label": "Media viewer",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Remove",
+    "status": "",
+    "label": "Remove sample-chart.png from the message",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

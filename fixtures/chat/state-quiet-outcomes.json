@@ -1,0 +1,143 @@
+{
+ "kind": "screen-state",
+ "state": "quiet-outcomes",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "7 background events: 4 notices, 1 helper request, 2 failures",
+   "11:01",
+   "Shortening the conversation",
+   "11:02",
+   "Compacted the conversation",
+   "11:03",
+   "Picking back up",
+   "11:04",
+   "The session recovered after an error. The sample check can now continue.",
+   "11:05",
+   " Spawn started: Fix the two failed checks",
+   "11:06",
+   " Spawn failed: Review the sample",
+   "11:07",
+   " Spawn declined: Review the sample"
+  ],
+  "iphone-dark": [
+   "7 background events: 4 notices, 1 helper request, 2 failures",
+   "11:01",
+   "Shortening the conversation",
+   "11:02",
+   "Compacted the conversation",
+   "11:03",
+   "Picking back up",
+   "11:04",
+   "The session recovered after an error. The sample check can now continue.",
+   "11:05",
+   " Spawn started: Fix the two failed checks",
+   "11:06",
+   " Spawn failed: Review the sample",
+   "11:07",
+   " Spawn declined: Review the sample"
+  ],
+  "mac-light": [
+   "7 background events: 4 notices, 1 helper request, 2 failures",
+   "11:01",
+   "Shortening the conversation",
+   "11:02",
+   "Compacted the conversation",
+   "11:03",
+   "Picking back up",
+   "11:04",
+   "The session recovered after an error. The sample check can now continue.",
+   "11:05",
+   " Spawn started: Fix the two failed checks",
+   "11:06",
+   " Spawn failed: Review the sample",
+   "11:07",
+   " Spawn declined: Review the sample"
+  ],
+  "mac-dark": [
+   "7 background events: 4 notices, 1 helper request, 2 failures",
+   "11:01",
+   "Shortening the conversation",
+   "11:02",
+   "Compacted the conversation",
+   "11:03",
+   "Picking back up",
+   "11:04",
+   "The session recovered after an error. The sample check can now continue.",
+   "11:05",
+   " Spawn started: Fix the two failed checks",
+   "11:06",
+   " Spawn failed: Review the sample",
+   "11:07",
+   " Spawn declined: Review the sample"
+  ],
+  "web-light": [
+   "7 background events: 4 notices, 1 helper request, 2 failures",
+   "11:01",
+   "Shortening the conversation",
+   "11:02",
+   "Compacted the conversation",
+   "11:03",
+   "Picking back up",
+   "11:04",
+   "The session recovered after an error. The sample check can now continue.",
+   "11:05",
+   " Spawn started: Fix the two failed checks",
+   "11:06",
+   " Spawn failed: Review the sample",
+   "11:07",
+   " Spawn declined: Review the sample"
+  ],
+  "web-dark": [
+   "7 background events: 4 notices, 1 helper request, 2 failures",
+   "11:01",
+   "Shortening the conversation",
+   "11:02",
+   "Compacted the conversation",
+   "11:03",
+   "Picking back up",
+   "11:04",
+   "The session recovered after an error. The sample check can now continue.",
+   "11:05",
+   " Spawn started: Fix the two failed checks",
+   "11:06",
+   " Spawn failed: Review the sample",
+   "11:07",
+   " Spawn declined: Review the sample"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "7 background events: 4 notices, 1 helper request, 2 failures\n11:01\n11:01\nShortening the conversation\n11:02\nCompacted the conversation\n11:03\nPicking back up\n11:04\nThe session recovered after an error. The sample check can now continue.\n11:05\n Spawn started: Fix the two failed checks\n11:06\n Spawn failed: Review the sample\n11:07\n Spawn declined: Review the sample",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "7 background events: 4 notices, 1 helper request, 2 failures\n11:01\n11:01\nShortening the conversation\n11:02\nCompacted the conversation\n11:03\nPicking back up\n11:04\nThe session recovered after an error. The sample check can now continue.\n11:05\n Spawn started: Fix the two failed checks\n11:06\n Spawn failed: Review the sample\n11:07\n Spawn declined: Review the sample",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "7 background events: 4 notices, 1 helper request, 2 failures\n11:01\n11:01\nShortening the conversation\n11:02\nCompacted the conversation\n11:03\nPicking back up\n11:04\nThe session recovered after an error. The sample check can now continue.\n11:05\n Spawn started: Fix the two failed checks\n11:06\n Spawn failed: Review the sample\n11:07\n Spawn declined: Review the sample",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

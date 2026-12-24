@@ -1,0 +1,59 @@
+{
+ "kind": "screen-state",
+ "state": "quiet-working",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "Waking up for your message"
+  ],
+  "iphone-dark": [
+   "Waking up for your message"
+  ],
+  "mac-light": [
+   "Waking up for your message"
+  ],
+  "mac-dark": [
+   "Waking up for your message"
+  ],
+  "web-light": [
+   "Waking up for your message"
+  ],
+  "web-dark": [
+   "Waking up for your message"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "Waking up for your message",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "Waking up for your message",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "Waking up for your message",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

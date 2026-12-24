@@ -1,0 +1,77 @@
+{
+ "kind": "screen-state",
+ "state": "select-text",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "Reply",
+   "Copy",
+   "Copy as Markdown",
+   "Select text",
+   "View source"
+  ],
+  "iphone-dark": [
+   "Reply",
+   "Copy",
+   "Copy as Markdown",
+   "Select text",
+   "View source"
+  ],
+  "mac-light": [],
+  "mac-dark": [],
+  "web-light": [
+   "Reply",
+   "Copy",
+   "Copy as Markdown",
+   "Select text",
+   "View source"
+  ],
+  "web-dark": [
+   "Reply",
+   "Copy",
+   "Copy as Markdown",
+   "Select text",
+   "View source"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "Reply\nCopy\nCopy as Markdown\nSelect text\nView source",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Select text",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [],
+  "web": [
+   {
+    "text": "Reply\nCopy\nCopy as Markdown\nSelect text\nView source",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Select text",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}

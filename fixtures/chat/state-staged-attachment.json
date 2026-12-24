@@ -1,0 +1,119 @@
+{
+ "kind": "screen-state",
+ "state": "staged-attachment",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [
+   "sample-chart.png",
+   "3.9 KB",
+   "Preview sample-chart.png",
+   "Remove sample-chart.png"
+  ],
+  "iphone-dark": [
+   "sample-chart.png",
+   "3.9 KB",
+   "Preview sample-chart.png",
+   "Remove sample-chart.png"
+  ],
+  "mac-light": [
+   "sample-chart.png",
+   "3.9 KB",
+   "Preview sample-chart.png",
+   "Remove sample-chart.png"
+  ],
+  "mac-dark": [
+   "sample-chart.png",
+   "3.9 KB",
+   "Preview sample-chart.png",
+   "Remove sample-chart.png"
+  ],
+  "web-light": [
+   "sample-chart.png",
+   "3.9 KB",
+   "Preview sample-chart.png",
+   "Remove sample-chart.png"
+  ],
+  "web-dark": [
+   "sample-chart.png",
+   "3.9 KB",
+   "Preview sample-chart.png",
+   "Remove sample-chart.png"
+  ]
+ },
+ "elements": {
+  "iphone": [
+   {
+    "text": "sample-chart.png\n3.9 KB",
+    "status": "",
+    "label": "Image attachment, sample-chart.png, 3.9 KB",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Preview sample-chart.png",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Remove sample-chart.png",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "mac": [
+   {
+    "text": "sample-chart.png\n3.9 KB",
+    "status": "",
+    "label": "Image attachment, sample-chart.png, 3.9 KB",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Preview sample-chart.png",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Remove sample-chart.png",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "web": [
+   {
+    "text": "sample-chart.png\n3.9 KB",
+    "status": "",
+    "label": "Image attachment, sample-chart.png, 3.9 KB",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Preview sample-chart.png",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Remove sample-chart.png",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 14
+}
