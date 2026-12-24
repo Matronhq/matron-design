@@ -979,12 +979,12 @@
       "dark": 520.5
      },
      "mac": {
-      "light": 433.09,
-      "dark": 433.09
+      "light": 465.91,
+      "dark": 465.91
      },
      "web": {
-      "light": 433.09,
-      "dark": 433.09
+      "light": 465.91,
+      "dark": 465.91
      }
     },
     "agent.font-size": {
@@ -1091,12 +1091,12 @@
       "dark": 52.59
      },
      "mac": {
-      "light": 28.45,
-      "dark": 28.45
+      "light": 30.8,
+      "dark": 30.8
      },
      "web": {
-      "light": 28.45,
-      "dark": 28.45
+      "light": 30.8,
+      "dark": 30.8
      }
     },
     "user.font-size": {
@@ -1306,12 +1306,12 @@
       "dark": 85.19
      },
      "mac": {
-      "light": 73.81,
-      "dark": 73.81
+      "light": 83.19,
+      "dark": 83.19
      },
      "web": {
-      "light": 73.81,
-      "dark": 73.81
+      "light": 83.19,
+      "dark": 83.19
      }
     },
     "list.font-size": {
@@ -2100,8 +2100,8 @@
     },
     "header.height": {
      "iphone": {
-      "dark": 52,
-      "light": 52
+      "dark": 58,
+      "light": 58
      },
      "mac": {
       "dark": 61,
@@ -2142,8 +2142,8 @@
     },
     "header.padding-top": {
      "iphone": {
-      "dark": 0,
-      "light": 0
+      "dark": 6,
+      "light": 6
      },
      "mac": {
       "dark": 12,
@@ -2198,8 +2198,8 @@
     },
     "menu.height": {
      "iphone": {
-      "dark": 723,
-      "light": 723
+      "dark": 718,
+      "light": 718
      },
      "mac": {
       "dark": 485.44,
@@ -2377,6 +2377,68 @@
       }
      },
      "meter2.height": {
+      "mac": {
+       "light": 27.28,
+       "dark": 27.28
+      },
+      "web": {
+       "light": 27.28,
+       "dark": 27.28
+      }
+     }
+    },
+    "header-meters-one": {
+     "header.width": {
+      "mac": {
+       "light": 923,
+       "dark": 923
+      },
+      "web": {
+       "light": 923,
+       "dark": 923
+      }
+     },
+     "header.height": {
+      "mac": {
+       "light": 69,
+       "dark": 69
+      },
+      "web": {
+       "light": 69,
+       "dark": 69
+      }
+     },
+     "gauge.width": {
+      "mac": {
+       "light": 32,
+       "dark": 32
+      },
+      "web": {
+       "light": 32,
+       "dark": 32
+      }
+     },
+     "gauge.height": {
+      "mac": {
+       "light": 32,
+       "dark": 32
+      },
+      "web": {
+       "light": 32,
+       "dark": 32
+      }
+     },
+     "meter1.width": {
+      "mac": {
+       "light": 119,
+       "dark": 119
+      },
+      "web": {
+       "light": 119,
+       "dark": 119
+      }
+     },
+     "meter1.height": {
       "mac": {
        "light": 27.28,
        "dark": 27.28
@@ -4472,12 +4534,12 @@
       "dark": 315
      },
      "mac": {
-      "light": 353.94,
-      "dark": 353.94
+      "light": 355.05,
+      "dark": 355.05
      },
      "web": {
-      "light": 353.94,
-      "dark": 353.94
+      "light": 355.05,
+      "dark": 355.05
      }
     },
     "card.font-size": {
@@ -5649,12 +5711,12 @@
       "dark": 294.38
      },
      "mac": {
-      "light": 356.19,
-      "dark": 356.19
+      "light": 392.8,
+      "dark": 392.8
      },
      "web": {
-      "light": 356.19,
-      "dark": 356.19
+      "light": 392.8,
+      "dark": 392.8
      }
     },
     "card.font-size": {
@@ -8270,6 +8332,16 @@
    ],
    "web": [
     1600,
+    801
+   ]
+  },
+  "chat/header-meters-one": {
+   "mac": [
+    1440,
+    801
+   ],
+   "web": [
+    1440,
     801
    ]
   }

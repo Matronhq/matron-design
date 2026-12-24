@@ -44,6 +44,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | media-tiny | state-media-tiny.json | iphone, mac, web | light, dark | Caption width under tiny single image |
 | phone-header | state-phone-header.json | iphone | light, dark | Release desk chat header with a count on ⋯ |
 | header-meters | state-header-meters.json | mac, web | light, dark | Regular desktop chat with the Session status gauge and both inline meter columns |
+| header-meters-one | state-header-meters-one.json | mac, web | light, dark | Regular desktop chat with the Session status gauge and only the first inline meter column |
 | coordinator-header | state-coordinator-header.json | iphone, mac, web | light, dark | Coordinator header with Your requests |
 | coordinator-menu | state-coordinator-menu.json | iphone, mac, web | light, dark | Coordinator menu with Routines and display choices |
 | helpers-menu | state-helpers-menu.json | iphone, mac, web | light, dark | Rooms and one Helper sessions entry |
@@ -117,8 +118,8 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-8 Header fold
-- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars, show the state dot, box and model in the metadata line, and use the model label once. Both regular and Coordinator desktop headers keep a gauge button that opens Session status. It folds into ⋯ when the header runs out of room. Regular chats can also show inline usage meters when they fit. The first column is eligible at a chat-pane width of 860px and the second at 1000px. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Usage and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
-- states: phone-header, coordinator-header, header-fold, header-meters
+- rule: Use the title of the selected chat row, including its pin label when opened from a pin. In regular desktop chats, omit letter avatars, show the state dot, box and model in the metadata line, and use the model label once. Both regular and Coordinator desktop headers keep a gauge button that opens Session status. It folds into ⋯ when the header runs out of room. Regular chats can also show inline usage meters when they fit. The first column is eligible at a chat-pane width of 860px and the second at 1000px. Phone regular chats show Find and ⋯ and let the title take two lines. Box and mission share the next line with a 6px gap and ellipsize. When both are present the box can use up to 55% of that line. Put phone Media, Session status and Tasks in ⋯ and show the folded Tasks count on its trigger. On desktop keep the shared fit order, with each action in one place.
+- states: phone-header, coordinator-header, header-fold, header-meters, header-meters-one
 - tokens: height.control, space.3, text.primary
 - measures: yes
 
@@ -272,7 +273,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-15 Chat menu
-- rule: Group the available ⋯ actions in this order. In this chat has Media, Usage and Tasks on phones. Both desktop headers keep the gauge button that opens Session status and move that action into ⋯ when it folds. Regular desktop chats can also show the inline meter columns at the pane widths in [CH-8](#ch-8-header-fold). Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. On Coordinator, show Routines in ⋯ only when it folds out of the header. Show Quiet and Everything together in ⋯ only when the pair folds out of the header. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
+- rule: Group the available ⋯ actions in this order. In this chat has Media, Session status and Tasks on phones. Both desktop headers keep the gauge button that opens Session status and move that action into ⋯ when it folds. Regular desktop chats can also show the inline meter columns at the pane widths in [CH-8](#ch-8-header-fold). Related has Rooms and one “Helper sessions (N)” entry that opens the helper panel. Sharing has Share and Shared with. Session has Notifications, Model and effort, Compact and Browser tools. Organize has Pin and Mark read. Archive is last. On Coordinator, show Routines in ⋯ only when it folds out of the header. Show Quiet and Everything together in ⋯ only when the pair folds out of the header. Helpers use the branch glyph, agent rooms use the speech bubble with a two-way arrow, and Share and Shared with keep their people glyphs.
 - states: header-fold, coordinator-menu, helpers-menu
 - tokens: size.glyph, line.default, text.primary
 - measures: no
@@ -347,5 +348,5 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 10 | 2026-12-23 | Restore helper-strip rules, align message actions, and identify the phone jump controls. |
 | 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |
 | 12 | 2026-12-23 | Use reading sheets at narrow widths, fold answered permissions, and align the desktop header, Stop control, Coordinator menu and Tasks rows. |
-| 13 | 2026-12-23 | Share desktop panel placement and widths across item viewer, Tasks and helpers. Update the Tasks and helper references and specify how to reorder open tasks. Fold non-command permission input into Details and show a long command wrapping in full. Keep Session status on both desktop headers, show the regular chat’s two meter columns, and fold Coordinator controls when needed. |
+| 13 | 2026-12-23 | Share desktop panel placement and widths across item viewer, Tasks and helpers. Update the Tasks and helper references and specify how to reorder open tasks. Fold non-command permission input into Details and show a long command wrapping in full. Call the phone menu entry and desktop gauge Session status. Show regular desktop chats with one and two meter columns and fold Coordinator controls when needed. |
 | 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the Session status footer. Specify inline audio playback and caption leading. |

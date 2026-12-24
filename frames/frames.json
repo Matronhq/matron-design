@@ -470,10 +470,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "4d4eb1615c813ec9a61c4061d33d0b2b1c70498ecf2dc231560f9f4dbb12fa41",
-   "baseline_sha256": "373af6a23d6d88e6cc4cdc28c863d33d2f0f79d51000d6696a2e49387b3025c3",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "dab4515613dddf8c39ba8f46f197e106a01023fbcb8086f712532a0c8ef5e9ac",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/conversation--mac--dark.png": {
    "screen": "chat",
@@ -482,10 +481,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "b7447613a04eef3f7f9335af0c208805205fe6b1786d5bc1bdf26958d6adb3a7",
-   "baseline_sha256": "33934b47365557eedf5bb416440ac229d2c3b29537d7733d6eca846a1ec029de",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "daa170668bb35aeeb74e08f63ef06b91701a7d2104f821fa9ea18dcca0739f26",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/conversation--web--light.png": {
    "screen": "chat",
@@ -494,10 +492,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "4fea92569164d33601a92f4fe306f3736199e19488f9415492e3d452b56ded6c",
-   "baseline_sha256": "d5e9cc4b46c4cf2799fcac41068f2b40c9f6c0c24f9fc062ce1c2a47f2786353",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6f1024b452801a67518b1542e1b83014580f38d5ded369bca673345500f7d4bf",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/conversation--web--dark.png": {
    "screen": "chat",
@@ -506,10 +503,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "0cbfda82134345d57d88a1bf7241ef747a20ce915acc51f60770f810dc5632f0",
-   "baseline_sha256": "0e03fecb86419ac2a0298e69412887a5bd2b2fae3336e916fcb4bd675a439a48",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6821da95707266d0d3a2e2631203b58d5abccd4a9b55d22180388e29c71381fa",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply--iphone--light.png": {
    "screen": "chat",
@@ -540,10 +536,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "88c16aa62135e1f09e3576d7d07718614fae541f9c9d09c344b76bf314ed5aeb",
-   "baseline_sha256": "c7591a5dedc02747f298521b90f004f9a3d5a4e4f7412d0d352cf2c3da19eb4a",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "ecd0a141493f56cfd061b84130cca6cae104840bb4b88832faf5cb00041d8d3c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply--mac--dark.png": {
    "screen": "chat",
@@ -552,10 +547,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "b993b21157391441a91125abc835e5a417feb33a9c6db46349930bde6c7167b2",
-   "baseline_sha256": "7b54fc52b2510a6762f34eac8e7a1b62ba5fe43dd4986217bce8bfa4fb2d136f",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "46ea2a1e7ba9befe112a4276b265978cf5a023340c3e275fa20568c8e8341301",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply--web--light.png": {
    "screen": "chat",
@@ -564,10 +558,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "4d0037a2a4fde96876a570187b5c94918adb02363f73b6c443a834a1e4c10c36",
-   "baseline_sha256": "68b6cc6ca3fd0249f96751b367e6198534477864e41cb473c718f26235438076",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "690f969e9e3d124afe89b24c90d47cd04c9129cb22190d23233cc3c6cca9f740",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply--web--dark.png": {
    "screen": "chat",
@@ -576,10 +569,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "374febbd7a4b2b0e7c41d0e8133880e0a15274df2c381fa03a6832926f0c1f09",
-   "baseline_sha256": "76443e5224b1dad78a0aa0962edffdcfa8ee5a6dd12547443ebd351508048cb8",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "4f422cb3112151c2d35db28ce423636cb746bb339b8a671bbfd708727a390d0d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-collapsed--iphone--light.png": {
    "screen": "chat",
@@ -610,10 +602,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "f3c3fd25a064aa128d6f2ecd5cb4131ce728a0cdb34945cf65d93a47005bcb94",
-   "baseline_sha256": "d015346aeb72f71368d5af295f78b2c94e80f514c08e19717acde48d221a1f52",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "4dbffa1e430af6f0ba72a85ec17b21822d297dadb4f76416f13c00eb596faeb8",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-collapsed--mac--dark.png": {
    "screen": "chat",
@@ -622,10 +613,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "2eda063ea97bdd579ec16fbc1552b11eda7f51a4f523a298ead608a50e5df2e9",
-   "baseline_sha256": "98c53785676dbf078fcd63f27135c3884c34aae51d5ddc5aa0c2bb178e64c9ba",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a9cea0fa470d46382a4f4b2b6ded9df50c254b951bb7e3ac15b5a908dae77cef",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-collapsed--web--light.png": {
    "screen": "chat",
@@ -634,10 +624,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "ffdcb045a2ec2c80a9a34916ce92d8573f01dc604a35e88694d2674972df2f11",
-   "baseline_sha256": "05eaf864954beef4d573fc6d62452fe2df0a97e1dc18a9d62ffc846a23e05568",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "b3e774a428df1dc91938ab62bbe9661b806d4ca9eb838a65acc2c77bdcbe4291",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-collapsed--web--dark.png": {
    "screen": "chat",
@@ -646,10 +635,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "68564b11c27d7a00d7223ff7a7c38775d274b48d804402622bdbf5030783c09e",
-   "baseline_sha256": "26d3ebf52f5423ae7f956d5597bbfc02f36093625489fedb5ebdc61fd5e5d727",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "1ec68b0ee9ead71e152c36f25e01a21e7f03aea94c9a5fce15880373ff1aeb83",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-running--iphone--light.png": {
    "screen": "chat",
@@ -680,10 +668,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "a02fa13623af0746ffa474e9c69777ab3cb1f5f92f35c4b57ad4f1afe988712c",
-   "baseline_sha256": "874a89ed3dda0df62c6b605602d57eb392e32029a7c0e389a3e25d94a59fd36b",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "753a57c556d6b3daffa35f3205751cf7f3d4de7a7cb89a6f0fe8b4e86398810d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-running--mac--dark.png": {
    "screen": "chat",
@@ -692,10 +679,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "fe423b127b879c385b3018bc75c63311a7ab3fd6ca770faea1f4fcd4719cd100",
-   "baseline_sha256": "ca177ebb4cd0679a5625c7ed659087ae2e8d8096439a704145c4e72505c5b195",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "27acdca84e567f88ca64175f611a54a110ab0ca556290a726fb0992caff94d16",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-running--web--light.png": {
    "screen": "chat",
@@ -704,10 +690,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "0abed912206f19aa4a688f3892497016c2ea1b67bafdcf34e4853fb00885b2d1",
-   "baseline_sha256": "0ae2a146a66ac3c0b6bd74b28a16287f4d54895deef79e4db4cc44ecc44db695",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "9fe482e5f4569506f137fd94efd36decbdadc8e0bf0b9463d4dcc1eb5ee59b3d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-running--web--dark.png": {
    "screen": "chat",
@@ -716,10 +701,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "d84150adcea648c43431127ee75a06db039a76d0a93c1aceefe0d05a5973eeeb",
-   "baseline_sha256": "a55043d59dc74bede6e639a22dded9d9db7e552ea7b4791926fe69c8cefc7b48",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "1aa06ad56dc0d1ca675f548f80f31c5ed132be6f8688df90660f0235be56e06c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-done--iphone--light.png": {
    "screen": "chat",
@@ -750,10 +734,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "b3807a76910e63771983dc1a9d239582eaedff342ebaa41e21ab2dd70dd58b3e",
-   "baseline_sha256": "5fe84fb889d1628ead74f951b67676ec663e53e8e0380f42975a817856182e91",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "383bae67520656cf49129562f9784469e92e10749d9c0e0c47a4e5b627878fac",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-done--mac--dark.png": {
    "screen": "chat",
@@ -762,10 +745,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "bea44b9f859c39aaefeb778f48a7b9072b72c2dad5135b2f79cecaf403887c04",
-   "baseline_sha256": "720f358f754f90e7ef6ed640777defecc3fbb64d5d550b005a844df0ec423b9f",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "5a2bb5e124301565a60ba453299ee51e8617c4d48b52be67f12a2863f11123fa",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-done--web--light.png": {
    "screen": "chat",
@@ -774,10 +756,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "b061b3060b12dd1ee1b8f728cfe6aa760bd94d442873d9a49f88ef6273991560",
-   "baseline_sha256": "b5ae22678d675bc7834dc2439accd64a809c9b1c2fde6f3efed288821094dc59",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "45bea963eb8a0337f0bf331dd8b09029d54dd19d0480d19b2551dd2a647a1270",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-done--web--dark.png": {
    "screen": "chat",
@@ -786,10 +767,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "5f48df4dd052ba6592519175b2a270a4a726641f29c449c29ad710328d00840c",
-   "baseline_sha256": "f37d2d47742f935a3b33ed24d65a825802110402292b9ebf234e2e1f862cda79",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "9ac05ddefa8547e74a6b6fd3bc2ac244336cfde9a8ae96c5bfa70ff1827a5268",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-failed--iphone--light.png": {
    "screen": "chat",
@@ -820,10 +800,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "ff84297c0e2b9f205adc9b463efe22910b872c5af8f2a94f7fd31a640d01ada0",
-   "baseline_sha256": "5c0c2203c22f3b1a0ae31316e83c8a90c1917a2bee7541fe9b2b89a7cf0756e5",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "d5e81573db57114b3b02f7a46e042d64b4cd9854abaf19dca17ff13267ff37ee",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-failed--mac--dark.png": {
    "screen": "chat",
@@ -832,10 +811,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "6e40ee6bb72b23a7b1022d7cc7f219d7a35e687086492d35e304602a2a2421f4",
-   "baseline_sha256": "8cc5ffb74aa76f38fdca00f7306d9f773b5653bd46c8542d35de5c88b5368f3a",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "9c2870cc7330b9ddb96062ad1dd5412299d39669c29885137e09ad0ac703741e",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-failed--web--light.png": {
    "screen": "chat",
@@ -844,10 +822,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "3840633b510d42cdc7fdeb4e3dffcff906ebd8423d0b53bfd78d5105a07e8052",
-   "baseline_sha256": "37fc84a7920a3c09fe8c94be5dc22455f2560d061ac13395ccbe28ed60071a85",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a7d5c7fa0f0cde1400a434f429f646ed5367830036ccbe5edc109016cee1bac9",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/steps-failed--web--dark.png": {
    "screen": "chat",
@@ -856,10 +833,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "4601d52e5f41541575fde509eccb4fee70168a133f9d1df47d93c87ff3f8c0cf",
-   "baseline_sha256": "7a4dfcb6e29df1848e73784cfc7c8d6fcec4959e7489727f6e9e97cf40bbf47c",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "80647d633599440dec2511f5235f31d9bc4c9f0b541fe1bef1019ecdc3b7771f",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/answered--iphone--light.png": {
    "screen": "chat",
@@ -890,10 +866,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "7b0c8fbe27d5ecb2f04d3fca093e9b9e8feb9eca0127b56b595de847fd3be098",
-   "baseline_sha256": "7fb3cd171eb81d4ca64efb5c4827972b200273a6db4026fd61f52f9cd4e783e4",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "348c63eb02289c4b89d0fdb95ca6e8200638bc06fd6fba4fc02702846a9651d3",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/answered--mac--dark.png": {
    "screen": "chat",
@@ -902,10 +877,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "d6f80c3cd070f7eb4ee652ac5733b167f2c8268e4623ae78127cacd8263e3899",
-   "baseline_sha256": "6a7c04468c72aed20a79eed62ee012c51dd994398498e8d72d73355037bf6728",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6bab98f8690b001cf3d6876fdf4c06de5d8038c353f941bcd854663b35cabb60",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/answered--web--light.png": {
    "screen": "chat",
@@ -914,10 +888,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "add2a6a0f1f0171346afdd7eb6455bf87af54b5f359f0ca88dec97bad6cb2c7a",
-   "baseline_sha256": "cc91330767c20b0471cd66732bbf2a7bfd97f3e5e5749232133f8400e2fcb06d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a82a2a48231364949aa89a8e4f068ba879811b64fb6dfd63095d369c701fbf8b",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/answered--web--dark.png": {
    "screen": "chat",
@@ -926,10 +899,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "860185c2774c2a8ccd5e62d2f649835af7a9e4232c7f79e815003e7a3c14d80a",
-   "baseline_sha256": "f2c6102bb2c6480d3f9d89a8c904077807a29ae9a82c30648c811f76ff5ba46d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "cd3340df423cf7ba17dd0c07bc37c10d730d48f0dfb66d5fdf0d9f1b78937d0e",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chats-list/list--iphone--light.png": {
    "screen": "chats-list",
@@ -938,7 +910,9 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "75a88d89f136878d1c4a1c9e496c56aeadc4613003544871eab7eb403770ee35"
+   "sha256": "75a88d89f136878d1c4a1c9e496c56aeadc4613003544871eab7eb403770ee35",
+   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+   "build": "2026-12-23-websync"
   },
   "chats-list/list--iphone--dark.png": {
    "screen": "chats-list",
@@ -947,7 +921,9 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "f25c6b4ccda9fbbf7d5a8785efd52155f9d38e360e9aef27badda805daae11f1"
+   "sha256": "f25c6b4ccda9fbbf7d5a8785efd52155f9d38e360e9aef27badda805daae11f1",
+   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
+   "build": "2026-12-23-websync"
   },
   "chats-list/list--mac--light.png": {
    "screen": "chats-list",
@@ -956,8 +932,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "3c5d882bdfec4751a1aaeca8b6cb148c5c98e125d4bfa4be8872680e48abe8a7",
-   "baseline_sha256": "bc07e9b31363b2e4eaada12b9b648c1e7105c8e817dd57cd9ac01c3a48ebc357"
+   "sha256": "dfaa6cbc5719fdfde7f18000c7a19322c1935bf351018f21001fd1073cad1559",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chats-list/list--mac--dark.png": {
    "screen": "chats-list",
@@ -966,8 +943,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "33024e1a707f59795de38471a6f63e4d0e00828353152de9892b5b7d5c2bace3",
-   "baseline_sha256": "cc948db82e8c44e8625216303a25a6a6aaa33af2eb6e05fe43f02a2833763d05"
+   "sha256": "a9f32fdd38caf7698934712dbc48f248f334ebd7b2906f3affab404da4db1a28",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chats-list/list--web--light.png": {
    "screen": "chats-list",
@@ -976,8 +954,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "a1b8ef4ca9eeb846cd15aacb78bd9ad96be1c7ce81edf558e09247646375f72f",
-   "baseline_sha256": "b642bc7d9966b1ba609cbc8bc333b15e5a3f18fa1570530842e4c2b1417f5559"
+   "sha256": "2dfdf84e67b22b64b0eabfe12c76e3c3ffcde7b7f4b5cbe3eb78c4e54c0eb80b",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chats-list/list--web--dark.png": {
    "screen": "chats-list",
@@ -986,8 +965,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "c2ca80768597f3144345e92a6553d9a1743fae4529fcccedc3e76a73b2a9bf24",
-   "baseline_sha256": "2a29bfe6a3fe9f9aae6463d155db77daf772bd454f9737b783f7feee4a24fd2c"
+   "sha256": "c286776fae8cdd4a9f03d95754c9f7808aad04f28e832c459207f582e21d568d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "item-panel/open--iphone--light.png": {
    "screen": "item-panel",
@@ -1378,9 +1358,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "799bfd9471125978bef3c642e95d356d0a4049429567b1652392b2b434bc422c",
-   "rendered_from_sha256": "8d0f90a5ff562fd47b1f84249ef12e00aa0d44e08c1edbfca24e641304afc7a5",
-   "build": "2026-12-23-chat-sender-actions-touch"
+   "sha256": "756316385210cd130e1b4c1ca2a22df757dcbf9c4231076953e3ff2706bc7594"
   },
   "chat/header-fold--iphone--dark.png": {
    "screen": "chat",
@@ -1389,9 +1367,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "2ef01b8bcb28720e962cbb9a21fa871565c2c66d04aff2fa994069babddd4d42",
-   "rendered_from_sha256": "8d0f90a5ff562fd47b1f84249ef12e00aa0d44e08c1edbfca24e641304afc7a5",
-   "build": "2026-12-23-chat-sender-actions-touch"
+   "sha256": "3817a1f26f39877e9050807b07d71a47834a561111c90bfb14e07000a37b8e83"
   },
   "chat/header-fold--mac--light.png": {
    "screen": "chat",
@@ -1400,10 +1376,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "bd1b2bbef3790ecc18050777088579b1df2f309f98113dec737966cbde01aebd",
-   "baseline_sha256": "68367afa154eb28eb1baef1874223b7b3b29d2c4adcc2faa3225e3c826ad4999",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "0edb7d42b839c99093abd9a821a5b733bec6a50c6d7c9e4d716bf02754a345b6"
   },
   "chat/header-fold--mac--dark.png": {
    "screen": "chat",
@@ -1412,10 +1385,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "702bdfc51bffe2198161e0f47444da6f6e54fe43b39ebbe208292acf7a639857",
-   "baseline_sha256": "1cc82a998285609235f92b219a35e8b531c834a5817c085193a4c15586ae9c47",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "0fbd4537a2f3b10d27a0116bff1b160509a3dcb688d420cec4efa69f3e41f0ed"
   },
   "chat/header-fold--web--light.png": {
    "screen": "chat",
@@ -1424,10 +1394,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "0efb5b56b06af89eb0dcae36f38a151a7a1de41a92328b286e7aea5bdeb4620d",
-   "baseline_sha256": "13ba3416fb89a5156eba7abb869d42969f6ac88aeceb2ae23c66d9e5c59f5466",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a2937f88251e11ea93621b9ffb3e740740e9fd81f3dc6dd08e4e9eaa72b4e6ce"
   },
   "chat/header-fold--web--dark.png": {
    "screen": "chat",
@@ -1436,10 +1403,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "5f1cfe98ef6d4ba8dfc2b46faa5e11a16f28e579e9b45347e47845783b8b7a79",
-   "baseline_sha256": "386405da311c2a03a502d2ed72c42040df38d6777cded0a188cddfac9bbbd7c8",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "dcb224e158bcf24440fda9d2b9a73242fff61f721eaaf70b14af7f164b0ab7bb"
   },
   "chat/video--iphone--light.png": {
    "screen": "chat",
@@ -1470,10 +1434,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "ad5c2e5abc55550fb74de6cf51e2383afabf56f7f7eeae425fe4bc642599c15f",
-   "baseline_sha256": "3941fb3c2138231254f281318f7cd76c607175e16040491764b7f3d1db587ac2",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "9fbdf6d83235c3e99241d6cb0f7c8720baecee7be200c0f3c7d93e10fee8b220",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/video--mac--dark.png": {
    "screen": "chat",
@@ -1482,10 +1445,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "9882d1b95fd98265be512a4b27edd482900f95dde43aec25e3334afc3cbe0f35",
-   "baseline_sha256": "76f1ad8147afffc2f9cb318b8f807d07a4f60398c2c79922514f736d714ed11c",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "3f21603562a26ba0a31992cb2d5da868fe583350b8fe022d120cf90aee345d04",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/video--web--light.png": {
    "screen": "chat",
@@ -1494,10 +1456,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "c75f86c52d31676c926c300faed8f77d8528402f71296807e8e296dd04cb35d1",
-   "baseline_sha256": "047f182e76f12fdcc9d418cba9af0f4e7e8efb6028ba5aed90f44d144c65947a",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "516c583f8db7d5fc2072ded4e0bfc7a7e3f4f77909c89868b81376b7a4358cdc",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/video--web--dark.png": {
    "screen": "chat",
@@ -1506,10 +1467,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "0fbb62933d4158b894103fe6d93f805c33c39744c7a47839516208d240200283",
-   "baseline_sha256": "dff75a334fe4d149e804073fa928cef6fde2275c8b101a1852b3db9ac3cd6457",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a8e7fbe851a65a0aa0effad6f1c66583bdbbd7c76ed5e8c9aaab26bbc813c68d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/boxes--iphone--light.png": {
    "screen": "settings",
@@ -1648,10 +1608,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e36fc2709697ea57b4b9827f0c6d845d1f735cf424e0281dfa54634a2314479e",
-   "baseline_sha256": "dad1328d6837a81638b69506aef13f2b423b212155c9bee5baf35f1a64b68ad8",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "4997b404490fdda7959e261531edfa105b9c2584736dc4c990b39ae52d7f8411",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/video-large--mac--dark.png": {
    "screen": "chat",
@@ -1660,10 +1619,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "028d1c8e7b982dde195d5e43159a3628b13de70087213cd01359f4ed8365d617",
-   "baseline_sha256": "897753f0b60fb730a9cec712cd39f1b95d0b156212c708fd6e1605ddad5a186b",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "ec0482a200cabaefa3b5bc2e05ff19c41a0a21ff3a0f83f0d8e9df5a11ea65b5",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/video-large--web--light.png": {
    "screen": "chat",
@@ -1672,10 +1630,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "db35add2354cb1949214253bf3f327e3da27c416ac61e91b032979112c555750",
-   "baseline_sha256": "d1d6dcada34c68e57621de73035fc4d8f74acc32c1b9d3f3381dbf3907162f97",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "8b1d0307609be341cca2855e34cfe1b52f3ae6e61756557e21ecbfa9f4a26bd4",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/video-large--web--dark.png": {
    "screen": "chat",
@@ -1684,10 +1641,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "29967d8778d01c563c4bc45f28185979033966c5ec880a9826976fa1142bc159",
-   "baseline_sha256": "c22ba7f32f52584f6ecaa1cd5e9b3d887328665cc247cb15b467b7c8687081aa",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "99b38dd6b321ba6431aedfd13071113f1c72e7b78ebf3c9a8eb12925a9295e71",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/for-you--iphone--light.png": {
    "screen": "settings",
@@ -1878,10 +1834,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "615caa32a2f1b521b6be63cc81ef30059c18027a123569a59935fd08e3c35c9b",
-   "baseline_sha256": "b1dd4ed2969ac0b709d0a43b9486b284a7421c591e980dbf52eac506b70a15ab",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "df44a7421946ce67e03468651ae74255c69e52bc9db19585f339f3cf808b771e",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/audio--mac--dark.png": {
    "screen": "chat",
@@ -1890,10 +1845,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "7dcd7066d77f47f45c0d2d36acb5d3724d5ee300ef46dce288c75fc5e2af66b6",
-   "baseline_sha256": "c05e24a8cf28f3607d5e454cd80608127443f58d7a503b8363b0bf6e6189ee74",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "2eb84a33b82f33e6c66980d6a91a2c2b2d3fbf1854c5437aceab7c5f7fb7cdd9",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/audio--web--light.png": {
    "screen": "chat",
@@ -1902,10 +1856,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "14644c1f0a46d657684f8534a440e8e8d3b84fb34e14e42f768299b1660e8467",
-   "baseline_sha256": "15f6256c8fa49b5166ded7def3bf9379037eb9ff120f532dec12d03214054d70",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "fca858b99dc4c80ee9b93f1cb666798578ee14393c19cf7a90aa0798b91cc13a",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/audio--web--dark.png": {
    "screen": "chat",
@@ -1914,10 +1867,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ac5d338707559b3b541148e33af81fb1f5c660c31a64db6acd7b24b211b21ccb",
-   "baseline_sha256": "44577b46e0acb3bf3ea108037019b58917e57ea0c76248ce59224f5ca35d066c",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "2219bb1a1f82962a9fe6d6b09c52c034d11b3fad45727a07b9ef69d62f55f635",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/archive--iphone--light.png": {
    "screen": "settings",
@@ -2056,10 +2008,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "5735a04c657b2a07cb15a20920419053d63c797fc66a4ce0157cbcba0f42b888",
-   "baseline_sha256": "5b28ddcf234637f2989232336cc5713b1f0659af768bc6eb12e9f5f5f682be83",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a1d2f61590c3038cacb95f4941334f73d5aaa1b1c06ccb3a0b230a9b80a5a759",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/files--mac--dark.png": {
    "screen": "chat",
@@ -2068,10 +2019,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ded6e07ae488ce27bc2eec0c56d3b923fd84443c09193821507acefe0ce5c4ae",
-   "baseline_sha256": "fb36b8c05e3ea43b6d83e627a163755ed91cd890fd74c5877afe0ca23519dda5",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "12525b625c34ae502da51a405a8ba50d782814088ec57dafe7314c16d0c14340",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/files--web--light.png": {
    "screen": "chat",
@@ -2080,10 +2030,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "c5deb9ea7425c781c6e48054f2ca0dbb75c858fd9d4e8a61d8518ce7b52c9759",
-   "baseline_sha256": "c6f791ece6f2c3c5fed09a76a0715e14c78f79342a770eb64759ecd88aed3876",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "24601a66c9f534ebc371a4fac9b3a67affc3b1424defc2256556cd7f452db019",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/files--web--dark.png": {
    "screen": "chat",
@@ -2092,10 +2041,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "717d25cd5c230d7cffe030d0b169e9768dd2971d3f8d5e8fde967824114cd364",
-   "baseline_sha256": "5ec015b5a7c0d309d417ae3527cba27357fbd3f1f8092a9a48e56a2445fa78d7",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "ecac8d6c336856c081eb46a6e0d27d2677653e554af45c84b3147f9a0ba6e208",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "item-panel/lightbox--iphone--light.png": {
    "screen": "item-panel",
@@ -2240,10 +2188,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "c94ec2b84306ee3882926d30c387584397882fc8acbc46ec7172c6573c6e2151",
-   "baseline_sha256": "4c718b18f73f7623bbb442fc597e923ef5eec8400992255089a2abfbd849035d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "5088ad80b25ce82d8af18e03a7489c9f45701751e603dfaaf0aaeb959c1e5937",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-excerpts--mac--dark.png": {
    "screen": "chat",
@@ -2252,10 +2199,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "05956993644dda4405f49f2432f99835dbadb1567845ccac867aa528e4343222",
-   "baseline_sha256": "ef8150b43e022b3206378a5b7718ba7414b707a289cfcb22fd7589b37de637c3",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "b9de48af5512d2fc1cb1cabd6b591191469669e5e8de7c0993c157a06f151b89",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-excerpts--web--light.png": {
    "screen": "chat",
@@ -2264,10 +2210,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "5b5c87615fbe8e8c1130f4cb339c63f9dc6614cfbbed5507c87957357b43c578",
-   "baseline_sha256": "5519c067ebf5b9cd4db9eb26cc573527eba774c405a1f255eb3e331b2470387c",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "584e3659baad66fe28846b33470e18e4245ac252a4c8f17ab893b66d3aacffb2",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-excerpts--web--dark.png": {
    "screen": "chat",
@@ -2276,10 +2221,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "a2159d02a36383848ae34318026432b8c97bc1b27af095c8ab3d1d4050a9a641",
-   "baseline_sha256": "5a6eb3d6928275bb482a4dfe34679d97a35e6b1665e5fe2449b3800c3aec4553",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "83db771a5463f50f141d89e630f0d0e2278b677c1da9b09d003dc3ace0999e33",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/account--iphone--light.png": {
    "screen": "settings",
@@ -2418,10 +2362,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e651fe831614e71c979e68ec81c93d851d64614c2b9feefcab8dd73220be1241",
-   "baseline_sha256": "4dd977a692848ab4ceed42aead6feb8b70435f012a9408456ad794fd3661f66c",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "d866eabeb5524ec2131b35029278c31b11b4a3d38410a224d4a659dd9cafac64",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-badges--mac--dark.png": {
    "screen": "chat",
@@ -2430,10 +2373,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "f2cf194bbfe72243990909aee2f21dd774732c71866fd1fb728be085fcf019cc",
-   "baseline_sha256": "16664d6a17fd26760e01622954cb607c04001b2f6e3788fc5966008fab7d785d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "1ef423ff1f5811817411e5d30ebe9fec755a219ad8c5eeb3cf830329ad57b8cc",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-badges--web--light.png": {
    "screen": "chat",
@@ -2442,10 +2384,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "070b8203b4eb660bc39c094257cde2a64a31bb08265c1478b374f7b57b39ee1a",
-   "baseline_sha256": "552d7c1b0c28b701255a9c3620eea65af9b6299bc4381bcf756a724dcb45ac4c",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "8d938c25a95fa65adf074ebc3789cfa0a6ccaf3ea680ed5c7c95fc74822d7429",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-badges--web--dark.png": {
    "screen": "chat",
@@ -2454,10 +2395,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "5b1991b41bd46a67d82b3a85c5473825f6fab382eebd01c3990057c0622ead82",
-   "baseline_sha256": "1a600bb16747a5903c09f9c71d83d4a4bf8c831fa812900340486eb44de95ea8",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "0c5184fb089ba145f62c8dfc65f8b1e658c95bbaf3d93efe522dd292d9f5944b",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media--iphone--light.png": {
    "screen": "chat",
@@ -2488,10 +2428,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e36fc2709697ea57b4b9827f0c6d845d1f735cf424e0281dfa54634a2314479e",
-   "baseline_sha256": "dad1328d6837a81638b69506aef13f2b423b212155c9bee5baf35f1a64b68ad8",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6735d582887d31adffaadf8ce68741f71ced1a11f6276d02fd7201698294c9b0",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media--mac--dark.png": {
    "screen": "chat",
@@ -2500,10 +2439,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "028d1c8e7b982dde195d5e43159a3628b13de70087213cd01359f4ed8365d617",
-   "baseline_sha256": "897753f0b60fb730a9cec712cd39f1b95d0b156212c708fd6e1605ddad5a186b",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "d46dae14fb2a3c109b776207b4d5307df26b0fdeb47e51e2d4e12173d46f0d55",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media--web--light.png": {
    "screen": "chat",
@@ -2512,10 +2450,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "db35add2354cb1949214253bf3f327e3da27c416ac61e91b032979112c555750",
-   "baseline_sha256": "d1d6dcada34c68e57621de73035fc4d8f74acc32c1b9d3f3381dbf3907162f97",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "382f186f97c7d3fb17a0fed4616cdce9ce31574a35f619647969f7f32595e5c2",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media--web--dark.png": {
    "screen": "chat",
@@ -2524,10 +2461,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "6ca6d4e351cd89209b48d9e3647778f97846d93b1441f0ef4579dfdbb84aac65",
-   "baseline_sha256": "aa0be4c0a197414ad3e91a8dda6faa404b3895a364362df682d6e291065b772a",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "caae7f80b94c77ffcd406295c46c212a8faf841464b8a8cdb30930fa8a81481a",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/new-chats--iphone--light.png": {
    "screen": "settings",
@@ -2612,10 +2548,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "7e1af550a11197f86b5ab7f998cc4a8a6e6d198d070f3d7e2c3667b2c0b7d5ad",
-   "baseline_sha256": "32a43ba9077153c0092be0cd44dd19662630afb49c1ddf7c67e312bf9b911770",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6c7f6caeb68fb379a2fbd06371fdbb679c1d2c29dcad2deb8e48c96657bf4565",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-over-cap--mac--dark.png": {
    "screen": "chat",
@@ -2624,10 +2559,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "0c4a246fa27b3a864e21e41da810b9ad2b1ebc21c453dba87b257676fe943c7b",
-   "baseline_sha256": "8593bd1137250a15a30cdff0635b286b74e5d913101776fd8477847778d0d4f1",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "9223eaad8ab149df1491232f6776451bd9bfed86153ecc2cd400f798da77c52c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-over-cap--web--light.png": {
    "screen": "chat",
@@ -2636,10 +2570,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "867b0f9a93c890c776d95a7322495dbf7d22d0c4311314ba217dc19886e62797",
-   "baseline_sha256": "f9ac2c54943c2787154cf1dc520f137b0994441e669b4c92aa4bcaa4033c867f",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "50a0434e0451dee7ec059f1a07917763ad8fc5f28dd00cf93c12d03181c8216c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/file-over-cap--web--dark.png": {
    "screen": "chat",
@@ -2648,10 +2581,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "0d15d7a149f05ee870b9e0778e519f84cc81067f0d5f042600470a8a727af40a",
-   "baseline_sha256": "e1163b1160538dab2867860bdc889800b0ab3ec1e6931fa56b0a494dd8cbc19b",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "2eff7bdef5a2a8d24edcf9395377ea25a34a3ceda2dc57037ac90386a676a55b",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-three--iphone--light.png": {
    "screen": "chat",
@@ -2682,10 +2614,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "8c0612dcac97a4cdcb2cbdf1ae5429419c17829a0aa1ea2968414d7598c32eda",
-   "baseline_sha256": "104713a96e4c04d725afb130161891bee933ce45d1d5d9d968852dea6f28e087",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "753c55637f6a164d25f0934ecfa9ea434441d8789475baa3caae97251f39b104",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-three--mac--dark.png": {
    "screen": "chat",
@@ -2694,10 +2625,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "07e4686f2e010bcb9e3fb9aaeac5c9820f0d02cea777f5f97b21778c6ea24394",
-   "baseline_sha256": "16a9ce9f7cf2929d10a639830494c00e8cd7355ef4762968bc7d3d098dbdb238",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "fc178bdffe497c6d44c7ea99e51e885ecb566dfe7de9da54f1f90aa791c090e3",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-three--web--light.png": {
    "screen": "chat",
@@ -2706,10 +2636,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "2d628e2871962b7657c4fc55b8c751990c9b5b80353ba321b66fbfa02cfd14cb",
-   "baseline_sha256": "6987f269b236d62ca5bad918f8f8be66f5db4627fd678c607422e590c1fbad19",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "74be837ce86245623115ea05f819f113381b021c7f1c533b1e9306da88681d1e",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-three--web--dark.png": {
    "screen": "chat",
@@ -2718,10 +2647,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "6e9d248938fbd2b7118f063d8059f87197fe79d44f209cf8978b5bb24e6e5e22",
-   "baseline_sha256": "ec3e5357a85167ee34d0cf320f87c8cf1b6eeefddcf2d066a5bdd347398ccaef",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "fd37bf4842cf123818693cfb83e251440e73c3799762c37e6cab4b8b66925d7f",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/appearance--iphone--light.png": {
    "screen": "settings",
@@ -2806,10 +2734,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "4b40693d5b06a6e3dcd715289df0aa44e3b00176c37f457afc4b7fe191e31a95",
-   "baseline_sha256": "fdac7bfe53eca96276482a13c1f9cdf065f1a676ef04ed6604a39333031c957a",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a0c778eba61d5011400209e7986fd3d9d5d2c26aae66c689d8a16c8065da5bdb",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-more--mac--dark.png": {
    "screen": "chat",
@@ -2818,10 +2745,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "69f24c4b6d1a5c697843a2fc104fa794a081099f39868f73d8f7e9f2905d8e0d",
-   "baseline_sha256": "f70f0c683b0f614e0f3bbae27bbd93664cf9135f5ded4e536d507f6c899daa68",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "13d559f4e686f99d94480b58d714a6a5e4363172c4419d8f7cfb6e394bc41e21",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-more--web--light.png": {
    "screen": "chat",
@@ -2830,10 +2756,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "5412d3a831e1d39ca6adec6832d368ece669884cd16d6e419cb0ca88d83d211d",
-   "baseline_sha256": "42dd53772876fc698e6b62578f767460ab3045dbd805e6c6bf7dfcf2ef5b1d87",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "414ec7172cc3e0401b24519190731f230aaed04d25a6635e34b57ac0b359a33d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-more--web--dark.png": {
    "screen": "chat",
@@ -2842,10 +2767,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "26b0e01eba39fb99f7265c2faf0c2fb3984d70ab1c6e104a7cfb3bce0d961773",
-   "baseline_sha256": "63835b126e07285b9a3287f125cbc9e5cad3d2941f02f4e79e97b5569abf2839",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "e084585e6b4aa5f513e285006d384d5b07ba079b34238b8436dbe8735505ca7b",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply-media--iphone--light.png": {
    "screen": "chat",
@@ -2876,10 +2800,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "2c8b1fb47b258ba3d1c393163c80426b78b266fee6395758598384f6e4939281",
-   "baseline_sha256": "c6bfd9815014cc15b1bf9866feb6ee3436b05b5438cd205b07b21603990679cc",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "64b542fad31296f607fee7eca97af4dce409dcb573e64e77df20ba3b33487d8c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply-media--mac--dark.png": {
    "screen": "chat",
@@ -2888,10 +2811,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "792b8b30cd728096e7ff4fd98951494bc271aa45861ff8217efa5b950cae650a",
-   "baseline_sha256": "83a7416406fe1d50cedeb489eb5dad7579ce997912237a37bf31583f91510c8b",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "7a9a650a498c39b12301cfb960ee902cfd28212a3ba5bb8df3a9c1c40ade30e8",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply-media--web--light.png": {
    "screen": "chat",
@@ -2900,10 +2822,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "6ff290c9ed9c752800dd51ed0b3828abc88d0322415487da5d1f81601bbf8efd",
-   "baseline_sha256": "973b52df9ff45f76d55a380275f70d711f5ae0d25483130fda1d722729b1c26e",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "d82d1b105ded89c0604c351aa89c67d152cb79385332424b7d8b8057f0d2ac69",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/reply-media--web--dark.png": {
    "screen": "chat",
@@ -2912,10 +2833,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "454b38e4d1ac2868d08a6b18b3fb81c74a7b15aa557471ee76a37d7f1a87893a",
-   "baseline_sha256": "aa433063e2f182159c153eef9df12224199263ef4ead3c452cef987ffcebda2d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "38f97e6dbdc0158f7988aff84c0ea13b8d8ab359471abc1575ba518b4be0b1d1",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "settings/devices--iphone--light.png": {
    "screen": "settings",
@@ -3000,10 +2920,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "f7b4a67bdd691d114ebd53a6a54d39953001c69f271be332114bffe5b8b75342",
-   "baseline_sha256": "9137167234f311d9acc4b2050890b76882d3659c8ada4e12362f31a68b43d611",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "d7f14ece310a9974225aa1c095693dbd808249eb45622ed21ac2ad80f26d36de",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-expanded--mac--dark.png": {
    "screen": "chat",
@@ -3012,10 +2931,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "bc78f82300225f0d81564a84f50b594b135b85587dde57b24a57410ead6f36ae",
-   "baseline_sha256": "8ecd10bc43c8fe964b6f984f0a1e3a3f03883f5e0cf471a7adeb15203b732e6d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "2c23e9bc820fc801bbbfe8805362fce00d892dec494cb1adbd1d6cd72e6ecc87",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-expanded--web--light.png": {
    "screen": "chat",
@@ -3024,10 +2942,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "47fe445db44d018ef4c070ca1fb5c153c0723711f028e44383fe8792b7879099",
-   "baseline_sha256": "07b2725a512c68f91b23879eb1ee0240bffa780200f01ae5b83d7f804fa59c88",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6d0604c0fe04232a3264db549110aa81e8e860383aa064e712a11df5597ea3d6",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-expanded--web--dark.png": {
    "screen": "chat",
@@ -3036,10 +2953,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "b7eecdded919a00bbb4343b37c4be480d4d21d20972de8e37631420c74862021",
-   "baseline_sha256": "86c3f4d444dc97d190e02a688ac8fc8f8c66140aa284a64b09b23e145f42144b",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "b44164c1a79d4f89e13a44b0b04aab054ea153e8b7615c2e8b6953934720cbb2",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-running--iphone--light.png": {
    "screen": "chat",
@@ -3070,10 +2986,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "3cd9f5b3477827ecc47e13257a6ab263c0239264f66d81db40b4a258014d7afa",
-   "baseline_sha256": "b1351f8cedc2fe4f646a5db136e5ac9ccc3bd88f703b006017a456445878b753",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "6b72676792b135de9075792dde6f20cad62e39732c33edd9141f3438d90311e7",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-running--mac--dark.png": {
    "screen": "chat",
@@ -3082,10 +2997,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "7340e2be3ba415c92c1189faab1f3b4b46bcdb2879a930deea1639036fca0b5c",
-   "baseline_sha256": "e9e4db4ec1579da637b01934c6372af08d511592e7c62432be1af2d2995d0270",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "be9789f9c99b10c738a402c2bbaa79182538b54e82c561fd241f62d8f2e2aca3",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-running--web--light.png": {
    "screen": "chat",
@@ -3094,10 +3008,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e99f59ed42c1485251c3cf8685d062a822ee4a0279c173cf9db747eaed8f7a31",
-   "baseline_sha256": "cc2cd05772f39aa4ac884bc9e42c908f3d28e2640c24a742874b555f7b11771e",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a0b0e67d4b606e9dc9dce0f0d1f4cf926ccb2b884ac6787ff5dba508e8b2811f",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-running--web--dark.png": {
    "screen": "chat",
@@ -3106,10 +3019,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ff9c9d39d7aa21749723abe3c2fc84351cf829391e621aba7e383a8ac9847612",
-   "baseline_sha256": "eaced5c78e03c64c93a2ab2dbac7bebb97862fb687adef7fe95bf4123607eac0",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "102693a05397072af8f3b2a5cb5dc2da94b5f067209bf212ab2e092a3ed2c224",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-failed--iphone--light.png": {
    "screen": "chat",
@@ -3140,10 +3052,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "9df68c89fbff0dcdcaff7f0f9e7c290b2c18053578c97b671475fc4a7b980ce8",
-   "baseline_sha256": "9c966f6436eb4b761c2c611eb1eb46e22a49fac7703a6d083f0ddaf7c77189c7",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "205a114058f1f48ebc6f391b6d95890578ae36a7ae6a9c8cacdb9e453bce7058",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-failed--mac--dark.png": {
    "screen": "chat",
@@ -3152,10 +3063,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "532bdf975c485791147be3384cbc1ec9b06125a7dee65ee259db586891da42d1",
-   "baseline_sha256": "a7bf7b4bcf7d7739f1091b49592f35552f0bfcc4e5df55b64266bfee3c8263db",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "ff9e5cb9f01a90a2c58d8a715db384684344386c13b3bc3343a25eaa0175418f",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-failed--web--light.png": {
    "screen": "chat",
@@ -3164,10 +3074,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "4d29af14ef6c3e7659c545f3cee8994baf6cfa09ac29097c73127bd7f2a45b75",
-   "baseline_sha256": "00b19749bfb90d0a659098819158b0de3922c5746046bf4d4a05304c88349eda",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "be45c7eac62b6129579e1184227039082a543bd9218b732621f28216b00e223c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-failed--web--dark.png": {
    "screen": "chat",
@@ -3176,10 +3085,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "55109b7d7cc90dd32766ba89a1e63c0a5d2071ea8d6b643d59cbcfee0a4a3578",
-   "baseline_sha256": "552fc56fb07acbaa0df450032dc2c580372121d9ecf1f8d0793a76d2743f247d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a0a08d60a8358a42c11ce3ee9e47f8726e7c8bb6d8886094060e29add55ac5c3",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-collapsed--iphone--light.png": {
    "screen": "chat",
@@ -3210,10 +3118,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "f6410b7aa9445f40ef5b255cb0afb6ac76f08c076cfc40edf5f31c07eb0de13d",
-   "baseline_sha256": "e2726a0f92ec675e22e80546b8a61662b18db3e525b02a6deb1d4e915d28cfc2",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "41065a8060bb3c74733d94398caa460f6e181a82e6d55cf6a27e7c0f72243e65",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-collapsed--mac--dark.png": {
    "screen": "chat",
@@ -3222,10 +3129,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "d7d801b941b4447be36b3f110e39756748a1f44fabd672172b0f7b6a7ebbf6cd",
-   "baseline_sha256": "9d347463bbb1c1d9f82640e8e0f217cb8c3de4e06ca4b91003b0dd98fd41d235",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "64fe50aaa527ad7d37a1a66343bfae53af6124a0696e76a6b7652528cdf63e5e",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-collapsed--web--light.png": {
    "screen": "chat",
@@ -3234,10 +3140,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "74eb8bc39281d6c74b2011ff0710778cf46764234c25201f4ae4952d5a5af310",
-   "baseline_sha256": "e58810c28e10a46212fb9fcad61f13b5ae14b5b657ad0029aa7737f216d15f81",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "245d71e27bcd15583707f64ee70f177e56c4a3e92091f39d9039a81002103640",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/events-collapsed--web--dark.png": {
    "screen": "chat",
@@ -3246,10 +3151,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "394a63e1ec24a3d1468ce9731563dd7a740747baab3be402923b773fa56822c4",
-   "baseline_sha256": "729595231907e33e3fe70e53c0c5c2d6dcf2e2b844205e7a4143eac64063cc07",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "a3d7f9466eaa25fb88f05938441d27c29b48cac47f1ca7ecef5de89a8530da45",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagents--iphone--light.png": {
    "screen": "chat",
@@ -3280,10 +3184,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "38e3d4867f61d6f7b6e1194412fa27c7c1c852327586816d577473287ff49bcd",
-   "baseline_sha256": "542b3326e53d1ff13a20c7540cecd7aa40ae209a401ddfa979e7f198382f545d",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "1d0fc14d1cc41081c4df42d6394691891b5b9109538d69a92db556cf1ef2c14d",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagents--mac--dark.png": {
    "screen": "chat",
@@ -3292,10 +3195,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "c651d2175469e27f6f07e5f911ca49d86b25aae28afe41f4410d461b5495b054",
-   "baseline_sha256": "4760628ce479e5a6a8d8afeacd425d2b1275c43cb4e5786f51a8a6b5ce27d067",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "744903e578e001470700118f617bc55a3d553cef9a21e770ff53a95c270025ef",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagents--web--light.png": {
    "screen": "chat",
@@ -3304,10 +3206,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e621cd55eba37ac5c29016701eebc5fa7bc4b4103e64c9572b36847349a487da",
-   "baseline_sha256": "fb823c97b55e3739a5618f1d9e69c47cad8d80fbd3c2c64b674a6ce980401b81",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "87e774e268bc155d4a44e569255a5cbc899bdce01aea9a446a5a34a1cc6ee038",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagents--web--dark.png": {
    "screen": "chat",
@@ -3316,10 +3217,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "7c1862a8bf4dba070c3c8d4a247331c8a31c8c948e05e651c7a2b6d1a8da1c19",
-   "baseline_sha256": "6021cc6f464992b2efd884487d5613f2073e97dc02123c5e62876ceacfccec64",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "08414a196acb84c0b737b76db805ab635f3befbd8b889746f7c42f14099224bd",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagent-open--iphone--light.png": {
    "screen": "chat",
@@ -3350,8 +3250,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "07ec366bfb33253f57008696e8794f3d785d85d3ec605694f99578d3c0bc1ee1",
-   "baseline_sha256": "c44033864c8a109122772859db7d06c9fdc4d1d4af8f1bc5b1879ed5ef580a21"
+   "sha256": "732b0f9cd09725c5bdb7640676e6f49f6f221d563278ef761b9bfd643d9d609e",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagent-open--mac--dark.png": {
    "screen": "chat",
@@ -3360,8 +3261,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "e203e897763c29dfe0ee0ebfa6d92c9e0255c83736d518a1ffc510c132097174",
-   "baseline_sha256": "77c6a47afa19f54e4919956dddc76bdafac1b92578d1356ee12e67b135362598"
+   "sha256": "db2d9dff507ca16907f1fa9dac68f9309410f2853669fdc83c9c01bd48bba8da",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagent-open--web--light.png": {
    "screen": "chat",
@@ -3370,8 +3272,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "188664a961389ae6d3ec92b87ccd7d6750fd09fdfe1424011cae8b756d5645f0",
-   "baseline_sha256": "45149b27aa6ab4166836eeced57fdd9738c115c479bd2223d74225c8c32cec4b"
+   "sha256": "04783959203471196a900f4861b30c5a65c6b2f5d472a656a5bedd4aff3cfd0c",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/subagent-open--web--dark.png": {
    "screen": "chat",
@@ -3380,8 +3283,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ee8336e04eda25fcc0fa9ec0fdf6527e5f41aab694b20f0c77af11734e011271",
-   "baseline_sha256": "abf0e491b47a197cda708c7fe66289a24ebb55461fe04a14e46ccecd4ff9d4bc"
+   "sha256": "b3a0f04beb55055261d18b1f8a08c6b1c81cef659a42ba36fb1a897c5c23d272",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/media-tall--iphone--light.png": {
    "screen": "chat",
@@ -3570,7 +3474,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "6ffc66b60d591ef24ffde5995b8496df78a350ddaeb4852bfaec96c5e35ba02b"
+   "sha256": "fab8e8670c3663d215a9ab7f6b637b3f71a8f3399c4a036f2f23e1bfc60b2fa8"
   },
   "chat/coordinator-menu--iphone--light.png": {
    "screen": "chat",
@@ -3579,7 +3483,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "6aba6e2cdaefa6a0e1363c1f750ae2b07af0e46ee771c07d6615603f2424ae53"
+   "sha256": "179b18f92fe554a3b0f7b34d629828a6f89d92cf73b9c0512ad960d83196c90a"
   },
   "chat/coordinator-menu--mac--dark.png": {
    "screen": "chat",
@@ -3588,8 +3492,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "75e2f5a5d42ca15b740f2adbac37e22e6ca0623d6896d424e2faca0474c27128",
-   "baseline_sha256": "7b2e18680f3ad96905809225187448d8020bdcd014d6875c4a0192649c2d95eb"
+   "sha256": "9efb8dc234c4000c9d7a1b0f8c318a20433fc07c0358187e3584750bc88fb931"
   },
   "chat/coordinator-menu--mac--light.png": {
    "screen": "chat",
@@ -3598,8 +3501,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "4df3e59dc2c22602076f6e3b8e0fc5f91425dc1d5684215de813795c252d5998",
-   "baseline_sha256": "ed6d3b4095accde56b0c5498192b1938d20fcac66ad86f0f754be13e2797a113"
+   "sha256": "3a2d78839bf611486894c242292edd9bcc3be47ff6a4784f98fd07629b0a6f19"
   },
   "chat/coordinator-menu--web--dark.png": {
    "screen": "chat",
@@ -3608,8 +3510,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "3adef6207bd3f87a8992c91686aeb05c4cffc3e77b23e62c3df3cf42ee048c6f",
-   "baseline_sha256": "84b5447d1a43a90a08a50da496b47bb4d5097596c1f4ebeb398799452e814b09"
+   "sha256": "688fd55bab3394488615333a20b7e67bde42fc5a1f7263d0646cf0dc067972bc"
   },
   "chat/coordinator-menu--web--light.png": {
    "screen": "chat",
@@ -3618,8 +3519,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "b079b5048ad6f40b31f09fdf697b6e66ab1dcd3aeaf81dc47312f5cc28566352",
-   "baseline_sha256": "1e14824aff138e56747dacf988729df8dbe108132b4bcc49c849aba5dce01bbe"
+   "sha256": "5c4dfb76da723dee70aa68b9b98e9a4f9edb6534ded656668ff8ede0cf266969"
   },
   "chat/helpers-menu--iphone--dark.png": {
    "screen": "chat",
@@ -3628,9 +3528,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "71972d26026a7304622cceda58ecf34fe8e8f56bf66f001db5666bd8ba9004b5",
-   "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
-   "build": "2026-12-22-rows"
+   "sha256": "6044d3bccaf4b2c5e28a42ccb23477c67bb5988b1bd13668bc1761952097852e"
   },
   "chat/helpers-menu--iphone--light.png": {
    "screen": "chat",
@@ -3639,9 +3537,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "bf88b282b3960b5e4ba4c8797e877de43990e798f7acd0757faf5ff986a46f3b",
-   "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
-   "build": "2026-12-22-rows"
+   "sha256": "ce507cea64883f4ebef2acdd0f5c69badb89802a2bb027e4ab284e8d03901aa1"
   },
   "chat/helpers-menu--mac--dark.png": {
    "screen": "chat",
@@ -3650,10 +3546,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ea7ea7a9ed5d267ac98c0532724d7f60f5048213b2da9c686d2970cc487f110d",
-   "baseline_sha256": "19911776e6b7a9cb99d36328cc2ea142dd4dc2b6232845e11bb58424aa94f608",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "15fb4cde960fdcb21617856debf67b801aefa69930f53d2cc5c40ea81ddaae92"
   },
   "chat/helpers-menu--mac--light.png": {
    "screen": "chat",
@@ -3662,10 +3555,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "0b7b791022b03c5723945308f32443802417e94a0334dd4397ccdc7fdc9ddc4b",
-   "baseline_sha256": "a74dbff0251b1f2cf68e6d0daaad6a6565202d5c7f5069e0d9b99ad977e07bff",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "5dac9f2d14e7ed7566a3a0c1e556aab436ee86a64862b286d50cdf0b957e6a0f"
   },
   "chat/helpers-menu--web--dark.png": {
    "screen": "chat",
@@ -3674,10 +3564,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "6807dd8360cf7549a202ac439ad10f7203e1cd0f7161dac8acc2d03318b9025c",
-   "baseline_sha256": "bbd8eeb5664b6d7fcb9ad135c9763d36e39a54d895d74ff6e1d51e2bd8e856e5",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "f98b769ef64a515dbaace31137ab5ce7e4cdea70ad47baeda53e9c9dff984a35"
   },
   "chat/helpers-menu--web--light.png": {
    "screen": "chat",
@@ -3686,10 +3573,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "74751088a37222f3fb9c089c5cebed5ecd403150f0e3b2aee41bd3e3008476f2",
-   "baseline_sha256": "2e694bbb6ad8f50d98ba2610ffdea1d3923fccbd10d2f6faa79add53cf92d07f",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "d91c70aa63b91ba92cd9535797ab9018a6c8ee0f068d2d59abd4261867889abb"
   },
   "chat/jump-sent--iphone--dark.png": {
    "screen": "chat",
@@ -3720,10 +3604,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "64f130fd4723194768561e179cd37c4e8e20708a38d0f694d972de42c86aa3b7",
-   "baseline_sha256": "a447a47e2b22838c3ccc80825a8d1f05df4a34d2e25c65bd38f4b1de81fa2af1",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "be305f4372049bbd0e3e62ca10be0d9466da7858e2ac1533627b721fb8ccdcc7",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/jump-sent--mac--light.png": {
    "screen": "chat",
@@ -3732,10 +3615,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "b062eca586ee6740fe61339be6aca739665a0f0ef14fadbddcba8d3adc18be58",
-   "baseline_sha256": "06dcb14fa8d18f9f68b65fa05a98065c66a99d4b558a289ab6e30bcb1e01e835",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "339c4b30ead2f76bf242430d4e2183f661a8a700135105ca8f3878b796e9172a",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/jump-sent--web--dark.png": {
    "screen": "chat",
@@ -3744,10 +3626,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "512adfa25617d746b8942f6293c1a42399443f61c65ee8003855f18b0e73d20c",
-   "baseline_sha256": "d64d4dfb63dbd9865722325e270dc9812e344988403f604d5812ac09409fd3ca",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "13d62a97e8b47767baef01712a7f487a4f39b2f7cbe745e477541b1bcde65380",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/jump-sent--web--light.png": {
    "screen": "chat",
@@ -3756,10 +3637,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "ec70d243ea600c5a0b8f287914eb0b968ac9c0ae2a021a6e5312a02909a5227b",
-   "baseline_sha256": "d74b1eb94953e56ccbcac780b08119fe8c5229822e88a0135dacc80007805ec7",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "2854c0160dd9c99e570eeb7bf95df864e6b7c6c529dfeaf18bd59516a20ced06",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/message-actions--iphone--dark.png": {
    "screen": "chat",
@@ -3790,10 +3670,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "f6e391d9c277139ef8d3227ec9934f02d4d23c975b63a5234d41ebac252a9ffb",
-   "baseline_sha256": "941e1adfdb752625c96dc5abc7e96d84ade9f523fbe610fd7cc87b1c591ee782",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "b06f16fd3e3acf755526c793d0326bcf275aa88c49c06b4c3ed8998c81398851",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/message-actions--mac--light.png": {
    "screen": "chat",
@@ -3802,10 +3681,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "09095cbbe4aba8840afbd424c02559b98f28ec0d46dfba8f6247eff71fd2bdaf",
-   "baseline_sha256": "104552ee4dadc0b5def3972239bc80685ce580464366d41c87e044b7d0647b8e",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "17ecba20900153ae3d9356ba1a913db86ef82569de5673a0fc12811139abb4c7",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/message-actions--web--dark.png": {
    "screen": "chat",
@@ -3814,10 +3692,9 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ff308e157af0b70c7794b9c02c148f47811bc9e39d0117973b6cb744cf7ccd54",
-   "baseline_sha256": "1ee72aebf89fb22a16c2cab2e430671e9c75dc5a05d362ce442c6025308e6eca",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "10666b5ab18f264a6a105ec159c518487489d3a55e469c0a954c0a2828aeaeb2",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/message-actions--web--light.png": {
    "screen": "chat",
@@ -3826,10 +3703,9 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "ee26d770e93e3e2f359a727423383e7c9f73db66f7233f6e0a1cb0f23121d4d0",
-   "baseline_sha256": "47607397d22d1d5292aa59dec201c7559743ac8e4233c5449d0636e0339dc0f8",
-   "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-   "build": "2026-12-23-websync"
+   "sha256": "398e1a393449d71636b729c4ab71933d05eef2a967514fb6e93d2c9c860d79e6",
+   "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+   "build": "2026-12-24e-websync"
   },
   "chat/phone-header--iphone--dark.png": {
    "screen": "chat",
@@ -3856,8 +3732,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "f43f49c23e3efbbe3a9a56bc41b65f6324711122192f352ae5fbd02ffc6fdc1e",
-   "baseline_sha256": "ef8ffe40f3745ab49bd130e3150c6ee7b7717e38d550abe9872084c3ccffe3f3"
+   "sha256": "bd3aaa03aaf6510d0b71a4c8947f822328b4f9640ab9813919ba1748b7dfe33e"
   },
   "chat/quiet-expanded--iphone--light.png": {
    "screen": "chat",
@@ -3866,8 +3741,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "52a9a2cf381fd1c28343c9165c72b98338e4a6059d4bf73d935750c5e3b88372",
-   "baseline_sha256": "fd826f17141e37e06dca9e9cc5a85a6b0427ca8669b1005801892a2e89dc12b3"
+   "sha256": "6e23298719ccd81d88d4a088f73ce0f0994b81229d01b73157a37cf1d7bd0a3b"
   },
   "chat/quiet-expanded--mac--dark.png": {
    "screen": "chat",
@@ -3876,8 +3750,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "7f0b12b44382169ba31261051e828332d227789cb804c8c3f4e48613a832e8bf",
-   "baseline_sha256": "c165e0529e0044669f7ea7503d78dd6a4de2e1c802f9abc740f0dff3e70f98a4"
+   "sha256": "8afcb9c27b33c1a8f345fa80837dc417e6e09fef000add9373c62a36727a986c"
   },
   "chat/quiet-expanded--mac--light.png": {
    "screen": "chat",
@@ -3886,8 +3759,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "efb33a2bbedf291b5db4bae9699b62988bc14b43c0edc9c7b64fdb48b229a4e2",
-   "baseline_sha256": "cb7c24d0b9d1bb0a28f4e3026b352e5f27dc92995803ab7cd9f3d2bafaadaf73"
+   "sha256": "2ca6779a52427651e67f08a97f074c0f1b7c40998215e644adecca46faba8f23"
   },
   "chat/quiet-expanded--web--dark.png": {
    "screen": "chat",
@@ -3896,8 +3768,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "f2d87ced6630eba99a8ea63b7857ccf87acfa94879c7f9bea7ea40a2855e2b29",
-   "baseline_sha256": "8f9c11ff106b8395e1e60b24613dab0c2fbea0fd8181b8e433e25d4f00bd6d5c"
+   "sha256": "d8c82bfc71fb2df97e8a4eeb40f9b9f28354d932522519f91e8992b87ced87eb"
   },
   "chat/quiet-expanded--web--light.png": {
    "screen": "chat",
@@ -3906,8 +3777,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "9822bada6d9e91ff89848f437f2adc344d33778136cba680407489091e730b81",
-   "baseline_sha256": "9461f4145eecb92ecf7abfb589b5265ddefb0cfe999201ef973fdb9e085edc63"
+   "sha256": "9472f680311aac19385dce16dcdc3a49dbf096ab32c83b3f7bb10384f26bbb17"
   },
   "for-you/tabs-more--mac--dark.png": {
    "screen": "for-you",
@@ -3952,8 +3822,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "e401e5fc6a531643e26697d3ad23eb95d5ee191f0245dbbcf01d41bff589142a",
-   "baseline_sha256": "605536534397bd264b318eba19651fb01ad08cd0d75045d75f8a92563690fe74"
+   "sha256": "e51d17ee5e2576e222b1f52164632c3c1f7db481340628ae3dde6599d3522486"
   },
   "chat/message-actions-continuation--web--light.png": {
    "screen": "chat",
@@ -3962,8 +3831,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "824019d109057cdc9031fc771b1a16be36fc90f13a75392db2c1c5eecc0d101d",
-   "baseline_sha256": "2925314279aaf2c00962fc0af457199785bcae5445783ece0688c7795728937c"
+   "sha256": "dc7ca636acaebfa14fc4b33d1bd0a5c16254abf8f8708860b40401de5176ccbe"
   },
   "chat/message-actions-continuation--mac--dark.png": {
    "screen": "chat",
@@ -3972,8 +3840,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "9330d06a3ebb48a3b0d7ccabe39f6232dd9e7000277f39494c4a5dddb583bd67",
-   "baseline_sha256": "1952f60aab24be9c3d695dcfa11e95140ce2c3d09aee13e61130e8620b6892e1"
+   "sha256": "f545024f3f3644659698f65e0bfd8805c13f08174457d85f57206ee7982cf2c6"
   },
   "chat/message-actions-continuation--web--dark.png": {
    "screen": "chat",
@@ -3982,8 +3849,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "e414d8465ea1cf9c53309c390b5b095abb5180981f99b8b1e99056f0a8215c54",
-   "baseline_sha256": "640a564497ad8c09b3e5cfe7f137f7061c12d3d2a36a2d9396f6448871e9171e"
+   "sha256": "965321fe9329181b2a67b8303f2e84109f290da0ecc4b61096499c0d1483add3"
   },
   "chat/coordinator-header--mac--dark.png": {
    "screen": "chat",
@@ -4082,8 +3948,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "e4b2cbf6d45c85f7b3c0b5199e84e8a3bf41b1a15b41fbdef00efa10a0a164e0",
-   "baseline_sha256": "00b2c6c2401dcb96ecad8ae7326b6a29ded47911d3d4abaf9ef5676c2f139cc5"
+   "sha256": "ffa3e5e12cf675525eb244e5811002d1466d35d6c77af432a7b0a8abcf89ada1"
   },
   "chat/permission-pending--iphone--light.png": {
    "screen": "chat",
@@ -4092,8 +3957,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "23f4195e922d2b2b5a70500ba3f8a9d18d2752f0a00d2919484a0d5f24b5f000",
-   "baseline_sha256": "50801fb5b6ef6e00841aaa4db7c12a43e2358eb19ad185c145c01556d7552b98"
+   "sha256": "ad3dd3ab72fda0b18eb90f9e06513d3b92362a89ff825b304e1abac03ea63f22"
   },
   "chat/permission-pending--mac--dark.png": {
    "screen": "chat",
@@ -4102,8 +3966,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "28dd6e0b2a604024d93e533d0d4650113f948b98185dadfe3b1ed296451b503a",
-   "baseline_sha256": "93b2c836255a8b383b44a47c8a04fcac540bd786411346e43012f648715c7874"
+   "sha256": "71987cf50c7f093b7a4053c5bedc17042ddd881f6f214dc3729980e6294da7a6"
   },
   "chat/permission-pending--mac--light.png": {
    "screen": "chat",
@@ -4112,8 +3975,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "42387444f5c2b3bce5c2d9fcda9541419374d5ba5b2b273ebc32025d569f3c1b",
-   "baseline_sha256": "4403dd48065dfa33d1108aeaff2c4ed3a0ec4f60018caa04c6c9ca06c0bdb898"
+   "sha256": "17f0a653c924f4214ecdb534a4fb312a854e176347857db16606dc1308225448"
   },
   "chat/permission-pending--web--dark.png": {
    "screen": "chat",
@@ -4122,8 +3984,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "0171e123cc01215e83b495d7c3cacb09e0190a751d05dc954ab1505a161331fe",
-   "baseline_sha256": "4246616590324b7d1a0cf6a186c0302ec8b2acdb0c267b3fd984e42bbc6128fa"
+   "sha256": "68f967d1980925117997bf0b636d4dc10bb39884b308250919541b456a3970ab"
   },
   "chat/permission-pending--web--light.png": {
    "screen": "chat",
@@ -4132,8 +3993,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "58183ce5dccd8b6c3a3218bc9e24a51b96e5fc482a3fbe75dc7c590c7987d08e",
-   "baseline_sha256": "5b0f3bda65a160d20b1d42041f5ba024a006d08a072056d02020c7063c0e4cb0"
+   "sha256": "39fcfbc784c81f9d66d207e5f2d1cf1105c5a945d7c102c5d2bd965f776813dd"
   },
   "chat/subagent-sheet--mac--dark.png": {
    "screen": "chat",
@@ -5034,6 +4894,42 @@
    "width": 1600,
    "height": 801,
    "sha256": "62ff3f591d7035be8eb42593694912034d742f55578c67e7d9f7dd2dda807b1b"
+  },
+  "chat/header-meters-one--mac--light.png": {
+   "screen": "chat",
+   "state": "header-meters-one",
+   "platform": "mac",
+   "theme": "light",
+   "width": 1440,
+   "height": 801,
+   "sha256": "b5ea7303810205fa981ca576f41088d2530ffd0ebe1526b6cea339c3e495fe4d"
+  },
+  "chat/header-meters-one--mac--dark.png": {
+   "screen": "chat",
+   "state": "header-meters-one",
+   "platform": "mac",
+   "theme": "dark",
+   "width": 1440,
+   "height": 801,
+   "sha256": "f1cb20cfc323bf3c04ff3b93acaf63c88f200b56551b18b6f363dcabfeca1f17"
+  },
+  "chat/header-meters-one--web--light.png": {
+   "screen": "chat",
+   "state": "header-meters-one",
+   "platform": "web",
+   "theme": "light",
+   "width": 1440,
+   "height": 801,
+   "sha256": "192b4cd97ae2e5cc55bd28b4fb0e59ae0240600a6cd5d1bba1cf5cb231a10710"
+  },
+  "chat/header-meters-one--web--dark.png": {
+   "screen": "chat",
+   "state": "header-meters-one",
+   "platform": "web",
+   "theme": "dark",
+   "width": 1440,
+   "height": 801,
+   "sha256": "c19f3155a06db573e97028727d1d2ae8d5659df2dcaedf1b00bcca99e7796480"
   }
  },
  "screen_builds": {
@@ -5054,19 +4950,19 @@
    "rendered_from_sha256": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
    "browser": "Playwright Chromium headless shell 159",
    "render": {
-    "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1, mw=1600 in header-meters",
-    "viewport": "390 × 845 on iPhone, 1280 × 801 at desktop default, 900 × 801 in narrow states, 1600 × 801 in header-meters",
+    "platform_flags": "dev=phone|mac|web, mw=1280 on desktop, theme=light|dark, chrome=0, nofit=1, capfreeze=1, mw=1600 in header-meters, mw=1440 in header-meters-one",
+    "viewport": "390 × 845 on iPhone, 1280 × 801 at desktop default, 900 × 801 in narrow states, 1600 × 801 in header-meters, 1440 × 801 in header-meters-one",
     "scale": 1,
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
+    "note": "Each refreshed frame is a single browser screenshot. Inherited references keep their original build records."
    },
    "states": {
     "answered": {
      "description": "Answered reply",
-     "action": "answer",
-     "flags": "syschat=1"
+     "action": "Approve the first reply, show the closed item, and scroll to the latest messages",
+     "flags": "screen=convos&pv=chat&syschat=1&chat=ch7"
     },
     "audio": {
      "description": "Audio caption and inline audio player",
@@ -5089,8 +4985,8 @@
      "description": "Coordinator menu with Routines and display choices",
      "action": "menu",
      "flags": "screen=coordwin",
-     "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-     "build": "2026-12-23-websync"
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     },
     "events-collapsed": {
      "description": "events collapsed",
@@ -5109,7 +5005,8 @@
     },
     "events-running": {
      "description": "events running",
-     "action": "scroll:.r37l-group"
+     "action": "scroll:.r37l-group",
+     "flags": "screen=convos&pv=chat&eventcase=running"
     },
     "file-badges": {
      "description": "File badges",
@@ -5134,11 +5031,15 @@
     "header-fold": {
      "description": "Header fold",
      "action": "menu",
-     "flags": "screen=convos&pv=chat"
+     "flags": "screen=convos&pv=chat&chat=ch7",
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     },
     "helpers-menu": {
      "description": "Rooms and one Helper sessions entry",
-     "action": "menu"
+     "action": "menu",
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     },
     "jump-sent": {
      "description": "Send confirmation while reading above the latest message",
@@ -5170,9 +5071,10 @@
     },
     "quiet-expanded": {
      "description": "Expanded Quiet event group",
-     "action": "quiet-expanded",
-     "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-     "build": "2026-12-23-websync"
+     "action": "Open the group of 7 background events and scroll it into view",
+     "flags": "screen=convos&pv=chat&chat=ch1&quietdemo=1",
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     },
     "reply": {
      "description": "Pending reply card",
@@ -5206,14 +5108,12 @@
     "subagent-open": {
      "description": "Read-only helper pane and sibling switcher",
      "action": "subagent-open",
-     "flags": "screen=convos&pv=chat&chat=ch1&mode=standard",
-     "rendered_from_sha256": "d2447c3e800e95bb08c2be28f12e1d3d183d964e95c299f97ab48162765c640a",
-     "build": "2026-12-24d-websync"
+     "flags": "screen=convos&pv=chat&chat=ch1&mode=standard"
     },
     "subagents": {
      "description": "Mixed provider chips with done, running and failed badges",
      "action": "helpers",
-     "flags": "screen=convos&pv=chat"
+     "flags": "screen=convos&pv=chat&chat=ch1&mode=standard"
     },
     "video": {
      "description": "Video",
@@ -5226,31 +5126,31 @@
      "flags": "screen=convos&pv=chat&media=1"
     },
     "media-tall": {
-     "build": "new-look web design harness",
      "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
      "case": "aspect-agent",
      "focus": "media-tall",
-     "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106"
+     "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
+     "build": "new-look web design harness"
     },
     "media-wide": {
-     "build": "new-look web design harness",
      "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
      "case": "aspect-agent",
      "focus": "media-wide",
-     "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106"
+     "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
+     "build": "new-look web design harness"
     },
     "media-tiny": {
-     "build": "new-look web design harness",
      "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
      "case": "aspect-agent",
      "focus": "media-tiny",
-     "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106"
+     "rendered_from_sha256": "00950b55b64ff6a46a5c2bfa659c295117cb057814d8cc9756b32af8fa97b106",
+     "build": "new-look web design harness"
     },
     "message-actions-continuation": {
      "description": "Hover actions on a continuation bubble",
      "action": "continuation",
-     "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-     "build": "2026-12-23-websync"
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     },
     "permission-answered": {
      "description": "Allowed and denied permissions folded into Quiet activity",
@@ -5263,8 +5163,8 @@
      "description": "Quiet permission cards, including Allow Read with input folded under Details",
      "flags": "screen=convos&pv=chat&chat=ch1&quietdemo=1",
      "action": "permission-pending",
-     "rendered_from_sha256": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
-     "build": "2026-12-24c-websync"
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     },
     "subagent-sheet": {
      "description": "Read-only helper reading sheet at 900px",
@@ -5354,6 +5254,14 @@
      "viewport_width": 1600,
      "rendered_from_sha256": "d2447c3e800e95bb08c2be28f12e1d3d183d964e95c299f97ab48162765c640a",
      "build": "2026-12-24d-websync"
+    },
+    "header-meters-one": {
+     "description": "Regular desktop chat with the Session status gauge and only the first inline meter column",
+     "flags": "screen=convos&pv=chat&chat=ch7",
+     "action": "none",
+     "viewport_width": 1440,
+     "rendered_from_sha256": "644b4e9c1b7a5b8f20f60964ea77de5efdce1bb1269bc11b885f0fb09a094f3d",
+     "build": "2026-12-24e-websync"
     }
    }
   },
@@ -5370,15 +5278,13 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
+    "note": "Each refreshed frame is a single browser screenshot. Inherited references keep their original build records."
    },
    "states": {
     "list": {
      "description": "Running and idle subagents; unread counts",
      "action": "idle",
-     "flags": "screen=convos&pv=list&sidesub=1&sidesubfix=1",
-     "rendered_from_sha256": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-     "build": "2026-12-23-websync"
+     "flags": "screen=convos&pv=list&sidesub=1&sidesubfix=1"
     },
     "unread-overflow": {
      "description": "Unread badge overflow",
@@ -5400,7 +5306,7 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Unchanged references retain their previous build provenance. Some frames retain pixels from the previous reference outside the updated regions."
+    "note": "Each refreshed frame is a single browser screenshot. Inherited references keep their original build records."
    },
    "states": {
     "lightbox": {
@@ -5431,23 +5337,19 @@
    "states": {
     "overview": {
      "flags": "boxes=usage",
-     "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "none"
     },
     "day-account": {
      "flags": "boxes=usage",
-     "action": "day",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "day"
     },
     "month-machine": {
      "flags": "boxes=usage",
-     "action": "month",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "month"
     },
     "custom-range": {
      "flags": "boxes=usage",
-     "action": "custom",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "custom"
     }
    },
    "render": {
@@ -5480,13 +5382,11 @@
    "states": {
     "tiles": {
      "flags": "add27=all",
-     "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "none"
     },
     "list": {
      "flags": "add27=all",
-     "action": "list",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "list"
     }
    },
    "render": {
@@ -5517,13 +5417,11 @@
    "states": {
     "now": {
      "flags": "screen=boxes",
-     "action": "none",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "none"
     },
     "usage": {
      "flags": "screen=boxes",
-     "action": "click:.r35n-tabs button:has-text(\"Usage\")",
-     "rendered_from_sha256": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623"
+     "action": "click:.r35n-tabs button:has-text(\"Usage\")"
     }
    },
    "render": {
@@ -5640,7 +5538,7 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
+    "note": "Each refreshed frame is a single browser screenshot. Inherited references keep their original build records."
    },
    "web_commit": "b40d303b484384382f423d52ef028f51e6c770da",
    "web_address_render": {
@@ -5677,7 +5575,7 @@
     "animations": "disabled",
     "locale": "en-US",
     "time_zone": "UTC",
-    "note": "Unchanged frames retain their previous build provenance. The Coordinator transfer row and iPhone audio caption retain parent pixels outside the updated areas."
+    "note": "Each refreshed frame is a single browser screenshot. Inherited references keep their original build records."
    },
    "states": {
     "detail-question": {
