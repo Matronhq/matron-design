@@ -2,7 +2,7 @@
  "format": 1,
  "spec_rev": {
   "for-you": 9,
-  "chat": 15,
+  "chat": 16,
   "chats-list": 7,
   "item-panel": 7,
   "usage": 2,
@@ -952,6 +952,74 @@
      "web": {
       "light": "surface.page",
       "dark": "surface.page"
+     }
+    }
+   },
+   "additional_states": {
+    "coordinator-header": {
+     "lane.padding-left": {
+      "mac": {
+       "dark": 14,
+       "light": 14
+      },
+      "web": {
+       "dark": 14,
+       "light": 14
+      }
+     },
+     "composer.inset": {
+      "mac": {
+       "dark": 14,
+       "light": 14
+      },
+      "web": {
+       "dark": 14,
+       "light": 14
+      }
+     }
+    },
+    "header-meters": {
+     "lane.padding-left": {
+      "mac": {
+       "light": 14,
+       "dark": 14
+      },
+      "web": {
+       "light": 14,
+       "dark": 14
+      }
+     },
+     "composer.padding-left": {
+      "mac": {
+       "light": 14,
+       "dark": 14
+      },
+      "web": {
+       "light": 14,
+       "dark": 14
+      }
+     }
+    },
+    "header-meters-one": {
+     "lane.padding-left": {
+      "mac": {
+       "light": 14,
+       "dark": 14
+      },
+      "web": {
+       "light": 14,
+       "dark": 14
+      }
+     },
+     "composer.padding-left": {
+      "mac": {
+       "light": 14,
+       "dark": 14
+      },
+      "web": {
+       "light": 14,
+       "dark": 14
+      }
      }
     }
    }
@@ -7900,6 +7968,48 @@
       "light": 16.8,
       "dark": 16.8
      }
+    },
+    "read.height": {
+     "iphone": {
+      "dark": 108.39,
+      "light": 108.39
+     },
+     "mac": {
+      "dark": 108.39,
+      "light": 108.39
+     },
+     "web": {
+      "dark": 108.39,
+      "light": 108.39
+     }
+    },
+    "read.target-height": {
+     "iphone": {
+      "dark": 16.8,
+      "light": 16.8
+     },
+     "mac": {
+      "dark": 16.8,
+      "light": 16.8
+     },
+     "web": {
+      "dark": 16.8,
+      "light": 16.8
+     }
+    },
+    "read.target-width": {
+     "iphone": {
+      "dark": 342,
+      "light": 342
+     },
+     "mac": {
+      "dark": 715,
+      "light": 715
+     },
+     "web": {
+      "dark": 715,
+      "light": 715
+     }
     }
    },
    "additional_states": {
@@ -8276,7 +8386,7 @@
  },
  "screen_builds": {
   "for-you": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
-  "chat": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
+  "chat": "00a99fc1a132da8f4d9c9f4623da80059de2834163e02b2a67ffba68fb62bba8",
   "chats-list": "b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc",
   "item-panel": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",

@@ -1,7 +1,7 @@
 ---
 screen: chat
-rev: 15
-prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
+rev: 16
+prototype_build: 00a99fc1a132da8f4d9c9f4623da80059de2834163e02b2a67ffba68fb62bba8
 platforms: iphone, mac, web
 uses: message-bubble, author-run, steps-card, reply-card, media-card, file-card, chat-actions, message-actions, jump-control, reading-sheet, permission-card, item-row, staged-attachment, session-usage, quiet-activity
 ---
@@ -52,7 +52,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | message-actions-continuation | state-message-actions-continuation.json | mac, web | light, dark | Hover actions on a continuation bubble |
 | jump-sent | state-jump-sent.json | iphone, mac, web | light, dark | Send confirmation while reading above the latest message |
 | quiet-expanded | state-quiet-expanded.json | iphone, mac, web | light, dark | Expanded Quiet event group |
-| permission-pending | state-permission-pending.json | iphone, mac, web | light, dark | Allow Read with collapsed Details |
+| permission-pending | state-permission-pending.json | iphone, mac, web | light, dark | Allow Read with the file path above collapsed Details |
 | permission-command | state-permission-command.json | iphone, mac, web | light, dark | A long built-in command wraps in full |
 | permission-answered | state-permission-answered.json | iphone, mac, web | light, dark | Allowed and denied permissions in expanded folded activity |
 | tasks-panel | state-tasks-panel.json | iphone, mac, web | light, dark | Tasks and decisions with reorderable rows |
@@ -72,13 +72,13 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 ## Rules
 
 ### CH-1 Lane
-- rule: A single scroll lane; above 700 pane width centre the inner frame at clamp(860, 78% of pane, 1120), with at least 14 inset on each edge; composer and summary share the alignment. Narrow screens use their available width.
-- states: conversation
-- tokens: width.chat-frame-min, width.chat-frame-max, width.chat-percent, width.chat-breakpoint, space.panel-gutter
+- rule: Fill the pane with a single scroll lane, leaving a 14px gutter (space.panel-gutter) on each side. Cap the inner frame at 1400px and centre it only when the pane is wider than the frame plus both gutters. Align the composer, summary, find bar and floating controls to that frame.
+- states: conversation, coordinator-header, header-meters-one, header-meters
+- tokens: width.chat-frame-max, space.panel-gutter
 - measures: yes
 
 ### CH-2 Bubbles
-- rule: Agent prose has the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane. Agent prose and user bubbles use line.message (1.6), giving 20.8px lines on a 13px body and 24px lines on the iPhone’s 15px body. Give inline item, path and code reference pills border.hair (1px) vertical padding and space.2 (4px) horizontal padding inside the existing line box, leaving about 3px between pills on consecutive lines.
+- rule: Agent prose has the For you card material: surface.card, hairline, card radius and glass shadow, 8 by 10 padding. User bubbles are right-aligned with own-bubble fill and capped to 86% and 640 on wide panes; rich content remains in the lane. A Markdown table uses the bubble’s free width before its cells wrap. If it still cannot fit, it scrolls horizontally inside the bubble. Agent prose and user bubbles use line.message (1.6), giving 20.8px lines on a 13px body and 24px lines on the iPhone’s 15px body. Give inline item, path and code reference pills border.hair (1px) vertical padding and space.2 (4px) horizontal padding inside the existing line box, leaving about 3px between pills on consecutive lines.
 - states: conversation
 - tokens: surface.card, line.default, border.hair, radius.card, shadow.glass, space.4, space.5, surface.own-bubble, width.chat-bubble-phone, width.bubble-share, line.message, space.2
 - pairs: text.primary/surface.card, text.primary/surface.own-bubble
@@ -297,7 +297,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### CH-19 Quiet permissions
-- rule: Keep a pending permission request as a standalone card with a plain “Allow …?” title and Allow and Deny actions. Connector requests show the action in the title and put the tool name and input under Details. Built-in tools other than commands show the plain title, such as “Allow Read?”, with their raw input folded under Details. Show built-in commands in full with wrapping. Once answered, fold the outcome into Quiet activity.
+- rule: Keep a pending permission request as a standalone card with a plain “Allow …?” title and Allow and Deny actions. Connector requests show the action in the title and put the tool name and input under Details. Read, Write, Edit, NotebookEdit, Grep and Glob requests show their file or search target as one plain line under the title, with the raw input folded under Details. If the target cannot be shown faithfully, show the full raw input instead. Show built-in commands in full with wrapping. Once answered, fold the outcome into Quiet activity.
 - states: permission-pending, permission-command, permission-answered
 - tokens: text.primary, text.secondary, surface.card, space.2, space.3
 - measures: yes
@@ -351,3 +351,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 13 | 2026-12-23 | Share desktop panel placement and widths across item viewer, Tasks and helpers. Update the Tasks and helper references and specify how to reorder open tasks. Fold non-command permission input into Details and show a long command wrapping in full. Call the phone menu entry and desktop gauge Session status. Show regular desktop chats with one and two meter columns and fold Coordinator controls when needed. |
 | 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the Session status footer. Specify inline audio playback and caption leading. |
 | 15 | 2026-12-24 | Message line spacing changed from 1.42 to 1.6. The frames already showed 1.6. Specify inline pill padding and the 58px iPhone header, including its 6px top and 8px bottom padding. |
+| 16 | 2026-12-24 | Show file and search targets on Quiet permission cards. Fill the chat pane up to 1400px and let Markdown tables use the available bubble width before wrapping. |

@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 15,
+ "spec_rev": 16,
  "state": "permission-pending",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -70,6 +70,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
+   "sample-notes.txt",
    "Details",
    "Allow",
    "Deny",
@@ -142,6 +143,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
+   "sample-notes.txt",
    "Details",
    "Allow",
    "Deny",
@@ -360,6 +362,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
+   "sample-notes.txt",
    "Details",
    "Allow",
    "Deny",
@@ -579,6 +582,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
+   "sample-notes.txt",
    "Details",
    "Allow",
    "Deny",
@@ -799,6 +803,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
+   "sample-notes.txt",
    "Details",
    "Allow",
    "Deny",
@@ -1019,6 +1024,7 @@
    "Allow",
    "Deny",
    "Allow Read?",
+   "sample-notes.txt",
    "Details",
    "Allow",
    "Deny",
@@ -1076,6 +1082,13 @@
     "parts": {}
    },
    {
+    "text": "sample-notes.txt",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
     "text": "Details",
     "status": "",
     "label": "",
@@ -1127,6 +1140,13 @@
     "parts": {}
    },
    {
+    "text": "sample-notes.txt",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
     "text": "Details",
     "status": "",
     "label": "",
@@ -1172,6 +1192,13 @@
    },
    {
     "text": "Allow Read?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "sample-notes.txt",
     "status": "",
     "label": "",
     "answered": false,

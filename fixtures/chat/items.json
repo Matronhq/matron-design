@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 15,
+ "spec_rev": 16,
  "states": [
   "conversation",
   "reply",
@@ -3613,6 +3613,13 @@
    },
    {
     "text": "Allow Read?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "sample-notes.txt",
     "status": "",
     "label": "",
     "answered": false,
