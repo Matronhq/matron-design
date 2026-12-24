@@ -66,7 +66,7 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | select-text | state-select-text.json | iphone, web | light, dark | Select text in the touch message menu on iPhone and narrow web |
 | staged-attachment | state-staged-attachment.json | iphone, mac, web | light, dark | Composer with image preview and inline removal |
 | staged-attachment-viewer | state-staged-attachment-viewer.json | iphone, mac, web | light, dark | Staged image viewer with Remove |
-| usage-footer | state-usage-footer.json | mac, web | light, dark | Session Usage with model, effort and folder |
+| usage-footer | state-usage-footer.json | mac, web | light, dark | Session status popover with model, effort and folder |
 
 ## Rules
 
@@ -348,4 +348,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |
 | 12 | 2026-12-23 | Use reading sheets at narrow widths, fold answered permissions, and align the desktop header, Stop control, Coordinator menu and Tasks rows. |
 | 13 | 2026-12-23 | Share desktop panel placement and widths across item viewer, Tasks and helpers. Update the Tasks and helper references and specify how to reorder open tasks. Fold non-command permission input into Details and show a long command wrapping in full. Keep Session status on both desktop headers, show the regular chat’s two meter columns, and fold Coordinator controls when needed. |
-| 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the session Usage footer. Specify inline audio playback and caption leading. |
+| 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the Session status footer. Specify inline audio playback and caption leading. |

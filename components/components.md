@@ -45,5 +45,5 @@ Native API names the system control to prefer where one exists. Glass uses the s
 | permission-card | Quiet permission request | screen-local | pending connector or built-in tool with Details, pending command with wrapped command text, answered in folded activity | surface.card, text.primary, text.secondary | Disclosure and buttons | Details and buttons |
 | quiet-activity | Quiet activity | screen-local | active wake and compaction, folded outcomes, helper with Open, pending reminder with actions | type.meta, type.label, space.2, status.failed | Disclosure and buttons | Details and buttons |
 | staged-attachment | Staged image attachment | primitive | chip with Preview and Remove, viewer with Remove | space.2, radius.button, type.label | Buttons and native media view | Buttons and media dialog |
-| session-usage | Session Usage | screen-local | desktop footer with model, effort and working folder | type.meta, text.tertiary | Popover | Dialog |
+| session-usage | Session status footer | screen-local | desktop footer with model, effort and working folder | type.meta, text.tertiary | Popover | Dialog |
 | browser-passkey | Browser passkey | primitive | setup, awaiting device approval, ready, confirming, retry, answered | type.body, type.meta, text.secondary, status.failed | Device approval key on iPhone and Mac | Account settings and browser passkey prompt |

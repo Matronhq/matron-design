@@ -5343,7 +5343,7 @@
      "action": "Stage a sample image and pick Preview"
     },
     "usage-footer": {
-     "description": "Session Usage with model, effort and folder",
+     "description": "Session status popover with model, effort and folder",
      "flags": "screen=convos&chat=ch1&pv=chat&mode=developer",
      "action": "Open Usage for the selected chat"
     },
