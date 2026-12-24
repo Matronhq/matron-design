@@ -4354,7 +4354,7 @@
    "theme": "light",
    "width": 1600,
    "height": 801,
-   "sha256": "2f704aa4fbf4d2d1dec1a45a2a3acd0f91aac14e45afbf1cbfc2cefffe5557c1"
+   "sha256": "d91debaab47151c62590c67dde6190df238511ebfbc6e5d7bf6bf203b13e9f59"
   },
   "chat/header-meters--mac--dark.png": {
    "screen": "chat",
@@ -4363,7 +4363,7 @@
    "theme": "dark",
    "width": 1600,
    "height": 801,
-   "sha256": "dd1b70e23019d3e8c9dc8378b498bf8369f1ae1fc2d335e85625e97932bd572f"
+   "sha256": "6d6da9aca8a6fbd642db310bf4fb09d2ecf9830d4de4064535a746435d9b6fdb"
   },
   "chat/header-meters--web--light.png": {
    "screen": "chat",
@@ -4372,7 +4372,7 @@
    "theme": "light",
    "width": 1600,
    "height": 801,
-   "sha256": "de5575319e6a12e842c3613288f1f9e876a91f93c89148477cd2824b4de1f040"
+   "sha256": "a067baff4df91c19a641982263aad3cf0ca63d1a368a41828482338b5ba1fc9e"
   },
   "chat/header-meters--web--dark.png": {
    "screen": "chat",
@@ -4381,7 +4381,7 @@
    "theme": "dark",
    "width": 1600,
    "height": 801,
-   "sha256": "dc96b6acef31d1e08b539fde456cdb6faaa7cfd8ee5a174a261c377094ccaaf3"
+   "sha256": "62ff3f591d7035be8eb42593694912034d742f55578c67e7d9f7dd2dda807b1b"
   }
  },
  "screen_builds": {
