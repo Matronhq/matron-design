@@ -850,15 +850,6 @@
     "label": "",
     "answered": false,
     "parts": {}
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
-    }
    }
   ],
   "mac": [

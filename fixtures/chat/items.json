@@ -201,7 +201,7 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Needs you"
     }
@@ -210,7 +210,7 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Needs you"
     }
@@ -669,10 +669,10 @@
     "parts": {}
    },
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nClosed\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore",
+    "text": "Replied\n#109\nClosed",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Closed"
     }
@@ -699,7 +699,7 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Needs you"
     }
@@ -708,7 +708,7 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Needs you"
     }
@@ -797,7 +797,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -824,7 +824,7 @@
     }
    },
    {
-    "text": "+1\n\nFive views",
+    "text": "+1\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -833,7 +833,7 @@
     }
    },
    {
-    "text": "▶\n0:04\n\nMotion study · four seconds.",
+    "text": "▶\n0:04\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -842,7 +842,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\n\nMotion and matching still.",
+    "text": "▶\n9 MB\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -899,7 +899,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -926,7 +926,7 @@
     }
    },
    {
-    "text": "+1\n\nFive views",
+    "text": "+1\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -935,7 +935,7 @@
     }
    },
    {
-    "text": "▶\n212 KB\n\nMotion study · four seconds.",
+    "text": "▶\n212 KB\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -944,7 +944,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\n\nMotion and matching still.",
+    "text": "▶\n9 MB\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1001,7 +1001,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1028,7 +1028,7 @@
     }
    },
    {
-    "text": "+1\n\nFive views",
+    "text": "+1\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1037,7 +1037,7 @@
     }
    },
    {
-    "text": "▶\n0:04\n\nMotion study · four seconds.",
+    "text": "▶\n0:04\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1046,7 +1046,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\n\nMotion and matching still.",
+    "text": "▶\n9 MB\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1103,7 +1103,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1130,7 +1130,7 @@
     }
    },
    {
-    "text": "+1\n\nFive views",
+    "text": "+1\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1139,7 +1139,7 @@
     }
    },
    {
-    "text": "▶\n0:04\n\nMotion study · four seconds.",
+    "text": "▶\n0:04\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1148,7 +1148,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\n\nMotion and matching still.",
+    "text": "▶\n9 MB\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1205,7 +1205,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1232,7 +1232,7 @@
     }
    },
    {
-    "text": "+1\n\nFive views",
+    "text": "+1\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1241,7 +1241,7 @@
     }
    },
    {
-    "text": "▶\n0:04\n\nMotion study · four seconds.",
+    "text": "▶\n0:04\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1250,7 +1250,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\n\nMotion and matching still.",
+    "text": "▶\n9 MB\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1307,7 +1307,7 @@
     }
    },
    {
-    "text": "C\nCoordinator · 10:42\n\nPortrait landscape with a long caption that wraps at the edge of the picture.",
+    "text": "C\nCoordinator · 10:42\nPortrait landscape with a long caption that wraps at the edge of the picture.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1334,7 +1334,7 @@
     }
    },
    {
-    "text": "+1\n\nFive views",
+    "text": "+1\nFive views",
     "status": "",
     "label": "",
     "answered": false,
@@ -1343,7 +1343,7 @@
     }
    },
    {
-    "text": "▶\n212 KB\n\nMotion study · four seconds.",
+    "text": "▶\n212 KB\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1352,7 +1352,7 @@
     }
    },
    {
-    "text": "▶\n9 MB\n\nMotion and matching still.",
+    "text": "▶\n9 MB\nMotion and matching still.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1580,15 +1580,6 @@
     "answered": false,
     "parts": {
      "author": "AReviewer · 10:21"
-    }
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
     }
    }
   ],
@@ -1846,7 +1837,7 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Needs you"
     }
@@ -1855,7 +1846,7 @@
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {
      "status": "Needs you"
     }
@@ -2124,15 +2115,6 @@
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
     }
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
-    }
    }
   ],
   "events-expanded": [
@@ -2223,15 +2205,6 @@
     "label": "",
     "answered": false,
     "parts": {}
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
-    }
    }
   ],
   "events-running": [
@@ -2288,15 +2261,6 @@
     "parts": {
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
-    }
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
     }
    }
   ],
@@ -2400,15 +2364,6 @@
     "label": "",
     "answered": false,
     "parts": {}
-   },
-   {
-    "text": "",
-    "status": "",
-    "label": "Copy message",
-    "answered": false,
-    "parts": {
-     "placement": "sender row"
-    }
    }
   ],
   "subagents": [
@@ -3392,14 +3347,14 @@
     "text": "Replied\n#274\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {}
    },
    {
     "text": "Replied\n#257\nNeeds you",
     "status": "",
     "label": "",
-    "answered": false,
+    "answered": true,
     "parts": {}
    },
    {
