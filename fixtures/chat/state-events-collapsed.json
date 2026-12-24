@@ -738,6 +738,15 @@
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [

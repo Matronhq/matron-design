@@ -1092,6 +1092,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [

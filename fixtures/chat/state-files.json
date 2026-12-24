@@ -36,6 +36,8 @@
    "Design\t1200\t1150\tOn track",
    "Build\t3400\t3200\tOn track",
    "Review\t800\t740\tDone",
+   "A",
+   "Reviewer · 10:12",
    "MD",
    "note",
    "s.md",
@@ -114,6 +116,8 @@
    "Design\t1200\t1150\tOn track",
    "Build\t3400\t3200\tOn track",
    "Review\t800\t740\tDone",
+   "A",
+   "Reviewer · 10:12",
    "MD",
    "note",
    "s.md",
@@ -1088,12 +1092,12 @@
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AReviewer · 10:12",
+     "author": "A\nReviewer · 10:12",
      "body": "Random pick: docs/notes.md"
     }
    },
@@ -1176,6 +1180,15 @@
     "answered": false,
     "parts": {
      "author": "AReviewer · 10:21"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
