@@ -21,6 +21,7 @@
   "file-over-cap",
   "reply-media",
   "header-fold",
+  "header-meters",
   "events-collapsed",
   "events-expanded",
   "events-running",
@@ -3696,6 +3697,7 @@
     "answered": false,
     "parts": {}
    }
-  ]
+  ],
+  "header-meters": []
  }
 }

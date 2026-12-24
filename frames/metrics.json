@@ -2303,6 +2303,90 @@
     "header.metadata-gap": {
      "iphone": 6
     }
+   },
+   "additional_states": {
+    "header-meters": {
+     "header.width": {
+      "mac": {
+       "light": 1083,
+       "dark": 1083
+      },
+      "web": {
+       "light": 1083,
+       "dark": 1083
+      }
+     },
+     "header.height": {
+      "mac": {
+       "light": 69,
+       "dark": 69
+      },
+      "web": {
+       "light": 69,
+       "dark": 69
+      }
+     },
+     "gauge.width": {
+      "mac": {
+       "light": 32,
+       "dark": 32
+      },
+      "web": {
+       "light": 32,
+       "dark": 32
+      }
+     },
+     "gauge.height": {
+      "mac": {
+       "light": 32,
+       "dark": 32
+      },
+      "web": {
+       "light": 32,
+       "dark": 32
+      }
+     },
+     "meter1.width": {
+      "mac": {
+       "light": 119,
+       "dark": 119
+      },
+      "web": {
+       "light": 119,
+       "dark": 119
+      }
+     },
+     "meter1.height": {
+      "mac": {
+       "light": 27.28,
+       "dark": 27.28
+      },
+      "web": {
+       "light": 27.28,
+       "dark": 27.28
+      }
+     },
+     "meter2.width": {
+      "mac": {
+       "light": 106,
+       "dark": 106
+      },
+      "web": {
+       "light": 106,
+       "dark": 106
+      }
+     },
+     "meter2.height": {
+      "mac": {
+       "light": 27.28,
+       "dark": 27.28
+      },
+      "web": {
+       "light": 27.28,
+       "dark": 27.28
+      }
+     }
+    }
    }
   },
   "PA-1": {
@@ -7231,6 +7315,16 @@
       "dark": "auto",
       "light": "auto"
      }
+    },
+    "panel.width": {
+     "mac": {
+      "light": 380,
+      "dark": 380
+     },
+     "web": {
+      "light": 380,
+      "dark": 380
+     }
     }
    },
    "additional_states": {
@@ -7494,7 +7588,7 @@
  },
  "screen_builds": {
   "for-you": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
-  "chat": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
+  "chat": "d2447c3e800e95bb08c2be28f12e1d3d183d964e95c299f97ab48162765c640a",
   "chats-list": "0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5",
   "item-panel": "f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03",
   "usage": "53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623",
@@ -7530,6 +7624,16 @@
    ],
    "web": [
     900,
+    801
+   ]
+  },
+  "chat/header-meters": {
+   "mac": [
+    1600,
+    801
+   ],
+   "web": [
+    1600,
     801
    ]
   }

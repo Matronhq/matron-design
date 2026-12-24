@@ -21,9 +21,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 ## Rules
 
 ### IP-1 Presentation
-- rule: Keep the originating chat in place when opening an item, Tasks or a helper. On desktop, place all three panels beside the chat at 1100px and wider, overlay the chat from 1000px to under 1100px, and use reading sheets below 1000px. This replaces the split panes the Mac app keeps below 1000pt today. The desktop item viewer and Tasks share a default width of 380px and resize from 320px to 520px. Use a reading sheet on iPhone, where the native large detent is allowed. On Mac, start the sheet below the window buttons, about 28pt from the window top, or use a native window sheet. Dim the Mac window behind the sheet and keep the window buttons above the scrim. Omit the touch grabber on Mac. On web, start the sheet 16px below the page top. In the browser reference, the scrim starts below the simulated browser bar. Extend the sheet surface to the bottom edge. Keep the body scrollable and the reply footer in flow below it, with content and footer above the bottom safe area or keyboard. Closing an item returns to the originating scroll position.
+- rule: Keep the originating chat in place when opening an item, Tasks or a helper. On desktop, place all three panels beside the chat at 1100px and wider, overlay the chat from 1000px to under 1100px, and use reading sheets below 1000px. This replaces the split panes the Mac app keeps below 1000pt today. The desktop item viewer, Tasks and helper pane share a default width of 380px and a resize range of 320px to 520px. Use a reading sheet on iPhone, where the native large detent is allowed. On Mac, start the sheet below the window buttons, about 28pt from the window top, or use a native window sheet. Dim the Mac window behind the sheet and keep the window buttons above the scrim. Omit the touch grabber on Mac. On web, start the sheet 16px below the page top. Show a grabber as a visual cue. Dragging it with a pointer or by touch leaves the sheet in place. In the browser reference, the scrim starts below the simulated browser bar. Extend the sheet surface to the bottom edge. Keep the body scrollable and the reply footer in flow below it, with content and footer above the bottom safe area or keyboard. Closing an item returns to the originating scroll position.
 - states: open, open-narrow
-- tokens: width.item-panel, width.item-overlay-breakpoint, width.reading-sheet-breakpoint, space.7, radius.sheet, line.default, surface.page, surface.reading-scrim
+- tokens: width.item-panel, width.item-panel-min, width.item-panel-max, width.item-overlay-breakpoint, width.reading-sheet-breakpoint, space.7, radius.sheet, line.default, surface.page, surface.reading-scrim
 - measures: yes
 
 ### IP-2 Detail
@@ -47,5 +47,5 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 2 | 2026-12-09 | Pinned new-look build and its design defaults |
 | 3 | 2026-12-22 | Shared item header gives the chat link the first ellipsis. |
 | 4 | 2026-12-23 | Clarify where Open in For you opens the item. |
-| 5 | 2026-12-23 | Share desktop panel placement across item links, Tasks and helpers. Match the item viewer and Tasks widths. Use platform-specific sheet tops, extend the surface to the bottom edge and keep the reply footer in flow above the safe area or keyboard. |
-| 6 | 2026-12-23 | Match the 380px desktop viewer and update the scrim, controls and insets for narrow reading sheets. |
+| 5 | 2026-12-23 | Use a safe-area reading sheet on iPhone and narrow windows, with an in-flow reply footer. |
+| 6 | 2026-12-23 | Share placement and the 380px default and resize limits across item viewer, Tasks and helpers. Use platform-specific scrims and sheet tops, show the web grabber, and keep the reply footer above the safe area or keyboard. Update the item viewer’s desktop actions and narrow sheet controls and insets. |
