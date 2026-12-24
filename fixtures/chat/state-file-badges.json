@@ -9,18 +9,15 @@
  },
  "visible": {
   "iphone-light": [
-   "9:41",
-   "5G 87%",
    "Release desk",
    "build-1",
-   "Agent A · high",
-   "#293",
+   "#293 Ship 0.14 to the test group",
    "1",
    "SUMMARY",
    "0.14 is archived and with the internal testers: 6 of 6 installed, no crashes in 2 hours.",
    "Today",
    "A",
-   "Alex · 10:10",
+   "Reviewer · 10:10",
    "PDF",
    "repor",
    "t.pdf",
@@ -29,7 +26,7 @@
    "CSV",
    "budge",
    "t.csv",
-   "50 KB · 1666 rows × 4 columns",
+   "50 KB · 1666 rows · 4 columns",
    "Category\tPlanned\tActual\tStatus",
    "Design\t1200\t1150\tOn track",
    "Build\t3400\t3200\tOn track",
@@ -43,6 +40,7 @@
    "- Confirm scope",
    "- Review budget",
    "- Share next steps",
+   "Random pick: docs/notes.md",
    "TS",
    "serve",
    "r.ts",
@@ -52,9 +50,9 @@
    ".json",
    "2 KB · 5 lines",
    "{",
-   "  \"mode\": \"draft\",",
-   "  \"enabled\": true,",
-   "  \"limit\": 20",
+   "\"mode\": \"draft\",",
+   "\"enabled\": true,",
+   "\"limit\": 20",
    "}",
    "HTML",
    "page.",
@@ -62,8 +60,8 @@
    "8 KB · 5 lines",
    "<!doctype html>",
    "<html lang=\"en\">",
-   "  <h1>Project overview</h1>",
-   "  <p>Draft</p>",
+   "<h1>Project overview</h1>",
+   "<p>Draft</p>",
    "</html>",
    "PPTX",
    "slides",
@@ -88,23 +86,20 @@
    "CSV",
    "budget-l",
    "arge.csv",
-   "300 KB · 9999 rows × 4 columns",
+   "300 KB · 9999 rows · 4 columns",
    "Preview",
    "benchmark.csv"
   ],
   "iphone-dark": [
-   "9:41",
-   "5G 87%",
    "Release desk",
    "build-1",
-   "Agent A · high",
-   "#293",
+   "#293 Ship 0.14 to the test group",
    "1",
    "SUMMARY",
    "0.14 is archived and with the internal testers: 6 of 6 installed, no crashes in 2 hours.",
    "Today",
    "A",
-   "Alex · 10:10",
+   "Reviewer · 10:10",
    "PDF",
    "repor",
    "t.pdf",
@@ -113,7 +108,7 @@
    "CSV",
    "budge",
    "t.csv",
-   "50 KB · 1666 rows × 4 columns",
+   "50 KB · 1666 rows · 4 columns",
    "Category\tPlanned\tActual\tStatus",
    "Design\t1200\t1150\tOn track",
    "Build\t3400\t3200\tOn track",
@@ -127,6 +122,7 @@
    "- Confirm scope",
    "- Review budget",
    "- Share next steps",
+   "Random pick: docs/notes.md",
    "TS",
    "serve",
    "r.ts",
@@ -136,9 +132,9 @@
    ".json",
    "2 KB · 5 lines",
    "{",
-   "  \"mode\": \"draft\",",
-   "  \"enabled\": true,",
-   "  \"limit\": 20",
+   "\"mode\": \"draft\",",
+   "\"enabled\": true,",
+   "\"limit\": 20",
    "}",
    "HTML",
    "page.",
@@ -146,8 +142,8 @@
    "8 KB · 5 lines",
    "<!doctype html>",
    "<html lang=\"en\">",
-   "  <h1>Project overview</h1>",
-   "  <p>Draft</p>",
+   "<h1>Project overview</h1>",
+   "<p>Draft</p>",
    "</html>",
    "PPTX",
    "slides",
@@ -172,7 +168,7 @@
    "CSV",
    "budget-l",
    "arge.csv",
-   "300 KB · 9999 rows × 4 columns",
+   "300 KB · 9999 rows · 4 columns",
    "Preview",
    "benchmark.csv"
   ],
@@ -1118,30 +1114,31 @@
  "elements": {
   "iphone": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "AReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1150,7 +1147,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1159,7 +1156,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1168,7 +1165,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1177,7 +1174,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1186,7 +1183,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1195,7 +1192,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1204,7 +1201,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1213,16 +1210,16 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
     }
    }
   ],

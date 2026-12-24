@@ -652,8 +652,8 @@
     },
     "pane.height": {
      "iphone": {
-      "light": 798,
-      "dark": 798
+      "light": 780,
+      "dark": 780
      },
      "mac": {
       "light": 800,
@@ -750,8 +750,8 @@
     },
     "lane.height": {
      "iphone": {
-      "light": 604,
-      "dark": 604
+      "light": 620,
+      "dark": 620
      },
      "mac": {
       "light": 637,
@@ -862,8 +862,8 @@
     },
     "composer.height": {
      "iphone": {
-      "light": 136,
-      "dark": 136
+      "light": 102,
+      "dark": 102
      },
      "mac": {
       "light": 102,
@@ -904,8 +904,8 @@
     },
     "composer.padding-top": {
      "iphone": {
-      "light": 8,
-      "dark": 8
+      "light": 0,
+      "dark": 0
      },
      "mac": {
       "light": 0,
@@ -975,8 +975,8 @@
     },
     "agent.height": {
      "iphone": {
-      "light": 520.5,
-      "dark": 520.5
+      "light": 587.75,
+      "dark": 587.75
      },
      "mac": {
       "light": 465.91,
@@ -1087,8 +1087,8 @@
     },
     "user.height": {
      "iphone": {
-      "light": 52.59,
-      "dark": 52.59
+      "light": 58,
+      "dark": 58
      },
      "mac": {
       "light": 30.8,
@@ -1302,8 +1302,8 @@
     },
     "list.height": {
      "iphone": {
-      "light": 85.19,
-      "dark": 85.19
+      "light": 96,
+      "dark": 96
      },
      "mac": {
       "light": 83.19,
@@ -4498,8 +4498,8 @@
     },
     "card.font-size": {
      "iphone": {
-      "light": 15,
-      "dark": 15
+      "light": 13,
+      "dark": 13
      },
      "mac": {
       "light": 13,
@@ -4610,8 +4610,8 @@
     },
     "preview.font-size": {
      "iphone": {
-      "light": 15,
-      "dark": 15
+      "light": 13,
+      "dark": 13
      },
      "mac": {
       "light": 13,
@@ -5661,8 +5661,8 @@
     },
     "card.height": {
      "iphone": {
-      "light": 294.38,
-      "dark": 294.38
+      "light": 340,
+      "dark": 340
      },
      "mac": {
       "light": 392.8,
