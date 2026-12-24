@@ -10,7 +10,7 @@
   "iphone-light": [],
   "iphone-dark": [],
   "mac-light": [
-   "Agent A Helper C account",
+   "Agent A account",
    "Context",
    "41% · 410k/1m",
    "Compact",
@@ -33,7 +33,7 @@
    "See all boxes"
   ],
   "mac-dark": [
-   "Agent A Helper C account",
+   "Agent A account",
    "Context",
    "41% · 410k/1m",
    "Compact",
@@ -56,7 +56,7 @@
    "See all boxes"
   ],
   "web-light": [
-   "Agent A Helper C account",
+   "Agent A account",
    "Context",
    "41% · 410k/1m",
    "Compact",
@@ -79,7 +79,7 @@
    "See all boxes"
   ],
   "web-dark": [
-   "Agent A Helper C account",
+   "Agent A account",
    "Context",
    "41% · 410k/1m",
    "Compact",
@@ -106,7 +106,7 @@
   "iphone": [],
   "mac": [
    {
-    "text": "Agent A Helper C account\nContext\n41% · 410k/1m\nCompact\nAgent A Session · 5-hour\n34% · resets in 2h 10m\nAgent A Week\n63% · resets Tue 09:00\nAgent A Fable\n18% · resets Tue 09:00\nAgent B Weekly\n6% · resets Nov 25\nBOX VITALS · BUILD-1\nCPU\n34%\nRAM\n62%\nAgent A · High effort\nexample-app\nPin to sidebar\nSee all boxes",
+    "text": "Agent A account\nContext\n41% · 410k/1m\nCompact\nAgent A Session · 5-hour\n34% · resets in 2h 10m\nAgent A Week\n63% · resets Tue 09:00\nAgent A Fable\n18% · resets Tue 09:00\nAgent B Weekly\n6% · resets Nov 25\nBOX VITALS · BUILD-1\nCPU\n34%\nRAM\n62%\nAgent A · High effort\nexample-app\nPin to sidebar\nSee all boxes",
     "status": "",
     "label": "Usage",
     "answered": false,
@@ -129,7 +129,7 @@
   ],
   "web": [
    {
-    "text": "Agent A Helper C account\nContext\n41% · 410k/1m\nCompact\nAgent A Session · 5-hour\n34% · resets in 2h 10m\nAgent A Week\n63% · resets Tue 09:00\nAgent A Fable\n18% · resets Tue 09:00\nAgent B Weekly\n6% · resets Nov 25\nBOX VITALS · BUILD-1\nCPU\n34%\nRAM\n62%\nAgent A · High effort\nexample-app\nPin to sidebar\nSee all boxes",
+    "text": "Agent A account\nContext\n41% · 410k/1m\nCompact\nAgent A Session · 5-hour\n34% · resets in 2h 10m\nAgent A Week\n63% · resets Tue 09:00\nAgent A Fable\n18% · resets Tue 09:00\nAgent B Weekly\n6% · resets Nov 25\nBOX VITALS · BUILD-1\nCPU\n34%\nRAM\n62%\nAgent A · High effort\nexample-app\nPin to sidebar\nSee all boxes",
     "status": "",
     "label": "Usage",
     "answered": false,

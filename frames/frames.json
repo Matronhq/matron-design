@@ -4822,7 +4822,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "74b1b747906f30683925dd062842d846ba3238879e528a99f7457740b88a03ec"
+   "sha256": "a56e8cf28d732bd3575afdfae8872708d9a352f7173c271db0188e5656f6171a"
   },
   "chat/usage-footer--mac--dark.png": {
    "screen": "chat",
@@ -4831,7 +4831,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "239c8c526cc5c506203f59fd61ba805ba73b708ec3dac9be34be8372a02c66ed"
+   "sha256": "7aa18a09002ee653b13c154526afa0d6b1b6846c67a18e0cd400f1d1cd07000f"
   },
   "chat/usage-footer--web--light.png": {
    "screen": "chat",
@@ -4840,7 +4840,7 @@
    "theme": "light",
    "width": 1280,
    "height": 801,
-   "sha256": "13bd82a332d0f703ddb7c422ba55b7092a0964f1936024127b005c8e47d62e9d"
+   "sha256": "ad399bd04627b2d9c4561ff00f3dc2717f7c27a37abc906a160c99cfcf6b63c1"
   },
   "chat/usage-footer--web--dark.png": {
    "screen": "chat",
@@ -4849,7 +4849,7 @@
    "theme": "dark",
    "width": 1280,
    "height": 801,
-   "sha256": "ec7e13ef9d66403bba5860b341dbcf90c32f9afe757a0d2332dfa7abac8e5fb5"
+   "sha256": "5d026c5a891fb4c7a5d2114759a86fc3cca74e64493ea0dc9cde3e1dc719d5fc"
   },
   "settings/account-passkey-entry--web--light.png": {
    "screen": "settings",
