@@ -1,6 +1,6 @@
 ---
 screen: for-you
-rev: 7
+rev: 8
 prototype_build: 0fbd39e1d1d500d7c3558c832c8f5305464a0df47297af620e51ff9eef19bbc5
 platforms: iphone, mac, web
 uses: item-row, kind-glyph, count-badge, list-tabs, search-field, row-button, box-chip, empty-state, row-menu, item-viewer
@@ -140,9 +140,9 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 - OP-6 The row time is the age since the item was filed, as the prototype shows. An item with replies has a more recent last message (item 106 was filed 14 min ago and last answered 6 min ago); confirm whether the app should show the filing age or the latest-activity age.
 
 ### FY-17 Item detail header
-- rule: Keep “#N · Kind” together on one line. The originating chat link ellipsizes first. On iPhone and in narrow desktop panes, collapse the kind word to its icon and keep the number. Use equal padding above and below the header, 6px on iPhone and 14px on desktop.
+- rule: Keep “#N · Kind” together on one line. The originating chat link ellipsizes first. On iPhone and in narrow desktop panes, collapse the kind word to its icon and keep the number. Use equal padding above and below the header, 6px on iPhone and 14px on desktop. Use line.message (1.6) for the item description and thread comments below the header.
 - states: detail-question
-- tokens: space.1, space.3, space.6, type.meta
+- tokens: space.1, space.3, space.6, type.meta, line.message
 - measures: yes
 
 ### FY-18 Tab overflow
@@ -162,3 +162,4 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 5 | 2026-12-20 | FY-11 gives the unchosen answer named by the agent a tint, stronger outline and semibold accent label. With no recommendation, all unchosen answers use the standard outline. Only the chosen answer is solid. Approve and Seen keep their solid style on approval and notice cards. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |
 | 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
 | 7 | 2026-12-23 | Use the same text-only row for For you, Tasks and mission lists. |
+| 8 | 2026-12-24 | Specify the 1.6 line spacing already shown in item detail descriptions and comments. |

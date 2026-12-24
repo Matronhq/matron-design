@@ -1,6 +1,6 @@
 {
  "kind": "for-you-state",
- "spec_rev": 7,
+ "spec_rev": 8,
  "state": "no-recommendation",
  "clock": {
   "now": "2026-12-03T09:41:00Z",

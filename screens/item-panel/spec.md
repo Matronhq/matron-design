@@ -1,6 +1,6 @@
 ---
 screen: item-panel
-rev: 6
+rev: 7
 prototype_build: f6f690bb93c2ae9280fb9df70fd599b7de57a582da77062c5dfbfb2c27ab8a03
 platforms: iphone, mac, web
 uses: item-viewer, reply-card, reading-sheet
@@ -27,9 +27,9 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 - measures: yes
 
 ### IP-2 Detail
-- rule: Show item title, shared detail metadata, thread and reply controls. Open in For you opens the item in For you with the shared [FY-17 detail header](../for-you/spec.md#fy-17-item-detail-header). Close returns to chat. In a reading sheet, give Open in For you and Close 44 × 44px targets with a 10px gap and a 16px trailing inset. In the desktop panel, use 122 × 26px for Open in For you and 32 × 32px for Close. Answering updates the originating reply card.
+- rule: Show item title, shared detail metadata, thread and reply controls. Open in For you opens the item in For you with the shared [FY-17 detail header](../for-you/spec.md#fy-17-item-detail-header). Close returns to chat. In a reading sheet, give Open in For you and Close 44 × 44px targets with a 10px gap and a 16px trailing inset. In the desktop panel, use 122 × 26px for Open in For you and 32 × 32px for Close. Answering updates the originating reply card. Use line.message (1.6) for the item description and thread comments.
 - states: open, open-narrow
-- tokens: type.body, type.label, text.primary, text.tertiary, accent.fill
+- tokens: type.body, type.label, text.primary, text.tertiary, accent.fill, line.message
 - pairs: text.primary/surface.card, text.tertiary/surface.card, accent.fill/surface.card
 - measures: yes
 
@@ -49,3 +49,4 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 4 | 2026-12-23 | Clarify where Open in For you opens the item. |
 | 5 | 2026-12-23 | Use a safe-area reading sheet on iPhone and narrow windows, with an in-flow reply footer. |
 | 6 | 2026-12-23 | Share placement and the 380px default and resize limits across item viewer, Tasks and helpers. Use platform-specific scrims and sheet tops, show the web grabber, and keep the reply footer above the safe area or keyboard. Update the item viewer’s desktop actions and narrow sheet controls and insets. |
+| 7 | 2026-12-24 | Item descriptions and comments use the same 1.6 line spacing as messages. The frames already showed 1.6. |
