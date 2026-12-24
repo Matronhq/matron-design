@@ -34,7 +34,7 @@
    "theme": "dark",
    "width": 390,
    "height": 845,
-   "sha256": "88340391d90d8b15c30af6467a0108eba962719d4bd0b54cb1dfbcdd7335061c"
+   "sha256": "84ebec459660dc29f7648b98861503f2f2d85a82fbf7a2de8ddc1063f150ea8c"
   },
   "for-you/detail-question--iphone--light.png": {
    "screen": "for-you",
@@ -43,7 +43,7 @@
    "theme": "light",
    "width": 390,
    "height": 845,
-   "sha256": "4fd9c6bcfdd30a9ae80a8c0358df3c70724072328504d3832881bde9996bbc53"
+   "sha256": "5027ded5437e8645459a7969cb847a853c366710879bbb18a38ae77cd1240da7"
   },
   "for-you/detail-question--mac--dark.png": {
    "screen": "for-you",
