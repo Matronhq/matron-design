@@ -176,5 +176,5 @@ Lengths are px on web and points on Apple. Colours are role names from `tokens/t
 | 5 | 2026-12-20 | FY-11 gives the unchosen answer named by the agent a tint, stronger outline and semibold accent label. With no recommendation, all unchosen answers use the standard outline. Only the chosen answer is solid. Approve and Seen keep their solid style on approval and notice cards. FY-1 records a centred badge on iPhone and baseline alignment on Mac and web. |
 | 6 | 2026-12-22 | Tab overflow keeps the selected tab visible. Detail header keeps number and kind together. |
 | 7 | 2026-12-23 | Use the same text-only row for For you, Tasks and mission lists. |
-| 8 | 2026-12-24 | Keep drafts with their items, return to the latest activity on reopen and support browser passkey confirmation. |
-| 9 | 2026-12-24 | Specify the 1.6 line spacing already shown in item detail descriptions and comments. |
+| 8 | 2026-12-24 | Specify the 1.6 line spacing already shown in item detail descriptions and comments. |
+| 9 | 2026-12-24 | Keep drafts with their items, return to the latest activity on reopen and support browser passkey confirmation. |

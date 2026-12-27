@@ -349,6 +349,6 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 | 11 | 2026-12-23 | Show touch Copy in the sender row and name the ordinary phone chat Release desk. |
 | 12 | 2026-12-23 | Use reading sheets at narrow widths, fold answered permissions, and align the desktop header, Stop control, Coordinator menu and Tasks rows. |
 | 13 | 2026-12-23 | Share desktop panel placement and widths across item viewer, Tasks and helpers. Update the Tasks and helper references and specify how to reorder open tasks. Fold non-command permission input into Details and show a long command wrapping in full. Call the phone menu entry and desktop gauge Session status. Show regular desktop chats with one and two meter columns and fold Coordinator controls when needed. |
-| 14 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the Session status footer. Specify inline audio playback and caption leading. |
-| 15 | 2026-12-24 | Message line spacing changed from 1.42 to 1.6. The frames already showed 1.6. Specify inline pill padding and the 58px iPhone header, including its 6px top and 8px bottom padding. |
+| 14 | 2026-12-24 | Message line spacing changed from 1.42 to 1.6. The frames already showed 1.6. Specify inline pill padding and the 58px iPhone header, including its 6px top and 8px bottom padding. |
+| 15 | 2026-12-24 | Show reminder actions, helper links, Quiet event placement, text selection, staged attachments and the Session status footer. Specify inline audio playback and caption leading. |
 | 16 | 2026-12-24 | Show file and search targets on Quiet permission cards. Fill the chat pane up to 1400px and let Markdown tables use the available bubble width before wrapping. |
