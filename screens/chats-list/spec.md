@@ -1,7 +1,7 @@
 ---
 screen: chats-list
 rev: 7
-prototype_build: b125d5c31db5fc454548799771ea2e735e6d6d00098b0d388b0eb8ff8eadd2fc
+prototype_build: 1f5a00156efdd42d5514d79928b7495b109c262134e2ac37f80424c0d8824274
 platforms: iphone, mac, web
 uses: chat-list-row, count-badge, list-tabs
 ---
