@@ -967,7 +967,7 @@
        "light": 14
       }
      },
-     "composer.inset": {
+     "composer.padding-left": {
       "mac": {
        "dark": 14,
        "light": 14
