@@ -1,6 +1,8 @@
 # For you on Apple: mapping the design spec and tokens
 
-For the maintainer of matron-apple. Sources: matron-design (`screens/for-you/spec.md` rev 2, `tokens/tokens.json`, `generated/swift/MatronTokens.swift`) and the web implementation. Rule ids (FY-n) refer to the spec.
+For the maintainer of matron-apple. Sources: matron-design (`screens/for-you/spec.md` rev 2, `tokens/tokens.json`, `generated/swift/MatronTokens.swift`) and our new-look web build. Rule ids (FY-n) refer to the spec.
+
+Below, "web" means that new-look build (its `model.ts`, its `TABS`, its "New For you look" switch, its Done and Spare counts, its consent handling), not upstream web today. Where a line describes upstream web, it says "upstream web today".
 
 ## 1. What the token package gives you
 
@@ -36,7 +38,7 @@ Today For you is called "Decisions" in the code. iPhone uses SwiftUI `DecisionsL
 |---|---|
 | `MatronShared/Package.swift` (or a vendored target) | Add `MatronTokens`. |
 | `MatronShared/Sources/DesignSystem/` (new file, e.g. `MatronTokens+SwiftUI.swift`) | The colour, weight and shadow adapter from section 1. |
-| `MatronShared/Sources/Models/` (new, e.g. `ForYouRules.swift`) | Pure rules ported from `model.ts`: row button, age label, meta parts, tab membership, search match (FY-2, 3, 7, 9, 10, 11). Test them against `fixtures/for-you/*.json`. |
+| `MatronShared/Sources/Models/` (new, e.g. `ForYouRules.swift`) | Pure rules ported from the new-look build's `model.ts`: row button, age label, meta parts, tab membership, search match (FY-2, 3, 7, 9, 10, 11). Test them against `fixtures/for-you/*.json`. |
 | `MatronShared/Sources/Models/ForYouTab.swift` | Already has Needs you, Done and Spare allowance. Do not add All open: the spec and the web `TABS` (`webOnly: true`) keep it on web only (FY-2). Counts go beside each label. |
 | `MatronShared/Sources/DesignSystem/Items/DecisionsListView.swift` | New-look header: "For you" plus a round count badge (FY-1). Underlined tabs with counts instead of the segmented picker (FY-2). One row button instead of the Approve/Decline line under consent rows (FY-10, 11). Empty state copy (FY-14). |
 | `MatronShared/Sources/DesignSystem/Items/ItemRow.swift` | Better as a new row view than an edit. `ItemRow` is also used by `ItemsListView`. Three lines (FY-4), glyph column at 12 with text at 40 (FY-5), title 15 on one line (FY-6), time top right (FY-7), one-line latest message (FY-8), meta line (FY-9), muted closed and spare rows (FY-13). |
@@ -55,7 +57,7 @@ Today For you is called "Decisions" in the code. iPhone uses SwiftUI `DecisionsL
 
 The following describes the intended design behaviour.
 
-- **Row button (FY-10, 11), `rowButton`.** A row has at most one button. Closed, spare and answered rows have none. An approval shows its yes answer (Approve or Accept), filled. A notice awaiting the user shows Seen, filled. A question or decision with options shows its recommended option, filled. It shows the first option as an outline if `recommended_index` is null. If the index is absent, the first option is the recommended one. Multi-select has no row options. Tasks have no button. *Apple today:* notices get Seen (`TrackerItem.offersSeen`). Consent asks get both answers on a line under the row (`TrackerItem.rowConsentAnswers`, drawn in `DecisionsListView.consentAnswers`). Questions and decisions get no row button.
+- **Row button (FY-10, 11), `rowButton`.** A row has at most one button. Closed, spare and answered rows have none. An approval shows its yes answer (Approve or Accept), filled. A notice awaiting the user shows Seen, filled. Questions and decisions show their options only in the opened detail. Multi-select has no row options. Tasks have no button. *Apple today:* notices get Seen (`TrackerItem.offersSeen`). Consent asks get both answers on a line under the row (`TrackerItem.rowConsentAnswers`, drawn in `DecisionsListView.consentAnswers`). Questions and decisions get no row button.
 - **Consent answers.** The row only offers an answer when every action is one of Approve, Accept or Decline and the item is not multi-select. This matches `rowConsentAnswers` in `MatronShared/Sources/Models/TrackerItem.swift` exactly. Keep that rule. Only change the drawing: yes on the row, no in the menu, except when the answer needs detail (FY-15).
 - **No close on approvals.** An open approval never offers Mark done or Dismiss. The journal closes it once the ask is decided. *Apple today:* the row menu has no close option at all, so this is new with FY-15.
 - **Tabs (FY-2), `inTab`.** Needs you: open, awaiting the user, not spare. The header badge equals this count. Done: closed. Spare: open tasks labelled `spare-allowance` and not `dispatched`. *Apple today:* `ItemsPanelViewModel.awaitingYou`, `decided` (with `TrackerItem.isDoneForUser`) and `spareAllowance` (with `isSpareAllowanceTask`). Two of these differ from the spec. See open questions 2 and 3.
@@ -75,7 +77,7 @@ The following describes the intended design behaviour.
 
 ## 5. Keeping the old look as default
 
-The web keeps this as a per-device switch: "New For you look" in Settings > Appearance. It is stored locally and is not synced. Apple has a natural place for the same thing:
+Our new-look web build keeps this as a per-device switch: "New For you look" in Settings > Appearance. It is stored locally and is not synced. Apple has a natural place for the same thing:
 
 - Store a `@AppStorage` key next to `MatronAppearance` in `MatronShared/Sources/DesignSystem/MatronAppearance.swift`, for example `"MatronLook.forYou"` with values `current` or `new`, defaulting to `current`.
 - Put the toggle in the existing Appearance sections, under `AppearancePicker()`. iPhone: `Matron/Features/Settings/DeviceSettingsView.swift`. Mac: `MatronMac/Features/Settings/MacGeneralSettingsPane.swift`. Use the web's copy: "New For you look" with the help text "Try the redesigned For you list on this device. The rest of the app stays as it is."

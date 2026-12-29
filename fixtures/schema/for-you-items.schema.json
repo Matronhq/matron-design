@@ -39,7 +39,9 @@
         "created_at": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
         "comment_count": {"type": "integer", "minimum": 0},
         "options": {"type": ["array", "null"], "items": {"type": "string", "minLength": 1}},
-        "recommended_index": {"type": ["integer", "null"], "minimum": 0},
+        "recommended_index": {"type": ["integer", "null"], "minimum": 0, "description": "Zero-based index of the option whose label the agent named as recommended_action. Null means no recommendation."},
+        "recommended_action": {"type": "string", "minLength": 1, "description": "Option label explicitly recommended by the sample agent."},
+        "row_action": {"const": "open-detail"},
         "resolution": {"type": "string"},
         "approval": {"type": "object"},
         "thread": {"type": "array", "items": {"type": "object", "required": ["author", "age_seconds", "text"]}}

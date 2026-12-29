@@ -38,7 +38,10 @@ def main():
             elif name.endswith("weight"):
                 good = got == want  # font weights must be equal, never within a tolerance
             else:
-                good = abs(float(got) - float(want)) <= tol
+                try:
+                    good = abs(float(got) - float(want)) <= tol
+                except (TypeError, ValueError, OverflowError):
+                    good = False
             if good:
                 ok += 1
             else:

@@ -1,0 +1,310 @@
+{
+ "kind": "screen-items",
+ "spec_rev": 2,
+ "states": [
+  "tiles",
+  "list"
+ ],
+ "items": {
+  "tiles": [
+   {
+    "text": "",
+    "status": "",
+    "label": "Show as",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Service reliability\nMoved 12m ago\nNeeds you · 7\n4 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Service reliability",
+     "moved": "Moved 12m ago"
+    }
+   },
+   {
+    "text": "Visual refresh\nMoved 1h ago\n2 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Visual refresh",
+     "moved": "Moved 1h ago"
+    }
+   },
+   {
+    "text": "test-run.mp4\nRelease train\nMoved 25m ago\nNeeds you · 1\n1 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Release train",
+     "moved": "Moved 25m ago"
+    }
+   },
+   {
+    "text": "Account settings\nMoved 4d ago\nNeeds you · 2\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Account settings",
+     "moved": "Moved 4d ago"
+    }
+   },
+   {
+    "text": "Docs site launch\nMoved 3h ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Docs site launch",
+     "moved": "Moved 3h ago"
+    }
+   },
+   {
+    "text": "Themes\nMoved 13h ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Themes",
+     "moved": "Moved 13h ago"
+    }
+   },
+   {
+    "text": "Offline mode\nMoved yesterday\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Offline mode",
+     "moved": "Moved yesterday"
+    }
+   },
+   {
+    "text": "Search in the mobile apps\nMoved yesterday\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Search in the mobile apps",
+     "moved": "Moved yesterday"
+    }
+   },
+   {
+    "text": "Image cropper\nMoved 3 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Image cropper",
+     "moved": "Moved 3 days ago"
+    }
+   },
+   {
+    "text": "Release notes\nMoved 4 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Release notes",
+     "moved": "Moved 4 days ago"
+    }
+   },
+   {
+    "text": "Crash reporting\nMoved 6 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Crash reporting",
+     "moved": "Moved 6 days ago"
+    }
+   },
+   {
+    "text": "Onboarding checklist refresh\nMoved 15 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Onboarding checklist refresh",
+     "moved": "Moved 15 days ago"
+    }
+   },
+   {
+    "text": "Account export\nMoved 19 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Account export",
+     "moved": "Moved 19 days ago"
+    }
+   },
+   {
+    "text": "Accessibility audit\nMoved 24 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Accessibility audit",
+     "moved": "Moved 24 days ago"
+    }
+   },
+   {
+    "text": "Printable reports\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {
+     "projectTitle": "Printable reports"
+    }
+   },
+   {
+    "text": "#899 Update shared libraries\nMoved 1h ago",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "#201 Retire the old status page\nMoved 5h ago\nNeeds you · 1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "list": [
+   {
+    "text": "",
+    "status": "",
+    "label": "Show as",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Service reliability\nMoved 12m ago\nNeeds you · 7\n4 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Visual refresh\nMoved 1h ago\n2 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Release train\nMoved 25m ago\nNeeds you · 1\n1 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Account settings\nMoved 4d ago\nNeeds you · 2\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Docs site launch\nMoved 3h ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Themes\nMoved 13h ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Offline mode\nMoved yesterday\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Search in the mobile apps\nMoved yesterday\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Image cropper\nMoved 3 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Release notes\nMoved 4 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Crash reporting\nMoved 6 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Onboarding checklist refresh\nMoved 15 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Account export\nMoved 19 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Accessibility audit\nMoved 24 days ago\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Printable reports\n0 open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "#899 Update shared libraries\nMoved 1h ago",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "#201 Retire the old status page\nMoved 5h ago\nNeeds you · 1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ }
+}

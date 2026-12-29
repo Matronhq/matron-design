@@ -94,10 +94,32 @@ def check_fixtures(fdir, rep):
         if not errs:
             valid[p] = data
     for p, data in list(valid.items()):
-        want = "for-you-items" if p.name == "items.json" else "for-you-state" if p.name.startswith("state-") else None
+        family = "for-you" if p.parent.name == "for-you" else "screen"
+        want = family + "-items" if p.name == "items.json" else family + "-state" if p.name.startswith("state-") else None
         if want and data["kind"] != want:
             rep.error(f"{p.relative_to(root)}: kind is {data['kind']!r} but a file with this name must be {want!r}")
             del valid[p]
+    seen_states = {}
+    for p, data in valid.items():
+        if data["kind"] not in ("screen-state", "for-you-state"):
+            continue
+        key = (p.parent, data["state"])
+        if key in seen_states:
+            rep.error(f"{p.relative_to(root)}: duplicate state ID {data['state']!r} (also in {seen_states[key].relative_to(root)})")
+        else:
+            seen_states[key] = p
+    # Every new screen's catalog must match the actual fixture state files and
+    # reproduce their canonical phone content.
+    for p, data in valid.items():
+        if data["kind"] != "screen-items":
+            continue
+        states = {v["state"]: v for f, v in valid.items()
+                  if f.parent == p.parent and v["kind"] == "screen-state"}
+        if set(data["states"]) != set(states) or set(data["items"]) != set(states):
+            rep.error(f"{p.relative_to(root)}: state catalog differs from state fixtures")
+        for name, state in states.items():
+            if data["items"].get(name) != state["elements"]["iphone"]:
+                rep.error(f"{p.relative_to(root)}: {name} canonical content differs from fixture")
     # reference and membership rules, only for fixtures that are structurally sound
     for p, data in valid.items():
         if data["kind"] != "for-you-state":
@@ -146,6 +168,8 @@ def check_fixtures(fdir, rep):
             it = by_id.get(r["id"])
             if it is None:
                 continue
+            if it.get("row_action") == "open-detail" and (r["button"] is not None or r["button_filled"]):
+                rep.error(f"{rel}: detail-only item {r['id']} has a row button")
             want = (
                 "queued"
                 if it["status"] == "spare"
@@ -160,6 +184,8 @@ def check_fixtures(fdir, rep):
     for p, data in valid.items():
         if data["kind"] == "for-you-items":
             for i in data["items"]:
+                if data["spec_rev"] >= 3 and i["kind"] in ("question", "decision") and i.get("row_action") != "open-detail":
+                    rep.error(f"{p.relative_to(root)}: question or decision {i['id']} must open detail")
                 if i["status"] == "done" and "resolution" not in i:
                     rep.error(
                         f"{p.relative_to(root)}: closed item {i['id']} has no resolution"
@@ -167,7 +193,7 @@ def check_fixtures(fdir, rep):
 
 
 def self_test():
-    """A state fixture placed in items.json must be reported, not crash; a non-object fixture must be reported."""
+    """Report wrong-kind, non-object and duplicate-state fixtures."""
     import shutil, tempfile
     rep = Report("schema self-test")
     with tempfile.TemporaryDirectory() as tmp:
@@ -175,6 +201,7 @@ def self_test():
         shutil.copytree(ROOT / "fixtures", fdir)
         shutil.copy(fdir / "for-you" / "state-list.json", fdir / "for-you" / "items.json")  # wrong kind in items.json
         (fdir / "for-you" / "state-search.json").write_text("[]")  # not an object
+        shutil.copy(fdir / "for-you" / "state-list.json", fdir / "for-you" / "state-duplicate.json")
         inner = Report("inner")
         try:
             check_fixtures(fdir, inner)
@@ -185,6 +212,8 @@ def self_test():
                 rep.error("a state fixture in items.json was not reported")
             if not any("state-search.json" in e and "JSON object" in e for e in inner.errors):
                 rep.error("a non-object fixture was not reported")
+            if not any("duplicate state ID" in e and "state-duplicate.json" in e and "state-list.json" in e for e in inner.errors):
+                rep.error("a duplicate state ID was not reported")
     return rep.finish()
 
 

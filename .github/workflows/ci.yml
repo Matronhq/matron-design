@@ -18,6 +18,8 @@ jobs:
           python3 tools/checks/drift.py
       - name: Generator behaviour
         run: python3 tools/checks/generate_test.py
+      - name: Fidelity behaviour
+        run: python3 tools/checks/fidelity_test.py
       - name: Schema
         run: |
           python3 tools/checks/schema.py
@@ -29,6 +31,7 @@ jobs:
       - name: Spec stamp and ownership
         run: |
           python3 tools/checks/spec_stamp.py
+          python3 tools/checks/spec_stamp.py --self-test
           python3 tools/checks/ownership.py
   swift-build:
     runs-on: macos-15
