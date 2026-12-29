@@ -17,7 +17,7 @@
   "rendered_from_sha256": "cbf6bb8904af4883a42203664c199663abb308758c6abfc57e274f8a16569cfc",
   "state": "for-you/detail-question"
  },
- "note": "Measured from the prototype build named in frames.json, on the row for item 106 (list states) unless a measure says otherwise. Colours are role names from tokens.json (the roles whose new value matches in both themes); a native build passes when its colour resolves to a listed role. Lengths are CSS px at 1x; native readings in points compare with a tolerance of 0.5. Later screen rules use the state named in each rule entry, measured at the default reference viewport in both themes. Later screen rules use the state named in each rule entry, measured at the default reference viewport in both themes.",
+ "note": "Measured from the prototype build named in frames.json, on the sample row with id 106 (list states) unless a measure says otherwise. Colours are role names from tokens.json (the roles whose new value matches in both themes); a native build passes when its colour resolves to a listed role. Lengths are CSS px at 1x; native readings in points compare with a tolerance of 0.5. Later screen rules use the state named in each rule entry, measured at the default reference viewport in both themes.",
  "tolerance": {
   "length": 0.5,
   "font_weight": 0,
