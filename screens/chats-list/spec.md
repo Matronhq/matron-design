@@ -1,7 +1,7 @@
 ---
 screen: chats-list
-rev: 2
-prototype_build: 53de995df110d6b5dc4e0ca700ba063b5ab0386d13039557265e1e66f94a8623
+rev: 5
+prototype_build: efc19f0e7840ab8497b15bea30b900c14ebd83b5e55b07ca6db67b15ba9c904c
 platforms: iphone, mac, web
 uses: chat-list-row, count-badge
 ---
@@ -20,11 +20,17 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 ## Rules
 
 ### CL-1 Rows
-- rule: Rows have equal height with or without helpers. Show a branch glyph and helper count; teal when any helper runs, grey when all are idle. Unread badge sums parent and helper unread counts. The icon’s accessible label reads “Open N sub-agents”; the visible label is the number only. Follows our new-look web build; the reference activates the matching sidebar icon study.
+- rule: Use a single-line topic or pin title with an ellipsis. Omit letter avatars. An explicit pin emoji, pin glyph, or branch glyph can sit inline with the title. Align the metadata and message preview with the title column. Show a status dot and available box and mission names in the metadata, and keep timestamps and counts at the trailing edge. Rows have equal height with or without helpers. Use the same branch glyph as Helper sessions in the chat menu, with a helper count coloured teal when any helper runs and grey when all are idle. The unread badge sums parent and helper unread counts. The icon’s accessible label reads “Open N sub-agents” and its visible label is the number only.
 - states: list
 - tokens: status.working, text.tertiary, badge.needs-you, type.label, size.glyph
 - pairs: status.working/surface.page, text.tertiary/surface.page, surface.page/badge.needs-you
 - measures: yes
+
+### CL-2 Box filters
+- rule: Show All followed by one entry per box. Use distinct box names in the sample filter row.
+- states: list
+- tokens: type.label
+- measures: no
 
 ## Rev log
 
@@ -32,3 +38,6 @@ Lengths are CSS px or Apple points. Generic fixtures use a fixed clock and local
 |---|---|---|
 | 1 | 2026-12-08 | Initial new-look reference |
 | 2 | 2026-12-09 | Pinned new-look build and its design defaults |
+| 3 | 2026-12-22 | Use the shared branch glyph for helper sessions. |
+| 4 | 2026-12-22 | Use avatar-free rows with one-line titles and inline status metadata. |
+| 5 | 2026-12-23 | Use unique sample labels in the Box filter. |

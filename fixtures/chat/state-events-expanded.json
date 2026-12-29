@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 7,
+ "spec_rev": 11,
  "state": "events-expanded",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -9,80 +9,62 @@
  },
  "visible": {
   "iphone-light": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "Can you check build-2 as well?",
    "C",
    "Agent B · 11:01",
-   "",
    "I’m checking the release there now.",
-   "",
    "4 updates · Reading index.js · 6 min",
    "11:07",
    "Checked session health ×2",
    "11:05",
-   "Renamed mission #12 · Release review",
+   "Renamed mission · Release review",
    "11:06",
    "Reading index.js · 6 min",
    "11:07",
    "Ran 4 steps · 2 min",
    "11:07",
-   "",
    "The laptop is ready for the next check.",
-   "",
    "Updated a memory · Release checklist",
    "11:09",
-   "",
    "I’ll keep the checklist handy.",
-   "",
    "Review the release?",
    "Approve Decline",
    "Message not sent · try again",
    "11:12",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "iphone-dark": [
-   "9:41",
-   "5G 87%",
    "Release checks",
    "gpu-a",
-   "Agent B · high",
    "Today",
    "Can you check build-2 as well?",
    "C",
    "Agent B · 11:01",
-   "",
    "I’m checking the release there now.",
-   "",
    "4 updates · Reading index.js · 6 min",
    "11:07",
    "Checked session health ×2",
    "11:05",
-   "Renamed mission #12 · Release review",
+   "Renamed mission · Release review",
    "11:06",
    "Reading index.js · 6 min",
    "11:07",
    "Ran 4 steps · 2 min",
    "11:07",
-   "",
    "The laptop is ready for the next check.",
-   "",
    "Updated a memory · Release checklist",
    "11:09",
-   "",
    "I’ll keep the checklist handy.",
-   "",
    "Review the release?",
    "Approve Decline",
    "Message not sent · try again",
    "11:12",
-   "Editing 3 files",
-   "· 12 s"
+   "Working",
+   "· 0s"
   ],
   "mac-light": [
    "2",
@@ -262,7 +244,7 @@
    "11:07",
    "Checked session health ×2",
    "11:05",
-   "Renamed mission #12 · Release review",
+   "Renamed mission · Release review",
    "11:06",
    "Reading index.js · 6 min",
    "11:07",
@@ -462,7 +444,7 @@
    "11:07",
    "Checked session health ×2",
    "11:05",
-   "Renamed mission #12 · Release review",
+   "Renamed mission · Release review",
    "11:06",
    "Reading index.js · 6 min",
    "11:07",
@@ -663,7 +645,7 @@
    "11:07",
    "Checked session health ×2",
    "11:05",
-   "Renamed mission #12 · Release review",
+   "Renamed mission · Release review",
    "11:06",
    "Reading index.js · 6 min",
    "11:07",
@@ -864,7 +846,7 @@
    "11:07",
    "Checked session health ×2",
    "11:05",
-   "Renamed mission #12 · Release review",
+   "Renamed mission · Release review",
    "11:06",
    "Reading index.js · 6 min",
    "11:07",
@@ -909,7 +891,7 @@
     }
    },
    {
-    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission #12 · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
+    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
     "status": "",
     "label": "",
     "answered": false,
@@ -923,7 +905,7 @@
     "parts": {}
    },
    {
-    "text": "Renamed mission #12 · Release review\n11:06",
+    "text": "Renamed mission · Release review\n11:06",
     "status": "",
     "label": "",
     "answered": false,
@@ -976,6 +958,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "mac": [
@@ -999,7 +990,7 @@
     }
    },
    {
-    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission #12 · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
+    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
     "status": "",
     "label": "",
     "answered": false,
@@ -1013,7 +1004,7 @@
     "parts": {}
    },
    {
-    "text": "Renamed mission #12 · Release review\n11:06",
+    "text": "Renamed mission · Release review\n11:06",
     "status": "",
     "label": "",
     "answered": false,
@@ -1089,7 +1080,7 @@
     }
    },
    {
-    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission #12 · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
+    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
     "status": "",
     "label": "",
     "answered": false,
@@ -1103,7 +1094,7 @@
     "parts": {}
    },
    {
-    "text": "Renamed mission #12 · Release review\n11:06",
+    "text": "Renamed mission · Release review\n11:06",
     "status": "",
     "label": "",
     "answered": false,
