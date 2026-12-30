@@ -1,6 +1,6 @@
 {
  "kind": "screen-state",
- "spec_rev": 1,
+ "spec_rev": 2,
  "state": "coordinator",
  "clock": {
   "now": "2026-12-06T10:42:00Z",
@@ -21,12 +21,16 @@
    "Each request it answers says so on its card, with the reason.",
    "Let the Coordinator approve file transfers",
    "Files it had another session send. Flagged files, user-only boxes and its own sends stay yours.",
+   "Let the Coordinator approve file transfers between my own boxes",
+   "Files between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
    "Auto-approve spawns and chat invites I ask for",
    "A sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
    "APPROVAL KEY",
    "Your account's approval key protects the Coordinator settings. This iPhone holds the key; the web app has none, so these rows change only here and on your other Mac.",
    "Routines",
-   "Routines…"
+   "Routines…",
+   "Picture",
+   "Choose…"
   ],
   "iphone-dark": [
    "9:41",
@@ -41,12 +45,16 @@
    "Each request it answers says so on its card, with the reason.",
    "Let the Coordinator approve file transfers",
    "Files it had another session send. Flagged files, user-only boxes and its own sends stay yours.",
+   "Let the Coordinator approve file transfers between my own boxes",
+   "Files between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
    "Auto-approve spawns and chat invites I ask for",
    "A sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
    "APPROVAL KEY",
    "Your account's approval key protects the Coordinator settings. This iPhone holds the key; the web app has none, so these rows change only here and on your other Mac.",
    "Routines",
-   "Routines…"
+   "Routines…",
+   "Picture",
+   "Choose…"
   ],
   "mac-light": [
    "2",
@@ -62,12 +70,10 @@
    "O",
    "Ops",
    "Projects",
-   "13",
+   "14",
    "For you",
-   "7",
-   "Chats",
    "3",
-   "Channels",
+   "Chats",
    "Memories",
    "Boxes",
    "Search",
@@ -87,8 +93,7 @@
    "Devices",
    "People",
    "Users",
-   "Developer",
-   "ServerFork only",
+   "Display mode",
    "Sign out",
    "COORDINATOR",
    "Coordinator conversation",
@@ -99,12 +104,16 @@
    "Each request it answers says so on its card, with the reason.",
    "Let the Coordinator approve file transfers",
    "Files it had another session send. Flagged files, user-only boxes and its own sends stay yours.",
+   "Let the Coordinator approve file transfers between my own boxes",
+   "Files between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
    "Auto-approve spawns and chat invites I ask for",
    "A sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
    "APPROVAL KEY",
    "Your account's approval key protects the Coordinator settings. This Mac holds the key; the web app has none, so these rows change only here and on your other iPhone.",
    "Routines",
    "Routines…",
+   "Picture",
+   "Choose…",
    "800px"
   ],
   "mac-dark": [
@@ -121,12 +130,10 @@
    "O",
    "Ops",
    "Projects",
-   "13",
+   "14",
    "For you",
-   "7",
-   "Chats",
    "3",
-   "Channels",
+   "Chats",
    "Memories",
    "Boxes",
    "Search",
@@ -146,8 +153,7 @@
    "Devices",
    "People",
    "Users",
-   "Developer",
-   "ServerFork only",
+   "Display mode",
    "Sign out",
    "COORDINATOR",
    "Coordinator conversation",
@@ -158,12 +164,16 @@
    "Each request it answers says so on its card, with the reason.",
    "Let the Coordinator approve file transfers",
    "Files it had another session send. Flagged files, user-only boxes and its own sends stay yours.",
+   "Let the Coordinator approve file transfers between my own boxes",
+   "Files between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
    "Auto-approve spawns and chat invites I ask for",
    "A sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
    "APPROVAL KEY",
    "Your account's approval key protects the Coordinator settings. This Mac holds the key; the web app has none, so these rows change only here and on your other iPhone.",
    "Routines",
    "Routines…",
+   "Picture",
+   "Choose…",
    "800px"
   ],
   "web-light": [
@@ -181,12 +191,10 @@
    "O",
    "Ops",
    "Projects",
-   "13",
+   "14",
    "For you",
-   "7",
-   "Chats",
    "3",
-   "Channels",
+   "Chats",
    "Memories",
    "Boxes",
    "Search",
@@ -205,8 +213,7 @@
    "Devices",
    "People",
    "Users",
-   "Developer",
-   "ServerFork only",
+   "Display mode",
    "Sign out",
    "COORDINATOR",
    "Coordinator conversation",
@@ -217,12 +224,16 @@
    "Each request it answers says so on its card, with the reason.",
    "Let the Coordinator approve file transfers",
    "Files it had another session send. Flagged files, user-only boxes and its own sends stay yours.",
+   "Let the Coordinator approve file transfers between my own boxes",
+   "Files between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
    "Auto-approve spawns and chat invites I ask for",
    "A sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
    "APPROVAL KEY",
    "Change this on your iPhone or Mac. Your account's approval key protects the Coordinator settings.",
    "Routines",
    "Routines…",
+   "Picture",
+   "Choose…",
    "800px"
   ],
   "web-dark": [
@@ -240,12 +251,10 @@
    "O",
    "Ops",
    "Projects",
-   "13",
+   "14",
    "For you",
-   "7",
-   "Chats",
    "3",
-   "Channels",
+   "Chats",
    "Memories",
    "Boxes",
    "Search",
@@ -264,8 +273,7 @@
    "Devices",
    "People",
    "Users",
-   "Developer",
-   "ServerFork only",
+   "Display mode",
    "Sign out",
    "COORDINATOR",
    "Coordinator conversation",
@@ -276,19 +284,23 @@
    "Each request it answers says so on its card, with the reason.",
    "Let the Coordinator approve file transfers",
    "Files it had another session send. Flagged files, user-only boxes and its own sends stay yours.",
+   "Let the Coordinator approve file transfers between my own boxes",
+   "Files between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
    "Auto-approve spawns and chat invites I ask for",
    "A sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
    "APPROVAL KEY",
    "Change this on your iPhone or Mac. Your account's approval key protects the Coordinator settings.",
    "Routines",
    "Routines…",
+   "Picture",
+   "Choose…",
    "800px"
   ]
  },
  "elements": {
   "iphone": [
    {
-    "text": "Coordinator conversation\nRelease desk\nChange…\nClear\nLet the Coordinator approve chats and spawns\nEach request it answers says so on its card, with the reason.\nLet the Coordinator approve file transfers\nFiles it had another session send. Flagged files, user-only boxes and its own sends stay yours.\nAuto-approve spawns and chat invites I ask for\nA sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
+    "text": "Coordinator conversation\nRelease desk\nChange…\nClear\nLet the Coordinator approve chats and spawns\nEach request it answers says so on its card, with the reason.\nLet the Coordinator approve file transfers\nFiles it had another session send. Flagged files, user-only boxes and its own sends stay yours.\nLet the Coordinator approve file transfers between my own boxes\nFiles between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.\nAuto-approve spawns and chat invites I ask for\nA sub-agent you ask the Coordinator for starts without a card to approve. Needs “Let the Coordinator approve chats and spawns” on.",
     "status": "",
     "label": "",
     "answered": false,
@@ -307,6 +319,29 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "Picture\nChoose…",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Let the Coordinator approve file transfers between my own boxes\nFiles between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Let the Coordinator approve file transfers between my own boxes",
+    "answered": false,
+    "parts": {
+     "checked": "false"
+    }
    }
   ],
   "mac": [
@@ -402,18 +437,27 @@
     "parts": {}
    },
    {
-    "text": "Developer",
+    "text": "Display mode",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {}
    },
    {
-    "text": "ServerFork only",
+    "text": "Let the Coordinator approve file transfers between my own boxes\nFiles between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Let the Coordinator approve file transfers between my own boxes",
+    "answered": false,
+    "parts": {
+     "checked": "false"
+    }
    }
   ],
   "web": [
@@ -502,18 +546,27 @@
     "parts": {}
    },
    {
-    "text": "Developer",
+    "text": "Display mode",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {}
    },
    {
-    "text": "ServerFork only",
+    "text": "Let the Coordinator approve file transfers between my own boxes\nFiles between your own boxes and sessions, including ones the Coordinator sends itself. Flagged files, user-only boxes and anything involving another person stay yours.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Let the Coordinator approve file transfers between my own boxes",
+    "answered": false,
+    "parts": {
+     "checked": "false"
+    }
    }
   ]
  }

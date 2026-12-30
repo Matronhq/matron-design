@@ -1,6 +1,6 @@
 {
  "kind": "screen-items",
- "spec_rev": 7,
+ "spec_rev": 16,
  "states": [
   "conversation",
   "reply",
@@ -21,6 +21,8 @@
   "file-over-cap",
   "reply-media",
   "header-fold",
+  "header-meters",
+  "header-meters-one",
   "events-collapsed",
   "events-expanded",
   "events-running",
@@ -29,7 +31,31 @@
   "subagent-open",
   "media-tall",
   "media-wide",
-  "media-tiny"
+  "media-tiny",
+  "coordinator-header",
+  "coordinator-menu",
+  "helpers-menu",
+  "jump-sent",
+  "message-actions",
+  "phone-header",
+  "quiet-expanded",
+  "message-actions-continuation",
+  "permission-answered",
+  "permission-pending",
+  "permission-command",
+  "subagent-sheet",
+  "tasks-panel",
+  "tasks-sheet",
+  "reminder-pending",
+  "quiet-helper-open",
+  "quiet-working",
+  "quiet-compacting",
+  "quiet-outcomes",
+  "quiet-nudge-reply",
+  "select-text",
+  "staged-attachment",
+  "staged-attachment-viewer",
+  "usage-footer"
  ],
  "items": {
   "conversation": [
@@ -43,13 +69,13 @@
     }
    },
    {
-    "text": "O\nAgent A · 10:42\nRelease readiness\n\nThe build is ready for verification. The remaining work is documented in #274 and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide.",
+    "text": "O\nAgent A · 10:42\nRelease readiness\n\nThe build is ready for verification. The remaining work is documented in \n#274 Send 0.14 to the external… and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
      "author": "O\nAgent A · 10:42",
-     "body": "Release readiness\n\nThe build is ready for verification. The remaining work is documented in #274 and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide."
+     "body": "Release readiness\n\nThe build is ready for verification. The remaining work is documented in \n#274 Send 0.14 to the external… and #293. The old checklist is superseded.\n\nVerification plan\nBefore handoff\nLocal checks\n•\nReview the release notes\n•\nConfirm the version\n•\nCheck the summary\n•\nValidate the package\n1.\nOpen the build\n1.\nCheck the launch screen\n2.\nConfirm the version\n2.\nRecord the result\nPackage built\nDevice verification\n\nKeep the external release on hold until all device checks are complete.\n\nSee the release guide."
     }
    },
    {
@@ -80,6 +106,15 @@
     "parts": {
      "author": "OAgent A · 10:42",
      "body": "Quick summary\nStatus\tCount\nPassed\t12\nPending\t2\nDevice matrix\nDevice\tBuild\tLaunch\tSync\tQueue\tTheme\tNotes\tResult\nMac\t412\tPass\tPass\tPass\tLight\tStable\tReady\niPhone\t412\tPass\tPass\tPass\tDark\tStable\tReady\nWeb\t412\tPass\tPending\tPass\tLight\tRetest\tPending\n\nThe matrix can be scrolled horizontally without moving the conversation."
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -155,7 +190,7 @@
     "parts": {}
    },
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
     "answered": false,
@@ -164,7 +199,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -662,7 +697,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -833,6 +868,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "media-three": [
@@ -919,7 +963,7 @@
     }
    },
    {
-    "text": "▶\n0:04\nMotion study · four seconds.",
+    "text": "▶\n212 KB\nMotion study · four seconds.",
     "status": "",
     "label": "",
     "answered": false,
@@ -934,6 +978,15 @@
     "answered": false,
     "parts": {
      "author": "CCoordinator · 11:02"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -1037,6 +1090,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "video": [
@@ -1138,6 +1200,15 @@
     "answered": false,
     "parts": {
      "author": "CCoordinator · 11:02"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -1241,6 +1312,15 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "audio": [
@@ -1343,34 +1423,44 @@
     "parts": {
      "author": "CCoordinator · 11:02"
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "files": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPROJECT REPORT\nProject overview\n\nQuarterly review · Draft\n\nSummary\n\nMilestones and budget remain on track.\n\n1",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPROJECT REPORT\nProject overview\n\nQuarterly review · Draft\n\nSummary\n\nMilestones and budget remain on track.\n\n1",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "A\nReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1379,7 +1469,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1388,7 +1478,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1397,7 +1487,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1406,7 +1496,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1415,7 +1505,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1424,7 +1514,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1433,7 +1523,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1442,45 +1532,55 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
   "file-excerpts": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "A\nReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1489,7 +1589,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1498,7 +1598,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1507,7 +1607,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1516,7 +1616,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1525,7 +1625,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1534,7 +1634,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1543,7 +1643,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1552,45 +1652,55 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
   "file-badges": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "A\nReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1599,7 +1709,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1608,7 +1718,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1617,7 +1727,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1626,7 +1736,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1635,7 +1745,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1644,7 +1754,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1653,7 +1763,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1662,45 +1772,55 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
   "file-over-cap": [
    {
-    "text": "A\nAlex · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
+    "text": "A\nReviewer · 10:10\nPDF\nrepor\nt.pdf\n412 KB · 12 pages\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "A\nAlex · 10:10"
+     "author": "A\nReviewer · 10:10"
     }
    },
    {
-    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows × 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
+    "text": "CSV\nbudge\nt.csv\n50 KB · 1666 rows · 4 columns\nCategory\tPlanned\tActual\tStatus\nDesign\t1200\t1150\tOn track\nBuild\t3400\t3200\tOn track\nReview\t800\t740\tDone",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:11"
+     "author": "AReviewer · 10:11"
     }
    },
    {
-    "text": "MD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps",
+    "text": "A\nReviewer · 10:12\nMD\nnote\ns.md\n3 KB · 5 lines\n# Project notes\nDraft ready for review.\n- Confirm scope\n- Review budget\n- Share next steps\n\nRandom pick: docs/notes.md",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:12"
+     "author": "A\nReviewer · 10:12",
+     "body": "Random pick: docs/notes.md"
     }
    },
    {
@@ -1709,7 +1829,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:13"
+     "author": "AReviewer · 10:13"
     }
    },
    {
@@ -1718,7 +1838,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:14"
+     "author": "AReviewer · 10:14"
     }
    },
    {
@@ -1727,7 +1847,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:15"
+     "author": "AReviewer · 10:15"
     }
    },
    {
@@ -1736,7 +1856,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:16"
+     "author": "AReviewer · 10:16"
     }
    },
    {
@@ -1745,7 +1865,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:17"
+     "author": "AReviewer · 10:17"
     }
    },
    {
@@ -1754,7 +1874,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:18"
+     "author": "AReviewer · 10:18"
     }
    },
    {
@@ -1763,7 +1883,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:19"
+     "author": "AReviewer · 10:19"
     }
    },
    {
@@ -1772,22 +1892,31 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:20"
+     "author": "AReviewer · 10:20"
     }
    },
    {
-    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows × 4 columns\nPreview",
+    "text": "CSV\nbudget-l\narge.csv\n300 KB · 9999 rows · 4 columns\nPreview",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "AAlex · 10:21"
+     "author": "AReviewer · 10:21"
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
   "reply-media": [
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n+2\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n+2\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
     "answered": false,
@@ -1796,7 +1925,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -1843,36 +1972,6 @@
     }
    },
    {
-    "text": "3 steps\n· Searched code, read 1 file, ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Searched code, read 1 file, ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "O\nAgent A · 10:34\n\nFound it: the test assumes a visible tab, so the background-tab path never runs. I will add a case for it.",
     "status": "",
     "label": "",
@@ -1902,50 +2001,6 @@
     }
    },
    {
-    "text": "3 steps\n· Read 1 file, changed 2 files, ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Read 1 file, changed 2 files, ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "Both changed: src/poll.ts and its test. The new test fails before the change and passes after.",
     "status": "",
     "label": "",
@@ -1965,22 +2020,6 @@
     }
    },
    {
-    "text": "1 step\n· Ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "O\nAgent A · 10:40\n\n214 passed, 0 failed. Archiving 0.14 next.",
     "status": "",
     "label": "",
@@ -1998,22 +2037,6 @@
     "parts": {
      "body": "Go."
     }
-   },
-   {
-    "text": "1 step\n· Ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
    },
    {
     "text": "O\nAgent A · 10:44\n\nArchived and uploaded: build 412. Internal testers have it.",
@@ -2065,29 +2088,6 @@
     }
    },
    {
-    "text": "2 steps\n· Read 1 file, ran a command",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Read 1 file, ran a command"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
     "text": "One tester noted the settings icon looks cropped. I fixed it in a follow-up commit; the build screenshot and notes are attached.",
     "status": "",
     "label": "",
@@ -2099,13 +2099,6 @@
    },
    {
     "text": "MD\nrelease-\nnotes.md\n2.1 KB",
-    "status": "",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "Session restarted after an update",
     "status": "",
     "label": "",
     "answered": false,
@@ -2131,30 +2124,7 @@
     }
    },
    {
-    "text": "2 steps\n· Ran 2 commands",
-    "status": "Done",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "stepSummary": "· Ran 2 commands"
-    }
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "",
-    "status": "done",
-    "label": "",
-    "answered": false,
-    "parts": {}
-   },
-   {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply\nAgent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nAgent replied\n10:02\n#266\nLoad test is 31 of 50 restarts in, no lost turns\nClosed\n\nThe latest soak run is complete. No turns were lost during the restarts, and the queue recovered on every reconnect. I filed the detailed results with the release checklist. The next report will include the full timing comparison. I also checked the queued messages against the recorded sequence numbers, and the logs agree with the summary. No additional decisions are needed for this stage of the review.\n\nmore\nReplied\n#274\nNeeds you\nReplied\n#257\nNeeds you",
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
     "status": "",
     "label": "",
     "answered": false,
@@ -2163,16 +2133,7 @@
     }
    },
    {
-    "text": "Agent replied\n09:24\n#109\nRemove the old /status route now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
-    "status": "",
-    "label": "",
-    "answered": false,
-    "parts": {
-     "status": "Needs you"
-    }
-   },
-   {
-    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply",
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
     "status": "",
     "label": "",
     "answered": false,
@@ -2206,6 +2167,13 @@
     "parts": {
      "status": "Needs you"
     }
+   },
+   {
+    "text": "Media\nSession status\nTasks and decisions 1\nRooms · 2\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nEdit Pin…\nMove Pin…\nUnpin\nMark as read\nArchive",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
    }
   ],
   "events-collapsed": [
@@ -2256,6 +2224,15 @@
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
     }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "events-expanded": [
@@ -2279,7 +2256,7 @@
     }
    },
    {
-    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission #12 · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
+    "text": "4 updates · Reading index.js · 6 min\n11:07\nChecked session health ×2\n11:05\nRenamed mission · Release review\n11:06\nReading index.js · 6 min\n11:07\nRan 4 steps · 2 min\n11:07",
     "status": "",
     "label": "",
     "answered": false,
@@ -2293,7 +2270,7 @@
     "parts": {}
    },
    {
-    "text": "Renamed mission #12 · Release review\n11:06",
+    "text": "Renamed mission · Release review\n11:06",
     "status": "",
     "label": "",
     "answered": false,
@@ -2346,6 +2323,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "events-running": [
@@ -2402,6 +2388,15 @@
     "parts": {
      "author": "CAgent B · 10:44",
      "body": "The checks are back. I’ll review the results next."
+    }
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
     }
    }
   ],
@@ -2505,6 +2500,15 @@
     "label": "",
     "answered": false,
     "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
    }
   ],
   "subagents": [
@@ -2539,12 +2543,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
+    "text": "O\nAgent A · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:02",
+     "author": "O\nAgent A · 10:02",
      "body": "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise."
     }
    },
@@ -2558,12 +2562,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
+    "text": "O\nAgent A · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:04",
+     "author": "O\nAgent A · 10:04",
      "body": "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed."
     }
    },
@@ -2577,22 +2581,22 @@
     }
    },
    {
-    "text": "O\nOpus · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
+    "text": "O\nAgent A · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:06",
+     "author": "O\nAgent A · 10:06",
      "body": "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden."
     }
    },
    {
-    "text": "Open the app in a background tab for 30 minutes and list every timer that still fires.",
+    "text": "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "body": "Open the app in a background tab for 30 minutes and list every timer that still fires."
+     "body": "Open the app in a hidden tab for 30 minutes and list every timer that still fires."
     }
    },
    {
@@ -2626,12 +2630,12 @@
     "parts": {}
    },
    {
-    "text": "O\nOpus · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
+    "text": "O\nAgent A · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:20",
+     "author": "O\nAgent A · 10:20",
      "body": "Recording started. I will profile the tab and compare with the visible baseline."
     }
    },
@@ -2645,12 +2649,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:21\n\nUnderstood. Web only.",
+    "text": "O\nAgent A · 10:21\n\nUnderstood. Web only.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:21",
+     "author": "O\nAgent A · 10:21",
      "body": "Understood. Web only."
     }
    },
@@ -2697,7 +2701,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:34",
+     "author": "OAgent A · 10:34",
      "body": "Thirty minutes done. 41 wakeups a minute while hidden."
     }
    },
@@ -2711,12 +2715,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
+    "text": "O\nAgent A · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:36",
+     "author": "O\nAgent A · 10:36",
      "body": "Three sources: the heartbeat timer, a polling loop and one animation frame loop."
     }
    },
@@ -2749,7 +2753,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:38",
+     "author": "OAgent A · 10:38",
      "body": "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5."
     }
    },
@@ -2763,12 +2767,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
+    "text": "O\nAgent A · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:38",
+     "author": "O\nAgent A · 10:38",
      "body": "Roughly 2 percent of battery an hour in the background, from the poll loop alone."
     }
    },
@@ -2782,12 +2786,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
+    "text": "O\nAgent A · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:39",
+     "author": "O\nAgent A · 10:39",
      "body": "Backing off to one request a minute while the tab is hidden."
     }
    },
@@ -2850,6 +2854,13 @@
     "parts": {}
    },
    {
+    "text": "MD\nrelease-\nnotes.md\n2.1 KB · 4 lines\n# Release notes 0.14\nHidden tabs now poll once a minute, and restarts keep queued turns.\n- Settings icon no longer cropped\n- Faster reconnect after sleep",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
     "text": "Where are we on background-tab trace?",
     "status": "",
     "label": "",
@@ -2859,12 +2870,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
+    "text": "O\nAgent A · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:42",
+     "author": "O\nAgent A · 10:42",
      "body": "Wakeups are down to 12 a minute. One animation still fires."
     }
    },
@@ -2917,12 +2928,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
+    "text": "O\nAgent A · 10:02\n\nThe heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:02",
+     "author": "O\nAgent A · 10:02",
      "body": "The heartbeat, the poll loop and the notification badge refresh. Anything else would be a surprise."
     }
    },
@@ -2936,12 +2947,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
+    "text": "O\nAgent A · 10:04\n\nAbout 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:04",
+     "author": "O\nAgent A · 10:04",
      "body": "About 60 wakeups a minute with the tab in front. I measured it last week and the number has not changed."
     }
    },
@@ -2955,22 +2966,22 @@
     }
    },
    {
-    "text": "O\nOpus · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
+    "text": "O\nAgent A · 10:06\n\nNoted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:06",
+     "author": "O\nAgent A · 10:06",
      "body": "Noted. I will include requestAnimationFrame callbacks in the count, since they stop only when the tab is fully hidden."
     }
    },
    {
-    "text": "Open the app in a background tab for 30 minutes and list every timer that still fires.",
+    "text": "Open the app in a hidden tab for 30 minutes and list every timer that still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "body": "Open the app in a background tab for 30 minutes and list every timer that still fires."
+     "body": "Open the app in a hidden tab for 30 minutes and list every timer that still fires."
     }
    },
    {
@@ -3004,12 +3015,12 @@
     "parts": {}
    },
    {
-    "text": "O\nOpus · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
+    "text": "O\nAgent A · 10:20\n\nRecording started. I will profile the tab and compare with the visible baseline.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:20",
+     "author": "O\nAgent A · 10:20",
      "body": "Recording started. I will profile the tab and compare with the visible baseline."
     }
    },
@@ -3023,12 +3034,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:21\n\nUnderstood. Web only.",
+    "text": "O\nAgent A · 10:21\n\nUnderstood. Web only.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:21",
+     "author": "O\nAgent A · 10:21",
      "body": "Understood. Web only."
     }
    },
@@ -3075,7 +3086,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:34",
+     "author": "OAgent A · 10:34",
      "body": "Thirty minutes done. 41 wakeups a minute while hidden."
     }
    },
@@ -3089,12 +3100,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
+    "text": "O\nAgent A · 10:36\n\nThree sources: the heartbeat timer, a polling loop and one animation frame loop.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:36",
+     "author": "O\nAgent A · 10:36",
      "body": "Three sources: the heartbeat timer, a polling loop and one animation frame loop."
     }
    },
@@ -3127,7 +3138,7 @@
     "label": "",
     "answered": false,
     "parts": {
-     "author": "OOpus · 10:38",
+     "author": "OAgent A · 10:38",
      "body": "Ranked by wakeups per minute: polling 24, heartbeat 12, animation 5."
     }
    },
@@ -3141,12 +3152,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
+    "text": "O\nAgent A · 10:38\n\nRoughly 2 percent of battery an hour in the background, from the poll loop alone.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:38",
+     "author": "O\nAgent A · 10:38",
      "body": "Roughly 2 percent of battery an hour in the background, from the poll loop alone."
     }
    },
@@ -3160,12 +3171,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
+    "text": "O\nAgent A · 10:39\n\nBacking off to one request a minute while the tab is hidden.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:39",
+     "author": "O\nAgent A · 10:39",
      "body": "Backing off to one request a minute while the tab is hidden."
     }
    },
@@ -3228,6 +3239,13 @@
     "parts": {}
    },
    {
+    "text": "MD\nrelease-\nnotes.md\n2.1 KB · 4 lines\n# Release notes 0.14\nHidden tabs now poll once a minute, and restarts keep queued turns.\n- Settings icon no longer cropped\n- Faster reconnect after sleep",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
     "text": "Where are we on background-tab trace?",
     "status": "",
     "label": "",
@@ -3237,12 +3255,12 @@
     }
    },
    {
-    "text": "O\nOpus · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
+    "text": "O\nAgent A · 10:42\n\nWakeups are down to 12 a minute. One animation still fires.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "O\nOpus · 10:42",
+     "author": "O\nAgent A · 10:42",
      "body": "Wakeups are down to 12 a minute. One animation still fires."
     }
    },
@@ -3284,12 +3302,12 @@
     "parts": {}
    },
    {
-    "text": "Run the full suite on dev1 and report failures.",
+    "text": "Run the full suite on build-2 and report failures.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "body": "Run the full suite on dev1 and report failures."
+     "body": "Run the full suite on build-2 and report failures."
     }
    },
    {
@@ -3323,12 +3341,12 @@
     "parts": {}
    },
    {
-    "text": "C\nCodex · 10:41\n214 tests passed so far. The journal tests are still running.",
+    "text": "C\nAgent B · 10:41\n214 tests passed so far. The journal tests are still running.",
     "status": "",
     "label": "",
     "answered": false,
     "parts": {
-     "author": "Codex · 10:41",
+     "author": "Agent B · 10:41",
      "body": "214 tests passed so far. The journal tests are still running."
     }
    }
@@ -3365,6 +3383,436 @@
     "label": "",
     "answered": false
    }
-  ]
+  ],
+  "coordinator-header": [
+   {
+    "text": "Coordinator\nbuild-1\n2",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
+   }
+  ],
+  "coordinator-menu": [
+   {
+    "text": "Coordinator\nbuild-1\n2",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Routines\nMedia\nSession status\nTasks and decisions 2\nHelper sessions (2)\nQuiet\nEverything\nModel and effort…\nMark as read",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
+   }
+  ],
+  "helpers-menu": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Media\nSession status\nTasks and decisions\nRooms · 2\nHelper sessions (3)\nShare\nShared with\nNotifications\nModel and effort…\nCompact context\nEnable browser tools…\nPin to Sidebar…\nMark as unread\nArchive",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "jump-sent": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Sent · Jump to latest",
+    "status": "",
+    "label": "Sent. Jump to latest",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "message-actions": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Copy message",
+    "answered": false,
+    "parts": {
+     "placement": "sender row"
+    }
+   }
+  ],
+  "phone-header": [
+   {
+    "text": "Release desk\nbuild-1\n#293 Ship 0.14 to the test group\n1",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Agent replied\n09:24\n#109\nRemove the old status endpoint now the new page is live?\nNeeds you\n\nThe new status page has served all traffic without errors. I checked the redirect, the monitoring dashboard and the archived uptime export. The old route is no longer used by the release checklist. We can remove it now or keep it until the next review if you prefer. The deployment has also been reviewed against the documented rollback checklist, including the redirect configuration, the monitoring settings and the archived release notes. Nothing depends on the previous status endpoint now, and the team can restore the route from the saved configuration if a later check uncovers a problem. I suggest removing it after you confirm the decision, and will record the result in the release review.\n\nmore\nApprove\nNot now\nReply",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Agent replied\n09:31\n#106\nCover offline mode in this mission, or split it out?\nNeeds you\n\nI checked the recovery cases and the offline case separately. Both use the same recovery path, but the offline case needs another day of verification. The existing mission has enough room for that work. Let me know which scope you prefer. Keeping it here would preserve the existing checklist and avoid duplicating the release notes, while splitting it out would make the separate verification easier to schedule. Either option works for the current release.\n\nmore\nKeep it here\nSplit it out\nReply\nThis leaves time for one more check.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Agent replied\n10:02\n#266\nLoad test is 31 of 50 restarts in, no lost turns\nClosed\n\nThe latest soak run is complete. No turns were lost during the restarts, and the queue recovered on every reconnect. I filed the detailed results with the release checklist. The next report will include the full timing comparison. I also checked the queued messages against the recorded sequence numbers, and the logs agree with the summary. No additional decisions are needed for this stage of the review.\n\nmore",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Replied\n#274\nNeeds you",
+    "status": "",
+    "label": "",
+    "answered": true,
+    "parts": {}
+   },
+   {
+    "text": "Replied\n#257\nNeeds you",
+    "status": "",
+    "label": "",
+    "answered": true,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Jump to my last message",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Send",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-expanded": [
+   {
+    "text": "Background-tab trace\nbuild-1\n#214 Fix background-tab battery drain",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "7 background events: 1 memory, 1 closed item, 1 item comment, 1 permission request, 1 helper request, 1 reminder, 1 failure\n10:49\n10:49\nMemory saved: Release checklist\n10:50\nClosed item · Confirm the display order\n10:51\nComment on #293: The display order matches the checklist.\n10:51\nPermission request · Approved\n10:52\nRequest to start a helper · Approved\n10:53\nReminder sent: Check the release\n10:54\nCould not deliver the update. The test box was asleep and the update is available on main.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "message-actions-continuation": [],
+  "permission-answered": [
+   {
+    "text": "2 background events: 2 permission requests",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allowed Google Calendar",
+    "status": "allowed",
+    "label": "",
+    "answered": true,
+    "parts": {}
+   },
+   {
+    "text": "Denied Google Calendar",
+    "status": "denied",
+    "label": "",
+    "answered": true,
+    "parts": {}
+   }
+  ],
+  "permission-pending": [
+   {
+    "text": "Allow Google Calendar (list calendars)?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Details",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "{\"limit\": 20}",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allow a command?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "printf \"%s\\n\" \"Sample output\"",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allow Read?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "sample-notes.txt",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Details",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "subagent-sheet": [],
+  "tasks-panel": [
+   {
+    "text": "Tasks & decisions",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Start a session on box laptop",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "tasks-sheet": [],
+  "permission-command": [
+   {
+    "text": "Allow a command?",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "printf \"%s\\n\" \"Preparing the weekly summary\" \"Checking the sample notes for completed work\" \"Grouping the open tasks by project\" \"Adding the outstanding decisions to the summary\" \"Writing the next steps for review\" \"Listing questions that still need a response\" \"Checking the report headings and links\" \"Adding a short note for each project\" \"Saving the report for the next team check-in\"",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Allow",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Deny",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "reminder-pending": [
+   {
+    "text": "Question\n10:46\n The agent set a reminder for 10 minutes from now: “Check the release”.\nSend now\nCancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Send now",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Cancel timer",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-helper-open": [
+   {
+    "text": "10:46\nStarted a helper session: Code reviewer\nOpen",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Open",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-working": [
+   {
+    "text": "Waking up for your message",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-compacting": [
+   {
+    "text": "Shortening the conversation",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-outcomes": [
+   {
+    "text": "7 background events: 4 notices, 1 helper request, 2 failures\n11:01\n11:01\nShortening the conversation\n11:02\nCompacted the conversation\n11:03\nPicking back up\n11:04\nThe session recovered after an error. The sample check can now continue.\n11:05\n Spawn started: Fix the two failed checks\n11:06\n Spawn failed: Review the sample\n11:07\n Spawn declined: Review the sample",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "quiet-nudge-reply": [
+   {
+    "text": "1 background event: 1 reply\n10:41\n10:41\nI already reviewed the unread items.",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "select-text": [
+   {
+    "text": "Reply\nCopy\nCopy as Markdown\nSelect text\nView source",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Select text",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "staged-attachment": [
+   {
+    "text": "sample-chart.png\n3.9 KB",
+    "status": "",
+    "label": "Image attachment, sample-chart.png, 3.9 KB",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Preview sample-chart.png",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "",
+    "status": "",
+    "label": "Remove sample-chart.png",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "staged-attachment-viewer": [
+   {
+    "text": "sample-chart.png\nPNG · 3.9 KB\nRemove",
+    "status": "",
+    "label": "Media viewer",
+    "answered": false,
+    "parts": {}
+   },
+   {
+    "text": "Remove",
+    "status": "",
+    "label": "Remove sample-chart.png from the message",
+    "answered": false,
+    "parts": {}
+   }
+  ],
+  "usage-footer": [],
+  "header-meters": [],
+  "header-meters-one": []
  }
 }
