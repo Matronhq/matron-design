@@ -1,0 +1,39 @@
+{
+ "kind": "screen-state",
+ "state": "account-passkey-awaiting",
+ "clock": {
+  "now": "2026-12-06T10:42:00Z",
+  "locale": "en-US",
+  "time_zone": "UTC"
+ },
+ "visible": {
+  "iphone-light": [],
+  "iphone-dark": [],
+  "mac-light": [],
+  "mac-dark": [],
+  "web-light": [
+   "Approve with a passkey",
+   "Approve this passkey on your iPhone or Mac. Check that it shows the same fingerprint.",
+   "Sample browser · fingerprint 12:34:56:78"
+  ],
+  "web-dark": [
+   "Approve with a passkey",
+   "Approve this passkey on your iPhone or Mac. Check that it shows the same fingerprint.",
+   "Sample browser · fingerprint 12:34:56:78"
+  ]
+ },
+ "elements": {
+  "iphone": [],
+  "mac": [],
+  "web": [
+   {
+    "text": "Approve with a passkey\nApprove this passkey on your iPhone or Mac. Check that it shows the same fingerprint.\nSample browser · fingerprint 12:34:56:78",
+    "status": "",
+    "label": "",
+    "answered": false,
+    "parts": {}
+   }
+  ]
+ },
+ "spec_rev": 2
+}
